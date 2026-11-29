@@ -2,7 +2,7 @@
   "id": "real-madrid",
   "name": "Real Madrid CF",
   "league": "La Liga",
-  "rating": 1816.0,
+  "rating": 1796.9,
   "points": [
     {
       "date": "2021-08-14",
@@ -1955,6 +1955,13 @@
       "rating": 1816.04,
       "opponent": "PSV Eindhoven",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1796.87,
+      "opponent": "Deportivo Alav\u00e9s",
+      "competition_id": "SP1",
       "event": "match"
     }
   ]

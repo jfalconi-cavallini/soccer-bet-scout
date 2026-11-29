@@ -2,7 +2,7 @@
   "id": "osasuna",
   "name": "CA Osasuna",
   "league": "La Liga",
-  "rating": 1535.6,
+  "rating": 1538.9,
   "points": [
     {
       "date": "2021-08-14",
@@ -1457,6 +1457,13 @@
       "date": "2026-11-22",
       "rating": 1535.63,
       "opponent": "M\u00e1laga CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1538.94,
+      "opponent": "Valencia CF",
       "competition_id": "SP1",
       "event": "match"
     }

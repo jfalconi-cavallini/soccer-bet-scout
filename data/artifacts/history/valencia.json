@@ -2,7 +2,7 @@
   "id": "valencia",
   "name": "Valencia CF",
   "league": "La Liga",
-  "rating": 1563.7,
+  "rating": 1560.4,
   "points": [
     {
       "date": "2021-08-13",
@@ -1457,6 +1457,13 @@
       "date": "2026-11-21",
       "rating": 1563.72,
       "opponent": "Rayo Vallecano de Madrid",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1560.4,
+      "opponent": "CA Osasuna",
       "competition_id": "SP1",
       "event": "match"
     }

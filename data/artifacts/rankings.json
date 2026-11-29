@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-28T18:43:50+00:00",
+  "generated_at": "2026-11-29T19:02:59+00:00",
   "teams": [
     {
       "id": "barcelona",
       "name": "FC Barcelona",
-      "rating": 1829.8,
+      "rating": 1839.2,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [
         "UCL"
       ],
-      "played": 264,
+      "played": 265,
       "rank": 1
     },
     {
@@ -28,19 +28,6 @@
       "rank": 2
     },
     {
-      "id": "real-madrid",
-      "name": "Real Madrid CF",
-      "rating": 1816.0,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [
-        "UCL"
-      ],
-      "played": 274,
-      "rank": 3
-    },
-    {
       "id": "bayern",
       "name": "FC Bayern M\u00fcnchen",
       "rating": 1798.8,
@@ -51,6 +38,19 @@
         "UCL"
       ],
       "played": 245,
+      "rank": 3
+    },
+    {
+      "id": "real-madrid",
+      "name": "Real Madrid CF",
+      "rating": 1796.9,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [
+        "UCL"
+      ],
+      "played": 275,
       "rank": 4
     },
     {
@@ -106,6 +106,19 @@
       "rank": 8
     },
     {
+      "id": "atletico-madrid",
+      "name": "Club Atl\u00e9tico de Madrid",
+      "rating": 1711.4,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [
+        "UCL"
+      ],
+      "played": 261,
+      "rank": 9
+    },
+    {
       "id": "como",
       "name": "Como 1907",
       "rating": 1707.9,
@@ -116,7 +129,7 @@
         "UCL"
       ],
       "played": 93,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "bournemouth",
@@ -127,7 +140,7 @@
       "country": "England",
       "tournaments": [],
       "played": 163,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "brighton",
@@ -138,19 +151,6 @@
       "country": "England",
       "tournaments": [],
       "played": 209,
-      "rank": 11
-    },
-    {
-      "id": "atletico-madrid",
-      "name": "Club Atl\u00e9tico de Madrid",
-      "rating": 1702.9,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [
-        "UCL"
-      ],
-      "played": 260,
       "rank": 12
     },
     {
@@ -580,6 +580,17 @@
       "rank": 48
     },
     {
+      "id": "alaves",
+      "name": "Deportivo Alav\u00e9s",
+      "rating": 1582.7,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 166,
+      "rank": 49
+    },
+    {
       "id": "real-sociedad",
       "name": "Real Sociedad de F\u00fatbol",
       "rating": 1582.0,
@@ -588,7 +599,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 239,
-      "rank": 49
+      "rank": 50
     },
     {
       "id": "celta",
@@ -599,7 +610,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 203,
-      "rank": 50
+      "rank": 51
     },
     {
       "id": "lille",
@@ -612,7 +623,7 @@
         "UCL"
       ],
       "played": 226,
-      "rank": 51
+      "rank": 52
     },
     {
       "id": "atalanta",
@@ -623,7 +634,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 249,
-      "rank": 52
+      "rank": 53
     },
     {
       "id": "paris",
@@ -634,7 +645,7 @@
       "country": "France",
       "tournaments": [],
       "played": 45,
-      "rank": 53
+      "rank": 54
     },
     {
       "id": "hoffenheim",
@@ -645,7 +656,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 188,
-      "rank": 54
+      "rank": 55
     },
     {
       "id": "monaco",
@@ -656,7 +667,7 @@
       "country": "France",
       "tournaments": [],
       "played": 225,
-      "rank": 55
+      "rank": 56
     },
     {
       "id": "celtic",
@@ -667,7 +678,7 @@
       "country": "Scotland",
       "tournaments": [],
       "played": 236,
-      "rank": 56
+      "rank": 57
     },
     {
       "id": "hull",
@@ -678,7 +689,7 @@
       "country": "England",
       "tournaments": [],
       "played": 11,
-      "rank": 57
+      "rank": 58
     },
     {
       "id": "crystal-palace",
@@ -691,7 +702,7 @@
         "UECL"
       ],
       "played": 203,
-      "rank": 58
+      "rank": 59
     },
     {
       "id": "rennes",
@@ -702,29 +713,7 @@
       "country": "France",
       "tournaments": [],
       "played": 213,
-      "rank": 59
-    },
-    {
-      "id": "valencia",
-      "name": "Valencia CF",
-      "rating": 1563.7,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 203,
       "rank": 60
-    },
-    {
-      "id": "alaves",
-      "name": "Deportivo Alav\u00e9s",
-      "rating": 1563.5,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 165,
-      "rank": 61
     },
     {
       "id": "ajax",
@@ -735,7 +724,7 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 235,
-      "rank": 62
+      "rank": 61
     },
     {
       "id": "fenerbahce",
@@ -748,6 +737,17 @@
         "UCL"
       ],
       "played": 245,
+      "rank": 62
+    },
+    {
+      "id": "valencia",
+      "name": "Valencia CF",
+      "rating": 1560.4,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 204,
       "rank": 63
     },
     {
@@ -922,17 +922,6 @@
       "rank": 78
     },
     {
-      "id": "elche",
-      "name": "Elche CF",
-      "rating": 1541.8,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 127,
-      "rank": 79
-    },
-    {
       "id": "augsburg",
       "name": "FC Augsburg",
       "rating": 1540.5,
@@ -941,7 +930,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 180,
-      "rank": 80
+      "rank": 79
     },
     {
       "id": "ipswich",
@@ -952,7 +941,7 @@
       "country": "England",
       "tournaments": [],
       "played": 49,
-      "rank": 81
+      "rank": 80
     },
     {
       "id": "lens",
@@ -965,7 +954,7 @@
         "UCL"
       ],
       "played": 204,
-      "rank": 82
+      "rank": 81
     },
     {
       "id": "panathinaikos",
@@ -978,18 +967,18 @@
         "UEL"
       ],
       "played": 211,
-      "rank": 83
+      "rank": 82
     },
     {
-      "id": "deportivo",
-      "name": "RC Deportivo La Coru\u00f1a",
-      "rating": 1537.9,
+      "id": "osasuna",
+      "name": "CA Osasuna",
+      "rating": 1538.9,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [],
-      "played": 13,
-      "rank": 84
+      "played": 204,
+      "rank": 83
     },
     {
       "id": "aek-athens",
@@ -1003,7 +992,7 @@
         "UECL"
       ],
       "played": 203,
-      "rank": 85
+      "rank": 84
     },
     {
       "id": "az",
@@ -1016,7 +1005,7 @@
         "UECL"
       ],
       "played": 227,
-      "rank": 86
+      "rank": 85
     },
     {
       "id": "frankfurt",
@@ -1027,7 +1016,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 229,
-      "rank": 87
+      "rank": 86
     },
     {
       "id": "strasbourg",
@@ -1040,7 +1029,7 @@
         "UECL"
       ],
       "played": 191,
-      "rank": 88
+      "rank": 87
     },
     {
       "id": "mainz",
@@ -1053,18 +1042,7 @@
         "UECL"
       ],
       "played": 182,
-      "rank": 89
-    },
-    {
-      "id": "osasuna",
-      "name": "CA Osasuna",
-      "rating": 1535.6,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 203,
-      "rank": 90
+      "rank": 88
     },
     {
       "id": "werder-bremen",
@@ -1075,7 +1053,18 @@
       "country": "Germany",
       "tournaments": [],
       "played": 146,
-      "rank": 91
+      "rank": 89
+    },
+    {
+      "id": "elche",
+      "name": "Elche CF",
+      "rating": 1533.3,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 128,
+      "rank": 90
     },
     {
       "id": "wolverhampton",
@@ -1086,7 +1075,7 @@
       "country": "England",
       "tournaments": [],
       "played": 190,
-      "rank": 92
+      "rank": 91
     },
     {
       "id": "getafe",
@@ -1097,7 +1086,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 203,
-      "rank": 93
+      "rank": 92
     },
     {
       "id": "genoa",
@@ -1108,6 +1097,17 @@
       "country": "Italy",
       "tournaments": [],
       "played": 164,
+      "rank": 93
+    },
+    {
+      "id": "deportivo",
+      "name": "RC Deportivo La Coru\u00f1a",
+      "rating": 1528.5,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 14,
       "rank": 94
     },
     {
