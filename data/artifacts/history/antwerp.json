@@ -2,7 +2,7 @@
   "id": "antwerp",
   "name": "Royal Antwerp FC",
   "league": "Belgian Pro League",
-  "rating": 1404.2,
+  "rating": 1396.0,
   "points": [
     {
       "date": "2021-07-25",
@@ -1520,6 +1520,13 @@
       "date": "2026-11-21",
       "rating": 1404.19,
       "opponent": "SV Zulte Waregem",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1396.04,
+      "opponent": "RSC Anderlecht",
       "competition_id": "B1",
       "event": "match"
     }

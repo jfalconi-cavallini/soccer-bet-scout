@@ -2,7 +2,7 @@
   "id": "groningen",
   "name": "FC Groningen",
   "league": "Eredivisie",
-  "rating": 1445.6,
+  "rating": 1443.6,
   "points": [
     {
       "date": "2021-08-15",
@@ -1079,6 +1079,13 @@
       "date": "2026-11-21",
       "rating": 1445.61,
       "opponent": "SC Heerenveen",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-27",
+      "rating": 1443.65,
+      "opponent": "Willem II Tilburg",
       "competition_id": "N1",
       "event": "match"
     }

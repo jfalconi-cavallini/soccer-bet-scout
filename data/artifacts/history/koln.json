@@ -2,7 +2,7 @@
   "id": "koln",
   "name": "1. FC K\u00f6ln",
   "league": "Bundesliga",
-  "rating": 1490.4,
+  "rating": 1499.3,
   "points": [
     {
       "date": "2021-08-15",
@@ -1100,6 +1100,13 @@
       "date": "2026-11-20",
       "rating": 1490.37,
       "opponent": "FC Bayern M\u00fcnchen",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1499.27,
+      "opponent": "SV 07 Elversberg",
       "competition_id": "D1",
       "event": "match"
     }

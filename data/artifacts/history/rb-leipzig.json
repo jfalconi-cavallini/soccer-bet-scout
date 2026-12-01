@@ -2,7 +2,7 @@
   "id": "rb-leipzig",
   "name": "RB Leipzig",
   "league": "Bundesliga",
-  "rating": 1645.5,
+  "rating": 1646.0,
   "points": [
     {
       "date": "2021-08-15",
@@ -1584,6 +1584,13 @@
       "rating": 1645.49,
       "opponent": "Racing Club de Lens",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1645.98,
+      "opponent": "SC Freiburg",
+      "competition_id": "D1",
       "event": "match"
     }
   ]

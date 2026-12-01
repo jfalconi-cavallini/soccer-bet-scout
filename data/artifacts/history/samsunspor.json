@@ -2,7 +2,7 @@
   "id": "samsunspor",
   "name": "Samsunspor",
   "league": "Super Lig",
-  "rating": 1379.3,
+  "rating": 1386.1,
   "points": [
     {
       "date": "2023-07-01",
@@ -883,6 +883,13 @@
       "date": "2026-11-21",
       "rating": 1379.33,
       "opponent": "Galatasaray SK",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1386.13,
+      "opponent": "Genclerbirligi",
       "competition_id": "T1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "rangers",
   "name": "Rangers FC",
   "league": "Scottish Premiership",
-  "rating": 1556.9,
+  "rating": 1560.6,
   "points": [
     {
       "date": "2021-07-31",
@@ -1807,6 +1807,13 @@
       "date": "2026-11-24",
       "rating": 1556.87,
       "opponent": "Aberdeen FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1560.6,
+      "opponent": "Falkirk FC",
       "competition_id": "SC0",
       "event": "match"
     }

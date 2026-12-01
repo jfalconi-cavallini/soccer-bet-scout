@@ -2,7 +2,7 @@
   "id": "napoli",
   "name": "SSC Napoli",
   "league": "Serie A",
-  "rating": 1619.5,
+  "rating": 1618.9,
   "points": [
     {
       "date": "2021-08-22",
@@ -1724,6 +1724,13 @@
       "rating": 1619.5,
       "opponent": "Manchester City FC",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1618.92,
+      "opponent": "US Sassuolo Calcio",
+      "competition_id": "I1",
       "event": "match"
     }
   ]

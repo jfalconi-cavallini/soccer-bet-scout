@@ -2,7 +2,7 @@
   "id": "monchengladbach",
   "name": "Borussia M\u00f6nchengladbach",
   "league": "Bundesliga",
-  "rating": 1487.5,
+  "rating": 1494.0,
   "points": [
     {
       "date": "2021-08-13",
@@ -1296,6 +1296,13 @@
       "date": "2026-11-21",
       "rating": 1487.54,
       "opponent": "Borussia Dortmund",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-27",
+      "rating": 1494.0,
+      "opponent": "SV Werder Bremen",
       "competition_id": "D1",
       "event": "match"
     }

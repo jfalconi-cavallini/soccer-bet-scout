@@ -2,7 +2,7 @@
   "id": "manchester-city",
   "name": "Manchester City FC",
   "league": "Premier League",
-  "rating": 1754.3,
+  "rating": 1757.1,
   "points": [
     {
       "date": "2021-08-15",
@@ -1864,6 +1864,13 @@
       "rating": 1754.32,
       "opponent": "SSC Napoli",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1757.12,
+      "opponent": "Arsenal FC",
+      "competition_id": "E0",
       "event": "match"
     }
   ]

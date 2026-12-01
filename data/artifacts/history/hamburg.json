@@ -2,7 +2,7 @@
   "id": "hamburg",
   "name": "Hamburger SV",
   "league": "Bundesliga",
-  "rating": 1492.1,
+  "rating": 1498.6,
   "points": [
     {
       "date": "2025-07-01",
@@ -323,6 +323,13 @@
       "date": "2026-11-22",
       "rating": 1492.07,
       "opponent": "SV Werder Bremen",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1498.57,
+      "opponent": "FC Bayern M\u00fcnchen",
       "competition_id": "D1",
       "event": "match"
     }

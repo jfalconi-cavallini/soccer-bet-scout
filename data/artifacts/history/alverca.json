@@ -2,7 +2,7 @@
   "id": "alverca",
   "name": "FC Alverca",
   "league": "Primeira Liga",
-  "rating": 1439.7,
+  "rating": 1446.5,
   "points": [
     {
       "date": "2025-07-01",
@@ -330,6 +330,13 @@
       "date": "2026-11-07",
       "rating": 1439.74,
       "opponent": "Casa Pia AC",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1446.49,
+      "opponent": "Acad\u00e9mico de Viseu FC",
       "competition_id": "P1",
       "event": "match"
     }

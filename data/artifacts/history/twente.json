@@ -2,7 +2,7 @@
   "id": "twente",
   "name": "FC Twente '65",
   "league": "Eredivisie",
-  "rating": 1585.0,
+  "rating": 1588.4,
   "points": [
     {
       "date": "2021-08-14",
@@ -1401,6 +1401,13 @@
       "date": "2026-11-22",
       "rating": 1584.95,
       "opponent": "Willem II Tilburg",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1588.38,
+      "opponent": "Nijmegen",
       "competition_id": "N1",
       "event": "match"
     }

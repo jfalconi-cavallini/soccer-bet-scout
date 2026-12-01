@@ -2,7 +2,7 @@
   "id": "erzurumspor",
   "name": "Erzurumspor",
   "league": "Super Lig",
-  "rating": 1341.9,
+  "rating": 1337.2,
   "points": [
     {
       "date": "2026-07-01",
@@ -92,6 +92,13 @@
       "date": "2026-11-22",
       "rating": 1341.95,
       "opponent": "G\u00f6ztepe",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1337.24,
+      "opponent": "Fenerbah\u00e7e SK",
       "competition_id": "T1",
       "event": "match"
     }

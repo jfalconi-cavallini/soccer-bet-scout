@@ -2,7 +2,7 @@
   "id": "westerlo",
   "name": "KVC Westerlo",
   "league": "Belgian Pro League",
-  "rating": 1417.3,
+  "rating": 1400.2,
   "points": [
     {
       "date": "2022-07-01",
@@ -1191,6 +1191,13 @@
       "date": "2026-11-20",
       "rating": 1417.26,
       "opponent": "Cercle Brugge",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1400.17,
+      "opponent": "RAAL La Louviere",
       "competition_id": "B1",
       "event": "match"
     }

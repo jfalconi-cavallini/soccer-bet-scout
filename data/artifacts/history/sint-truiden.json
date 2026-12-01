@@ -2,7 +2,7 @@
   "id": "sint-truiden",
   "name": "Sint-Truidense VV",
   "league": "Belgian Pro League",
-  "rating": 1472.1,
+  "rating": 1471.8,
   "points": [
     {
       "date": "2021-07-25",
@@ -1408,6 +1408,13 @@
       "date": "2026-11-21",
       "rating": 1472.08,
       "opponent": "Sporting Charleroi",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1471.82,
+      "opponent": "KRC Genk",
       "competition_id": "B1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "nec",
   "name": "Nijmegen",
   "league": "Eredivisie",
-  "rating": 1475.9,
+  "rating": 1472.5,
   "points": [
     {
       "date": "2021-08-14",
@@ -1317,6 +1317,13 @@
       "date": "2026-11-21",
       "rating": 1475.9,
       "opponent": "PSV Eindhoven",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1472.47,
+      "opponent": "FC Twente '65",
       "competition_id": "N1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "roma",
   "name": "AS Roma",
   "league": "Serie A",
-  "rating": 1700.0,
+  "rating": 1703.2,
   "points": [
     {
       "date": "2021-08-22",
@@ -1864,6 +1864,13 @@
       "rating": 1699.98,
       "opponent": "Paris Saint-Germain FC",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1703.24,
+      "opponent": "AC Monza",
+      "competition_id": "I1",
       "event": "match"
     }
   ]

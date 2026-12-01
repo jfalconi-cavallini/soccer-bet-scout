@@ -2,7 +2,7 @@
   "id": "utrecht",
   "name": "FC Utrecht",
   "league": "Eredivisie",
-  "rating": 1455.6,
+  "rating": 1458.6,
   "points": [
     {
       "date": "2021-08-15",
@@ -1359,6 +1359,13 @@
       "date": "2026-11-21",
       "rating": 1455.58,
       "opponent": "SC Cambuur-Leeuwarden",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1458.57,
+      "opponent": "ADO Den Haag",
       "competition_id": "N1",
       "event": "match"
     }

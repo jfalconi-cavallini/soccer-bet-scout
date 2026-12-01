@@ -2,7 +2,7 @@
   "id": "sunderland",
   "name": "Sunderland AFC",
   "league": "Premier League",
-  "rating": 1600.7,
+  "rating": 1587.7,
   "points": [
     {
       "date": "2025-07-01",
@@ -358,6 +358,13 @@
       "date": "2026-11-21",
       "rating": 1600.74,
       "opponent": "Aston Villa FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1587.67,
+      "opponent": "Tottenham Hotspur FC",
       "competition_id": "E0",
       "event": "match"
     }

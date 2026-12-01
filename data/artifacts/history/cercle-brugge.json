@@ -2,7 +2,7 @@
   "id": "cercle-brugge",
   "name": "Cercle Brugge",
   "league": "Belgian Pro League",
-  "rating": 1405.5,
+  "rating": 1412.7,
   "points": [
     {
       "date": "2021-07-27",
@@ -1478,6 +1478,13 @@
       "date": "2026-11-20",
       "rating": 1405.47,
       "opponent": "KVC Westerlo",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1412.69,
+      "opponent": "KV Mechelen",
       "competition_id": "B1",
       "event": "match"
     }

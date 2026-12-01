@@ -2,7 +2,7 @@
   "id": "lens",
   "name": "Racing Club de Lens",
   "league": "Ligue 1",
-  "rating": 1539.4,
+  "rating": 1549.9,
   "points": [
     {
       "date": "2021-08-08",
@@ -1465,6 +1465,13 @@
       "rating": 1539.37,
       "opponent": "RB Leipzig",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1549.85,
+      "opponent": "Angers SCO",
+      "competition_id": "F1",
       "event": "match"
     }
   ]

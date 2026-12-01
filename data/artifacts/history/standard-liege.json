@@ -2,7 +2,7 @@
   "id": "standard-liege",
   "name": "Standard Li\u00e8ge",
   "league": "Belgian Pro League",
-  "rating": 1456.2,
+  "rating": 1463.5,
   "points": [
     {
       "date": "2021-07-23",
@@ -1429,6 +1429,13 @@
       "date": "2026-11-22",
       "rating": 1456.19,
       "opponent": "Lommel SK",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1463.54,
+      "opponent": "Club Brugge KV",
       "competition_id": "B1",
       "event": "match"
     }

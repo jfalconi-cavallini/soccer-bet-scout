@@ -2,7 +2,7 @@
   "id": "villarreal",
   "name": "Villarreal CF",
   "league": "La Liga",
-  "rating": 1619.0,
+  "rating": 1626.2,
   "points": [
     {
       "date": "2021-08-16",
@@ -1745,6 +1745,13 @@
       "rating": 1619.0,
       "opponent": "SK Slavia Praha",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1626.16,
+      "opponent": "RC Celta de Vigo",
+      "competition_id": "SP1",
       "event": "match"
     }
   ]

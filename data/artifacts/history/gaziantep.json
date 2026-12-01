@@ -2,7 +2,7 @@
   "id": "gaziantep",
   "name": "Gaziantep FK",
   "league": "Super Lig",
-  "rating": 1333.2,
+  "rating": 1328.9,
   "points": [
     {
       "date": "2021-08-14",
@@ -1394,6 +1394,13 @@
       "date": "2026-11-21",
       "rating": 1333.24,
       "opponent": "Genclerbirligi",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1328.92,
+      "opponent": "Amedspor",
       "competition_id": "T1",
       "event": "match"
     }

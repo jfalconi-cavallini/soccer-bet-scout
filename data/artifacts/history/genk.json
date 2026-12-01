@@ -2,7 +2,7 @@
   "id": "genk",
   "name": "KRC Genk",
   "league": "Belgian Pro League",
-  "rating": 1501.0,
+  "rating": 1501.3,
   "points": [
     {
       "date": "2021-07-23",
@@ -1541,6 +1541,13 @@
       "date": "2026-11-21",
       "rating": 1501.05,
       "opponent": "RAAL La Louviere",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1501.31,
+      "opponent": "Sint-Truidense VV",
       "competition_id": "B1",
       "event": "match"
     }

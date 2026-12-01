@@ -2,7 +2,7 @@
   "id": "mainz",
   "name": "1. FSV Mainz 05",
   "league": "Bundesliga",
-  "rating": 1535.6,
+  "rating": 1538.8,
   "points": [
     {
       "date": "2021-08-15",
@@ -1310,6 +1310,13 @@
       "date": "2026-11-22",
       "rating": 1535.57,
       "opponent": "FC Augsburg",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1538.78,
+      "opponent": "1. FC Union Berlin",
       "competition_id": "D1",
       "event": "match"
     }

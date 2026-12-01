@@ -2,7 +2,7 @@
   "id": "genclerbirligi",
   "name": "Genclerbirligi",
   "league": "Super Lig",
-  "rating": 1355.5,
+  "rating": 1348.7,
   "points": [
     {
       "date": "2025-07-01",
@@ -337,6 +337,13 @@
       "date": "2026-11-21",
       "rating": 1355.46,
       "opponent": "Gaziantep FK",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1348.66,
+      "opponent": "Samsunspor",
       "competition_id": "T1",
       "event": "match"
     }

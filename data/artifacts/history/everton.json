@@ -2,7 +2,7 @@
   "id": "everton",
   "name": "Everton FC",
   "league": "Premier League",
-  "rating": 1619.4,
+  "rating": 1618.9,
   "points": [
     {
       "date": "2021-08-14",
@@ -1443,6 +1443,13 @@
       "date": "2026-11-23",
       "rating": 1619.43,
       "opponent": "Brentford FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1618.88,
+      "opponent": "Liverpool FC",
       "competition_id": "E0",
       "event": "match"
     }

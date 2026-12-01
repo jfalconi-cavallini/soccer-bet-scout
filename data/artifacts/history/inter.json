@@ -2,7 +2,7 @@
   "id": "inter",
   "name": "FC Internazionale Milano",
   "league": "Serie A",
-  "rating": 1747.4,
+  "rating": 1749.0,
   "points": [
     {
       "date": "2021-08-21",
@@ -1864,6 +1864,13 @@
       "rating": 1747.43,
       "opponent": "VfB Stuttgart",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1748.96,
+      "opponent": "Genoa CFC",
+      "competition_id": "I1",
       "event": "match"
     }
   ]

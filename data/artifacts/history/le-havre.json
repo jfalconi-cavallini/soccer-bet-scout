@@ -2,7 +2,7 @@
   "id": "le-havre",
   "name": "Le Havre AC",
   "league": "Ligue 1",
-  "rating": 1433.8,
+  "rating": 1419.8,
   "points": [
     {
       "date": "2023-07-01",
@@ -820,6 +820,13 @@
       "date": "2026-11-20",
       "rating": 1433.78,
       "opponent": "ES Troyes AC",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1419.78,
+      "opponent": "RC Strasbourg Alsace",
       "competition_id": "F1",
       "event": "match"
     }

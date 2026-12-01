@@ -2,7 +2,7 @@
   "id": "elversberg",
   "name": "SV 07 Elversberg",
   "league": "Bundesliga",
-  "rating": 1484.9,
+  "rating": 1476.0,
   "points": [
     {
       "date": "2026-07-01",
@@ -78,6 +78,13 @@
       "date": "2026-11-21",
       "rating": 1484.94,
       "opponent": "SC Freiburg",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-28",
+      "rating": 1476.04,
+      "opponent": "1. FC K\u00f6ln",
       "competition_id": "D1",
       "event": "match"
     }

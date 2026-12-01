@@ -2,7 +2,7 @@
   "id": "monza",
   "name": "AC Monza",
   "league": "Serie A",
-  "rating": 1463.2,
+  "rating": 1459.9,
   "points": [
     {
       "date": "2022-07-01",
@@ -918,6 +918,13 @@
       "date": "2026-11-23",
       "rating": 1463.19,
       "opponent": "ACF Fiorentina",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1459.93,
+      "opponent": "AS Roma",
       "competition_id": "I1",
       "event": "match"
     }

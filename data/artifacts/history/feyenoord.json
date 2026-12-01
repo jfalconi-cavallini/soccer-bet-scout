@@ -2,7 +2,7 @@
   "id": "feyenoord",
   "name": "Feyenoord Rotterdam",
   "league": "Eredivisie",
-  "rating": 1549.4,
+  "rating": 1549.9,
   "points": [
     {
       "date": "2021-08-15",
@@ -1668,6 +1668,13 @@
       "rating": 1549.42,
       "opponent": "FC Porto",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1549.91,
+      "opponent": "AFC Ajax",
+      "competition_id": "N1",
       "event": "match"
     }
   ]

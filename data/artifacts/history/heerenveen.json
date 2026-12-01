@@ -2,7 +2,7 @@
   "id": "heerenveen",
   "name": "SC Heerenveen",
   "league": "Eredivisie",
-  "rating": 1511.8,
+  "rating": 1518.9,
   "points": [
     {
       "date": "2021-08-13",
@@ -1317,6 +1317,13 @@
       "date": "2026-11-21",
       "rating": 1511.84,
       "opponent": "FC Groningen",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1518.89,
+      "opponent": "Fortuna Sittard",
       "competition_id": "N1",
       "event": "match"
     }

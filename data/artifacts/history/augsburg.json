@@ -2,7 +2,7 @@
   "id": "augsburg",
   "name": "FC Augsburg",
   "league": "Bundesliga",
-  "rating": 1540.5,
+  "rating": 1561.0,
   "points": [
     {
       "date": "2021-08-14",
@@ -1296,6 +1296,13 @@
       "date": "2026-11-22",
       "rating": 1540.51,
       "opponent": "1. FSV Mainz 05",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": 1561.01,
+      "opponent": "TSG 1899 Hoffenheim",
       "competition_id": "D1",
       "event": "match"
     }
