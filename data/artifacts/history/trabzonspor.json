@@ -2,7 +2,7 @@
   "id": "trabzonspor",
   "name": "Trabzonspor",
   "league": "Super Lig",
-  "rating": 1542.3,
+  "rating": 1546.9,
   "points": [
     {
       "date": "2021-08-16",
@@ -1492,6 +1492,13 @@
       "date": "2026-11-22",
       "rating": 1542.33,
       "opponent": "Eyupspor",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-11-30",
+      "rating": 1546.92,
+      "opponent": "G\u00f6ztepe",
       "competition_id": "T1",
       "event": "match"
     }

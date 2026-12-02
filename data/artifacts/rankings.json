@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:58:10+00:00",
+  "generated_at": "2026-12-02T08:32:47+00:00",
   "teams": [
     {
       "id": "barcelona",
@@ -191,6 +191,17 @@
       "rank": 15
     },
     {
+      "id": "benfica",
+      "name": "Sport Lisboa e Benfica",
+      "rating": 1675.4,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 240,
+      "rank": 16
+    },
+    {
       "id": "porto",
       "name": "FC Porto",
       "rating": 1672.4,
@@ -201,7 +212,7 @@
         "UCL"
       ],
       "played": 223,
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "aston-villa",
@@ -214,17 +225,6 @@
         "UCL"
       ],
       "played": 231,
-      "rank": 17
-    },
-    {
-      "id": "benfica",
-      "name": "Sport Lisboa e Benfica",
-      "rating": 1669.0,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [],
-      "played": 239,
       "rank": 18
     },
     {
@@ -265,6 +265,17 @@
       "rank": 21
     },
     {
+      "id": "milan",
+      "name": "AC Milan",
+      "rating": 1650.2,
+      "league_id": "I1",
+      "league": "Serie A",
+      "country": "Italy",
+      "tournaments": [],
+      "played": 243,
+      "rank": 22
+    },
+    {
       "id": "rb-leipzig",
       "name": "RB Leipzig",
       "rating": 1646.0,
@@ -275,7 +286,7 @@
         "UCL"
       ],
       "played": 222,
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "leverkusen",
@@ -286,7 +297,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 238,
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "newcastle",
@@ -297,17 +308,6 @@
       "country": "England",
       "tournaments": [],
       "played": 220,
-      "rank": 24
-    },
-    {
-      "id": "milan",
-      "name": "AC Milan",
-      "rating": 1644.8,
-      "league_id": "I1",
-      "league": "Serie A",
-      "country": "Italy",
-      "tournaments": [],
-      "played": 242,
       "rank": 25
     },
     {
@@ -466,14 +466,14 @@
     {
       "id": "galatasaray",
       "name": "Galatasaray SK",
-      "rating": 1615.9,
+      "rating": 1614.9,
       "league_id": "T1",
       "league": "Super Lig",
       "country": "Turkey",
       "tournaments": [
         "UCL"
       ],
-      "played": 239,
+      "played": 240,
       "rank": 39
     },
     {
@@ -567,6 +567,17 @@
       "rank": 47
     },
     {
+      "id": "atalanta",
+      "name": "Atalanta BC",
+      "rating": 1582.3,
+      "league_id": "I1",
+      "league": "Serie A",
+      "country": "Italy",
+      "tournaments": [],
+      "played": 250,
+      "rank": 48
+    },
+    {
       "id": "lyon",
       "name": "Olympique Lyonnais",
       "rating": 1582.0,
@@ -575,7 +586,7 @@
       "country": "France",
       "tournaments": [],
       "played": 212,
-      "rank": 48
+      "rank": 49
     },
     {
       "id": "rayo",
@@ -588,17 +599,6 @@
         "UECL"
       ],
       "played": 205,
-      "rank": 49
-    },
-    {
-      "id": "atalanta",
-      "name": "Atalanta BC",
-      "rating": 1576.8,
-      "league_id": "I1",
-      "league": "Serie A",
-      "country": "Italy",
-      "tournaments": [],
-      "played": 249,
       "rank": 50
     },
     {
@@ -832,14 +832,14 @@
     {
       "id": "braga",
       "name": "Sporting Clube de Braga",
-      "rating": 1550.3,
+      "rating": 1551.0,
       "league_id": "P1",
       "league": "Primeira Liga",
       "country": "Portugal",
       "tournaments": [
         "UEL"
       ],
-      "played": 229,
+      "played": 230,
       "rank": 71
     },
     {
@@ -915,25 +915,25 @@
       "rank": 77
     },
     {
+      "id": "trabzonspor",
+      "name": "Trabzonspor",
+      "rating": 1546.9,
+      "league_id": "T1",
+      "league": "Super Lig",
+      "country": "Turkey",
+      "tournaments": [],
+      "played": 209,
+      "rank": 78
+    },
+    {
       "id": "espanyol",
       "name": "RCD Espanyol de Barcelona",
-      "rating": 1543.7,
+      "rating": 1545.8,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [],
       "played": 166,
-      "rank": 78
-    },
-    {
-      "id": "trabzonspor",
-      "name": "Trabzonspor",
-      "rating": 1542.3,
-      "league_id": "T1",
-      "league": "Super Lig",
-      "country": "Turkey",
-      "tournaments": [],
-      "played": 208,
       "rank": 79
     },
     {
@@ -1056,17 +1056,6 @@
       "rank": 89
     },
     {
-      "id": "getafe",
-      "name": "Getafe CF",
-      "rating": 1533.8,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 204,
-      "rank": 90
-    },
-    {
       "id": "deportivo",
       "name": "RC Deportivo La Coru\u00f1a",
       "rating": 1532.7,
@@ -1075,7 +1064,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 14,
-      "rank": 91
+      "rank": 90
     },
     {
       "id": "wolverhampton",
@@ -1086,6 +1075,17 @@
       "country": "England",
       "tournaments": [],
       "played": 190,
+      "rank": 91
+    },
+    {
+      "id": "getafe",
+      "name": "Getafe CF",
+      "rating": 1531.7,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 204,
       "rank": 92
     },
     {
@@ -1135,7 +1135,7 @@
     {
       "id": "besiktas",
       "name": "Besiktas",
-      "rating": 1521.0,
+      "rating": 1522.0,
       "league_id": "T1",
       "league": "Super Lig",
       "country": "Turkey",
@@ -1143,7 +1143,7 @@
         "UEL",
         "UECL"
       ],
-      "played": 222,
+      "played": 223,
       "rank": 97
     },
     {
@@ -1171,17 +1171,6 @@
       "rank": 99
     },
     {
-      "id": "cagliari",
-      "name": "Cagliari Calcio",
-      "rating": 1516.1,
-      "league_id": "I1",
-      "league": "Serie A",
-      "country": "Italy",
-      "tournaments": [],
-      "played": 164,
-      "rank": 100
-    },
-    {
       "id": "nice",
       "name": "OGC Nice",
       "rating": 1515.8,
@@ -1190,7 +1179,7 @@
       "country": "France",
       "tournaments": [],
       "played": 210,
-      "rank": 101
+      "rank": 100
     },
     {
       "id": "hearts",
@@ -1201,7 +1190,7 @@
       "country": "Scotland",
       "tournaments": [],
       "played": 218,
-      "rank": 102
+      "rank": 101
     },
     {
       "id": "torino",
@@ -1212,6 +1201,17 @@
       "country": "Italy",
       "tournaments": [],
       "played": 203,
+      "rank": 102
+    },
+    {
+      "id": "cagliari",
+      "name": "Cagliari Calcio",
+      "rating": 1510.7,
+      "league_id": "I1",
+      "league": "Serie A",
+      "country": "Italy",
+      "tournaments": [],
+      "played": 165,
       "rank": 103
     },
     {
@@ -1286,17 +1286,6 @@
       "rank": 109
     },
     {
-      "id": "famalicao",
-      "name": "FC Famalic\u00e3o",
-      "rating": 1497.7,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [],
-      "played": 181,
-      "rank": 110
-    },
-    {
       "id": "wolfsburg",
       "name": "VfL Wolfsburg",
       "rating": 1496.1,
@@ -1305,7 +1294,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 176,
-      "rank": 111
+      "rank": 110
     },
     {
       "id": "charleroi",
@@ -1318,7 +1307,7 @@
         "UECL"
       ],
       "played": 199,
-      "rank": 112
+      "rank": 111
     },
     {
       "id": "burnley",
@@ -1329,7 +1318,7 @@
       "country": "England",
       "tournaments": [],
       "played": 114,
-      "rank": 113
+      "rank": 112
     },
     {
       "id": "basaksehir",
@@ -1342,7 +1331,7 @@
         "UECL"
       ],
       "played": 221,
-      "rank": 114
+      "rank": 113
     },
     {
       "id": "monchengladbach",
@@ -1353,6 +1342,17 @@
       "country": "Germany",
       "tournaments": [],
       "played": 181,
+      "rank": 114
+    },
+    {
+      "id": "famalicao",
+      "name": "FC Famalic\u00e3o",
+      "rating": 1491.3,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 182,
       "rank": 115
     },
     {
@@ -1462,17 +1462,6 @@
       "rank": 124
     },
     {
-      "id": "lecce",
-      "name": "US Lecce",
-      "rating": 1480.6,
-      "league_id": "I1",
-      "league": "Serie A",
-      "country": "Italy",
-      "tournaments": [],
-      "played": 164,
-      "rank": 125
-    },
-    {
       "id": "sassuolo",
       "name": "US Sassuolo Calcio",
       "rating": 1480.0,
@@ -1481,7 +1470,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 165,
-      "rank": 126
+      "rank": 125
     },
     {
       "id": "arouca",
@@ -1492,7 +1481,7 @@
       "country": "Portugal",
       "tournaments": [],
       "played": 182,
-      "rank": 127
+      "rank": 126
     },
     {
       "id": "elversberg",
@@ -1503,6 +1492,17 @@
       "country": "Germany",
       "tournaments": [],
       "played": 11,
+      "rank": 127
+    },
+    {
+      "id": "lecce",
+      "name": "US Lecce",
+      "rating": 1475.2,
+      "league_id": "I1",
+      "league": "Serie A",
+      "country": "Italy",
+      "tournaments": [],
+      "played": 165,
       "rank": 128
     },
     {
@@ -1539,17 +1539,6 @@
       "rank": 131
     },
     {
-      "id": "goztepe",
-      "name": "G\u00f6ztepe",
-      "rating": 1471.9,
-      "league_id": "T1",
-      "league": "Super Lig",
-      "country": "Turkey",
-      "tournaments": [],
-      "played": 120,
-      "rank": 132
-    },
-    {
       "id": "sint-truiden",
       "name": "Sint-Truidense VV",
       "rating": 1471.8,
@@ -1558,7 +1547,7 @@
       "country": "Belgium",
       "tournaments": [],
       "played": 197,
-      "rank": 133
+      "rank": 132
     },
     {
       "id": "auxerre",
@@ -1569,7 +1558,7 @@
       "country": "France",
       "tournaments": [],
       "played": 118,
-      "rank": 134
+      "rank": 133
     },
     {
       "id": "parma",
@@ -1580,7 +1569,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 89,
-      "rank": 135
+      "rank": 134
     },
     {
       "id": "heidenheim",
@@ -1591,6 +1580,17 @@
       "country": "Germany",
       "tournaments": [],
       "played": 112,
+      "rank": 135
+    },
+    {
+      "id": "goztepe",
+      "name": "G\u00f6ztepe",
+      "rating": 1467.3,
+      "league_id": "T1",
+      "league": "Super Lig",
+      "country": "Turkey",
+      "tournaments": [],
+      "played": 121,
       "rank": 136
     },
     {
@@ -2271,17 +2271,6 @@
       "rank": 195
     },
     {
-      "id": "casa-pia",
-      "name": "Casa Pia AC",
-      "rating": 1387.3,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [],
-      "played": 147,
-      "rank": 196
-    },
-    {
       "id": "levadiakos",
       "name": "Levadeiakos",
       "rating": 1387.3,
@@ -2290,7 +2279,7 @@
       "country": "Greece",
       "tournaments": [],
       "played": 112,
-      "rank": 197
+      "rank": 196
     },
     {
       "id": "konyaspor",
@@ -2301,6 +2290,17 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 195,
+      "rank": 197
+    },
+    {
+      "id": "casa-pia",
+      "name": "Casa Pia AC",
+      "rating": 1386.5,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 148,
       "rank": 198
     },
     {
