@@ -2,7 +2,7 @@
   "id": "liverpool",
   "name": "Liverpool FC",
   "league": "Premier League",
-  "rating": 1743.9,
+  "rating": 1746.6,
   "points": [
     {
       "date": "2021-08-14",
@@ -1856,6 +1856,13 @@
       "date": "2026-11-29",
       "rating": 1743.92,
       "opponent": "Everton FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1746.62,
+      "opponent": "Sunderland AFC",
       "competition_id": "E0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "celtic",
   "name": "Celtic FC",
   "league": "Scottish Premiership",
-  "rating": 1561.0,
+  "rating": 1570.7,
   "points": [
     {
       "date": "2021-07-31",
@@ -1695,6 +1695,13 @@
       "date": "2026-11-29",
       "rating": 1560.97,
       "opponent": "Heart of Midlothian",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1570.68,
+      "opponent": "Dundee FC",
       "competition_id": "SC0",
       "event": "match"
     }

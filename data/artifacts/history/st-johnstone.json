@@ -2,7 +2,7 @@
   "id": "st-johnstone",
   "name": "St Johnstone",
   "league": "Scottish Premiership",
-  "rating": 1341.8,
+  "rating": 1325.2,
   "points": [
     {
       "date": "2021-07-31",
@@ -1205,6 +1205,13 @@
       "date": "2026-11-28",
       "rating": 1341.83,
       "opponent": "Dundee United",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1325.23,
+      "opponent": "St. Mirren FC",
       "competition_id": "SC0",
       "event": "match"
     }

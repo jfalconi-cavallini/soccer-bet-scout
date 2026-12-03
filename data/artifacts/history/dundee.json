@@ -2,7 +2,7 @@
   "id": "dundee",
   "name": "Dundee FC",
   "league": "Scottish Premiership",
-  "rating": 1340.6,
+  "rating": 1330.9,
   "points": [
     {
       "date": "2021-07-31",
@@ -1205,6 +1205,13 @@
       "date": "2026-11-28",
       "rating": 1340.65,
       "opponent": "Aberdeen FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1330.93,
+      "opponent": "Celtic FC",
       "competition_id": "SC0",
       "event": "match"
     }

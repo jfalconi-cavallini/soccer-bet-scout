@@ -2,7 +2,7 @@
   "id": "chelsea",
   "name": "Chelsea FC",
   "league": "Premier League",
-  "rating": 1617.4,
+  "rating": 1620.2,
   "points": [
     {
       "date": "2021-08-14",
@@ -1765,6 +1765,13 @@
       "date": "2026-11-27",
       "rating": 1617.36,
       "opponent": "Nottingham Forest FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1620.16,
+      "opponent": "Crystal Palace FC",
       "competition_id": "E0",
       "event": "match"
     }

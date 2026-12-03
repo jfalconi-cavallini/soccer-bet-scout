@@ -2,7 +2,7 @@
   "id": "aston-villa",
   "name": "Aston Villa FC",
   "league": "Premier League",
-  "rating": 1669.7,
+  "rating": 1670.3,
   "points": [
     {
       "date": "2021-08-14",
@@ -1653,6 +1653,13 @@
       "date": "2026-11-28",
       "rating": 1669.69,
       "opponent": "Ipswich Town FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1670.31,
+      "opponent": "Everton FC",
       "competition_id": "E0",
       "event": "match"
     }

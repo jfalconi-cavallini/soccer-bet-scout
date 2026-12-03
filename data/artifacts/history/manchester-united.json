@@ -2,7 +2,7 @@
   "id": "manchester-united",
   "name": "Manchester United FC",
   "league": "Premier League",
-  "rating": 1634.7,
+  "rating": 1630.8,
   "points": [
     {
       "date": "2021-08-14",
@@ -1772,6 +1772,13 @@
       "date": "2026-11-28",
       "rating": 1634.75,
       "opponent": "Brentford FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1630.78,
+      "opponent": "Newcastle United FC",
       "competition_id": "E0",
       "event": "match"
     }

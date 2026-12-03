@@ -2,7 +2,7 @@
   "id": "dundee-united",
   "name": "Dundee United",
   "league": "Scottish Premiership",
-  "rating": 1391.3,
+  "rating": 1388.9,
   "points": [
     {
       "date": "2021-08-01",
@@ -1226,6 +1226,13 @@
       "date": "2026-11-28",
       "rating": 1391.34,
       "opponent": "St Johnstone",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1388.86,
+      "opponent": "Rangers FC",
       "competition_id": "SC0",
       "event": "match"
     }
