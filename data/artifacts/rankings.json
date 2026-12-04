@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:10:18+00:00",
+  "generated_at": "2026-12-04T19:39:22+00:00",
   "teams": [
     {
       "id": "barcelona",
@@ -335,12 +335,12 @@
     {
       "id": "tottenham",
       "name": "Tottenham Hotspur FC",
-      "rating": 1640.5,
+      "rating": 1636.8,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
       "tournaments": [],
-      "played": 241,
+      "played": 242,
       "rank": 28
     },
     {
@@ -381,6 +381,17 @@
       "rank": 31
     },
     {
+      "id": "fulham",
+      "name": "Fulham FC",
+      "rating": 1630.1,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 165,
+      "rank": 32
+    },
+    {
       "id": "psv",
       "name": "PSV Eindhoven",
       "rating": 1629.0,
@@ -391,17 +402,6 @@
         "UCL"
       ],
       "played": 237,
-      "rank": 32
-    },
-    {
-      "id": "fulham",
-      "name": "Fulham FC",
-      "rating": 1626.4,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 164,
       "rank": 33
     },
     {

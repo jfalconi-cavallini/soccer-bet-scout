@@ -1,6 +1,6 @@
 {
   "from": "2024-07-01",
-  "through": "2026-12-03",
+  "through": "2026-12-04",
   "seasons": [
     "2024-25",
     "2025-26",
@@ -8,68 +8,68 @@
   ],
   "rule": "Each match uses Elo and attack/defense from earlier dates only. The match, later matches, and other matches on the same day are left out. League-average rates are that competition's results before the date. Bookmaker figures are closing prices from football-data.co.uk, with the overround removed, on the matches that have them. The overall table is domestic leagues. Champions League, Europa League, and Conference League are scored separately. A cup mismatch is an Elo gap above 200 or a closing price above 75% on one side.",
   "overall": {
-    "matches": 8437,
-    "model_brier": 0.6005,
+    "matches": 8438,
+    "model_brier": 0.6006,
     "model_log_loss": 1.0054,
     "model_rps": 0.2069,
-    "model_accuracy": 0.5188,
-    "rates_brier": 0.6499,
+    "model_accuracy": 0.5187,
+    "rates_brier": 0.65,
     "rates_log_loss": 1.074,
     "rates_rps": 0.2312,
-    "rates_accuracy": 0.4336,
-    "odds_matches": 8176,
+    "rates_accuracy": 0.4335,
+    "odds_matches": 8177,
     "odds_books": {
       "pinnacle": 5013,
-      "bet365": 3163
+      "bet365": 3164
     },
     "model_on_odds_brier": 0.5996,
     "model_on_odds_log_loss": 1.0041,
     "model_on_odds_rps": 0.2064,
-    "model_on_odds_accuracy": 0.5201,
+    "model_on_odds_accuracy": 0.52,
     "book_brier": 0.5692,
     "book_log_loss": 0.9589,
     "book_rps": 0.1926,
-    "book_accuracy": 0.5438
+    "book_accuracy": 0.5437
   },
   "by_league": [
     {
       "id": "E0",
       "name": "Premier League",
-      "matches": 889,
-      "model_brier": 0.6118,
-      "model_log_loss": 1.0207,
-      "model_rps": 0.2096,
-      "model_accuracy": 0.4994,
-      "rates_brier": 0.6559,
-      "rates_log_loss": 1.0829,
-      "rates_rps": 0.2308,
-      "rates_accuracy": 0.4196,
-      "odds_matches": 889,
+      "matches": 890,
+      "model_brier": 0.612,
+      "model_log_loss": 1.0209,
+      "model_rps": 0.2095,
+      "model_accuracy": 0.4989,
+      "rates_brier": 0.6562,
+      "rates_log_loss": 1.0833,
+      "rates_rps": 0.2307,
+      "rates_accuracy": 0.4191,
+      "odds_matches": 890,
       "odds_books": {
         "pinnacle": 590,
-        "bet365": 299
+        "bet365": 300
       },
-      "model_on_odds_brier": 0.6118,
-      "model_on_odds_log_loss": 1.0207,
-      "model_on_odds_rps": 0.2096,
-      "model_on_odds_accuracy": 0.4994,
-      "book_brier": 0.5954,
-      "book_log_loss": 0.9951,
+      "model_on_odds_brier": 0.612,
+      "model_on_odds_log_loss": 1.0209,
+      "model_on_odds_rps": 0.2095,
+      "model_on_odds_accuracy": 0.4989,
+      "book_brier": 0.5957,
+      "book_log_loss": 0.9955,
       "book_rps": 0.2015,
-      "book_accuracy": 0.5174,
+      "book_accuracy": 0.5169,
       "markets": [
         {
           "market": "over_2.5",
           "label": "Over 2.5",
-          "count": 889,
+          "count": 890,
           "predicted": 0.563,
-          "actual": 0.548,
-          "brier": 0.2497
+          "actual": 0.547,
+          "brier": 0.2496
         },
         {
           "market": "btts",
           "label": "Both teams to score",
-          "count": 889,
+          "count": 890,
           "predicted": 0.586,
           "actual": 0.558,
           "brier": 0.2485
@@ -77,15 +77,15 @@
         {
           "market": "1h_btts",
           "label": "1H Both teams to score",
-          "count": 889,
+          "count": 890,
           "predicted": 0.235,
           "actual": 0.193,
-          "brier": 0.1594
+          "brier": 0.1592
         },
         {
           "market": "1h_over_0.5",
           "label": "1H Over 0.5",
-          "count": 889,
+          "count": 890,
           "predicted": 0.717,
           "actual": 0.731,
           "brier": 0.195
@@ -93,10 +93,10 @@
         {
           "market": "btts_over_2.5",
           "label": "Both teams to score and over 2.5",
-          "count": 889,
+          "count": 890,
           "predicted": 0.467,
-          "actual": 0.438,
-          "brier": 0.2484
+          "actual": 0.437,
+          "brier": 0.2482
         }
       ]
     },
@@ -898,34 +898,34 @@
     },
     {
       "season": "2026-27",
-      "matches": 1252,
-      "model_brier": 0.5967,
-      "model_log_loss": 0.9999,
-      "model_rps": 0.2118,
-      "model_accuracy": 0.5319,
-      "rates_brier": 0.6456,
-      "rates_log_loss": 1.0664,
-      "rates_rps": 0.2367,
-      "rates_accuracy": 0.4393,
-      "odds_matches": 1252,
+      "matches": 1253,
+      "model_brier": 0.5968,
+      "model_log_loss": 1.0,
+      "model_rps": 0.2117,
+      "model_accuracy": 0.5315,
+      "rates_brier": 0.6458,
+      "rates_log_loss": 1.0667,
+      "rates_rps": 0.2366,
+      "rates_accuracy": 0.4389,
+      "odds_matches": 1253,
       "odds_books": {
-        "bet365": 1252
+        "bet365": 1253
       },
-      "model_on_odds_brier": 0.5967,
-      "model_on_odds_log_loss": 0.9999,
-      "model_on_odds_rps": 0.2118,
-      "model_on_odds_accuracy": 0.5319,
-      "book_brier": 0.5549,
-      "book_log_loss": 0.9391,
+      "model_on_odds_brier": 0.5968,
+      "model_on_odds_log_loss": 1.0,
+      "model_on_odds_rps": 0.2117,
+      "model_on_odds_accuracy": 0.5315,
+      "book_brier": 0.5552,
+      "book_log_loss": 0.9395,
       "book_rps": 0.1935,
-      "book_accuracy": 0.5591
+      "book_accuracy": 0.5587
     }
   ],
   "markets": [
     {
       "market": "home",
       "label": "Home win",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.422,
       "actual": 0.434,
       "brier": 0.2189,
@@ -947,7 +947,7 @@
         {
           "from": 0.4,
           "to": 0.6,
-          "count": 4119,
+          "count": 4120,
           "predicted": 0.48,
           "actual": 0.521
         },
@@ -970,7 +970,7 @@
     {
       "market": "draw",
       "label": "Draw",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.268,
       "actual": 0.249,
       "brier": 0.1867,
@@ -985,7 +985,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 8205,
+          "count": 8206,
           "predicted": 0.271,
           "actual": 0.253
         },
@@ -1015,10 +1015,10 @@
     {
       "market": "away",
       "label": "Away win",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.31,
       "actual": 0.317,
-      "brier": 0.195,
+      "brier": 0.1949,
       "bins": [
         {
           "from": 0.0,
@@ -1030,7 +1030,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 5659,
+          "count": 5660,
           "predicted": 0.297,
           "actual": 0.293
         },
@@ -1060,7 +1060,7 @@
     {
       "market": "over_2.5",
       "label": "Over 2.5",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.525,
       "actual": 0.542,
       "brier": 0.2459,
@@ -1082,7 +1082,7 @@
         {
           "from": 0.4,
           "to": 0.6,
-          "count": 5566,
+          "count": 5567,
           "predicted": 0.506,
           "actual": 0.527
         },
@@ -1105,7 +1105,7 @@
     {
       "market": "btts",
       "label": "Both teams to score",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.556,
       "actual": 0.541,
       "brier": 0.2484,
@@ -1127,7 +1127,7 @@
         {
           "from": 0.4,
           "to": 0.6,
-          "count": 5912,
+          "count": 5913,
           "predicted": 0.525,
           "actual": 0.521
         },
@@ -1150,7 +1150,7 @@
     {
       "market": "1h_home",
       "label": "1H Home win",
-      "count": 8173,
+      "count": 8174,
       "predicted": 0.321,
       "actual": 0.348,
       "brier": 0.2158,
@@ -1165,7 +1165,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 6298,
+          "count": 6299,
           "predicted": 0.303,
           "actual": 0.316
         },
@@ -1195,9 +1195,9 @@
     {
       "market": "1h_draw",
       "label": "1H Draw",
-      "count": 8173,
+      "count": 8174,
       "predicted": 0.428,
-      "actual": 0.393,
+      "actual": 0.392,
       "brier": 0.2377,
       "bins": [
         {
@@ -1217,7 +1217,7 @@
         {
           "from": 0.4,
           "to": 0.6,
-          "count": 6112,
+          "count": 6113,
           "predicted": 0.447,
           "actual": 0.413
         },
@@ -1240,7 +1240,7 @@
     {
       "market": "1h_away",
       "label": "1H Away win",
-      "count": 8173,
+      "count": 8174,
       "predicted": 0.251,
       "actual": 0.26,
       "brier": 0.1838,
@@ -1255,7 +1255,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 5746,
+          "count": 5747,
           "predicted": 0.272,
           "actual": 0.292
         },
@@ -1285,7 +1285,7 @@
     {
       "market": "1h_btts",
       "label": "1H Both teams to score",
-      "count": 8173,
+      "count": 8174,
       "predicted": 0.219,
       "actual": 0.2,
       "brier": 0.1607,
@@ -1293,7 +1293,7 @@
         {
           "from": 0.0,
           "to": 0.2,
-          "count": 3110,
+          "count": 3111,
           "predicted": 0.169,
           "actual": 0.173
         },
@@ -1330,7 +1330,7 @@
     {
       "market": "1h_over_0.5",
       "label": "1H Over 0.5",
-      "count": 8173,
+      "count": 8174,
       "predicted": 0.699,
       "actual": 0.723,
       "brier": 0.1991,
@@ -1359,7 +1359,7 @@
         {
           "from": 0.6,
           "to": 0.8,
-          "count": 7397,
+          "count": 7398,
           "predicted": 0.701,
           "actual": 0.727
         },
@@ -1375,9 +1375,9 @@
     {
       "market": "1h_over_1.5",
       "label": "1H Over 1.5",
-      "count": 8173,
+      "count": 8174,
       "predicted": 0.367,
-      "actual": 0.357,
+      "actual": 0.356,
       "brier": 0.2274,
       "bins": [
         {
@@ -1390,7 +1390,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 5490,
+          "count": 5491,
           "predicted": 0.326,
           "actual": 0.328
         },
@@ -1420,7 +1420,7 @@
     {
       "market": "home_win_btts",
       "label": "Home win and both teams to score",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.207,
       "actual": 0.201,
       "brier": 0.1558,
@@ -1428,7 +1428,7 @@
         {
           "from": 0.0,
           "to": 0.2,
-          "count": 4266,
+          "count": 4267,
           "predicted": 0.156,
           "actual": 0.148
         },
@@ -1465,7 +1465,7 @@
     {
       "market": "home_win_over_2.5",
       "label": "Home win and over 2.5",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.267,
       "actual": 0.275,
       "brier": 0.1845,
@@ -1480,7 +1480,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 5480,
+          "count": 5481,
           "predicted": 0.28,
           "actual": 0.288
         },
@@ -1510,7 +1510,7 @@
     {
       "market": "btts_over_2.5",
       "label": "Both teams to score and over 2.5",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.431,
       "actual": 0.427,
       "brier": 0.2446,
@@ -1525,7 +1525,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 3109,
+          "count": 3110,
           "predicted": 0.342,
           "actual": 0.385
         },
@@ -1555,10 +1555,10 @@
     {
       "market": "dc_1x",
       "label": "Home or draw",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.69,
       "actual": 0.683,
-      "brier": 0.195,
+      "brier": 0.1949,
       "bins": [
         {
           "from": 0.0,
@@ -1584,7 +1584,7 @@
         {
           "from": 0.6,
           "to": 0.8,
-          "count": 5660,
+          "count": 5661,
           "predicted": 0.703,
           "actual": 0.707
         },
@@ -1600,7 +1600,7 @@
     {
       "market": "dc_1x_over_2.5",
       "label": "Home or draw and over 2.5",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.334,
       "actual": 0.348,
       "brier": 0.2129,
@@ -1615,7 +1615,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 5801,
+          "count": 5802,
           "predicted": 0.303,
           "actual": 0.308
         },
@@ -1645,7 +1645,7 @@
     {
       "market": "ah_home_-1.5",
       "label": "Home -1.5",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.221,
       "actual": 0.226,
       "brier": 0.1592,
@@ -1660,7 +1660,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 4151,
+          "count": 4152,
           "predicted": 0.27,
           "actual": 0.298
         },
@@ -1690,7 +1690,7 @@
     {
       "market": "ah_home_-1",
       "label": "Home -1",
-      "count": 8437,
+      "count": 8438,
       "predicted": 0.221,
       "actual": 0.226,
       "brier": 0.1592,
@@ -1705,7 +1705,7 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 4151,
+          "count": 4152,
           "predicted": 0.27,
           "actual": 0.298
         },
@@ -1741,7 +1741,7 @@
     "Over 2.5 in the 20% to 40% band averages 35.3%, and the results landed 44.4%. The price is lower than the results.",
     "Both teams to score in the 60% to 80% band averages 64.6%, and the results landed 59.3%. The price is higher than the results.",
     "1H Home win in the 40% to 60% band averages 45.2%, and the results landed 54.8%. The price is lower than the results.",
-    "1H Draw averages 42.8%, and the results landed 39.3%. The price is higher than the results.",
+    "1H Draw averages 42.8%, and the results landed 39.2%. The price is higher than the results.",
     "Home win and over 2.5 in the 40% to 60% band averages 45.7%, and the results landed 54.4%. The price is lower than the results.",
     "Both teams to score and over 2.5 in the 60% to 80% band averages 63.4%, and the results landed 56.3%. The price is higher than the results.",
     "Home or draw in the 40% to 60% band averages 53.5%, and the results landed 43.3%. The price is higher than the results.",
@@ -1862,5 +1862,5 @@
     "book_rps": null,
     "book_accuracy": null
   },
-  "generated_at": "2026-12-03T13:13:13+00:00"
+  "generated_at": "2026-12-04T19:41:55+00:00"
 }
