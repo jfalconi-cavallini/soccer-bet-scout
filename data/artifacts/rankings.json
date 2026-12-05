@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:39:22+00:00",
+  "generated_at": "2026-12-05T19:08:52+00:00",
   "teams": [
     {
       "id": "barcelona",
@@ -615,12 +615,12 @@
     {
       "id": "alaves",
       "name": "Deportivo Alav\u00e9s",
-      "rating": 1575.7,
+      "rating": 1572.4,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [],
-      "played": 166,
+      "played": 167,
       "rank": 52
     },
     {
@@ -893,6 +893,17 @@
       "rank": 75
     },
     {
+      "id": "espanyol",
+      "name": "RCD Espanyol de Barcelona",
+      "rating": 1549.2,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 167,
+      "rank": 76
+    },
+    {
       "id": "girona",
       "name": "Girona FC",
       "rating": 1548.5,
@@ -901,7 +912,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 160,
-      "rank": 76
+      "rank": 77
     },
     {
       "id": "brest",
@@ -912,7 +923,7 @@
       "country": "France",
       "tournaments": [],
       "played": 200,
-      "rank": 77
+      "rank": 78
     },
     {
       "id": "trabzonspor",
@@ -923,17 +934,6 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 209,
-      "rank": 78
-    },
-    {
-      "id": "espanyol",
-      "name": "RCD Espanyol de Barcelona",
-      "rating": 1545.8,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 166,
       "rank": 79
     },
     {
