@@ -2,7 +2,7 @@
   "id": "racing-santander",
   "name": "Real Racing Club de Santander",
   "league": "La Liga",
-  "rating": 1535.7,
+  "rating": 1522.1,
   "points": [
     {
       "date": "2026-07-01",
@@ -106,6 +106,13 @@
       "date": "2026-11-27",
       "rating": 1535.67,
       "opponent": "Levante UD",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1522.09,
+      "opponent": "RC Deportivo La Coru\u00f1a",
       "competition_id": "SP1",
       "event": "match"
     }

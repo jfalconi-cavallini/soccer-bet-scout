@@ -2,7 +2,7 @@
   "id": "rayo",
   "name": "Rayo Vallecano de Madrid",
   "league": "La Liga",
-  "rating": 1579.8,
+  "rating": 1586.9,
   "points": [
     {
       "date": "2021-08-15",
@@ -1471,6 +1471,13 @@
       "date": "2026-11-28",
       "rating": 1579.85,
       "opponent": "Real Betis Balompi\u00e9",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1586.86,
+      "opponent": "Levante UD",
       "competition_id": "SP1",
       "event": "match"
     }

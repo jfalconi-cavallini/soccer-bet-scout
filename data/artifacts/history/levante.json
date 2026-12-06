@@ -2,7 +2,7 @@
   "id": "levante",
   "name": "Levante UD",
   "league": "La Liga",
-  "rating": 1527.8,
+  "rating": 1520.8,
   "points": [
     {
       "date": "2021-08-14",
@@ -666,6 +666,13 @@
       "date": "2026-11-27",
       "rating": 1527.8,
       "opponent": "Real Racing Club de Santander",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1520.79,
+      "opponent": "Rayo Vallecano de Madrid",
       "competition_id": "SP1",
       "event": "match"
     }
