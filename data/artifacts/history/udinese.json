@@ -2,7 +2,7 @@
   "id": "udinese",
   "name": "Udinese Calcio",
   "league": "Serie A",
-  "rating": 1498.4,
+  "rating": 1496.6,
   "points": [
     {
       "date": "2021-08-22",
@@ -1457,6 +1457,13 @@
       "date": "2026-11-29",
       "rating": 1498.36,
       "opponent": "ACF Fiorentina",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1496.57,
+      "opponent": "Juventus FC",
       "competition_id": "I1",
       "event": "match"
     }

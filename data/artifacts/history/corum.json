@@ -2,7 +2,7 @@
   "id": "corum",
   "name": "Corum",
   "league": "Super Lig",
-  "rating": 1387.6,
+  "rating": 1386.6,
   "points": [
     {
       "date": "2026-07-01",
@@ -99,6 +99,13 @@
       "date": "2026-11-29",
       "rating": 1387.64,
       "opponent": "Kocaelispor",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1386.6,
+      "opponent": "Trabzonspor",
       "competition_id": "T1",
       "event": "match"
     }

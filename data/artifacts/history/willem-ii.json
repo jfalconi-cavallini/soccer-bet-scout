@@ -2,7 +2,7 @@
   "id": "willem-ii",
   "name": "Willem II Tilburg",
   "league": "Eredivisie",
-  "rating": 1307.6,
+  "rating": 1316.3,
   "points": [
     {
       "date": "2021-08-15",
@@ -610,6 +610,13 @@
       "date": "2026-11-27",
       "rating": 1307.63,
       "opponent": "FC Groningen",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1316.34,
+      "opponent": "Feyenoord Rotterdam",
       "competition_id": "N1",
       "event": "match"
     }

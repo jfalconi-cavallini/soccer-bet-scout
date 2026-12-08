@@ -2,7 +2,7 @@
   "id": "manchester-united",
   "name": "Manchester United FC",
   "league": "Premier League",
-  "rating": 1630.8,
+  "rating": 1635.0,
   "points": [
     {
       "date": "2021-08-14",
@@ -1779,6 +1779,13 @@
       "date": "2026-12-02",
       "rating": 1630.78,
       "opponent": "Newcastle United FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1634.99,
+      "opponent": "Coventry City FC",
       "competition_id": "E0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "freiburg",
   "name": "SC Freiburg",
   "league": "Bundesliga",
-  "rating": 1596.3,
+  "rating": 1593.7,
   "points": [
     {
       "date": "2021-08-14",
@@ -1429,6 +1429,13 @@
       "date": "2026-11-29",
       "rating": 1596.33,
       "opponent": "RB Leipzig",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1593.72,
+      "opponent": "TSG 1899 Hoffenheim",
       "competition_id": "D1",
       "event": "match"
     }

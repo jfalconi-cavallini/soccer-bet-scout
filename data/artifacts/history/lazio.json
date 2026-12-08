@@ -2,7 +2,7 @@
   "id": "lazio",
   "name": "Lazio Roma",
   "league": "Serie A",
-  "rating": 1642.6,
+  "rating": 1636.5,
   "points": [
     {
       "date": "2021-08-21",
@@ -1723,6 +1723,13 @@
       "date": "2026-11-28",
       "rating": 1642.62,
       "opponent": "Torino FC",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1636.48,
+      "opponent": "Atalanta BC",
       "competition_id": "I1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "moreirense",
   "name": "Moreirense FC",
   "league": "Primeira Liga",
-  "rating": 1423.3,
+  "rating": 1416.1,
   "points": [
     {
       "date": "2021-08-07",
@@ -1072,6 +1072,13 @@
       "date": "2026-11-28",
       "rating": 1423.31,
       "opponent": "CD Santa Clara",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-07",
+      "rating": 1416.09,
+      "opponent": "FC Alverca",
       "competition_id": "P1",
       "event": "match"
     }

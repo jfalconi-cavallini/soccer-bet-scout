@@ -2,7 +2,7 @@
   "id": "galatasaray",
   "name": "Galatasaray SK",
   "league": "Super Lig",
-  "rating": 1614.9,
+  "rating": 1611.5,
   "points": [
     {
       "date": "2021-08-16",
@@ -1716,6 +1716,13 @@
       "date": "2026-11-30",
       "rating": 1614.9,
       "opponent": "Besiktas",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-04",
+      "rating": 1611.49,
+      "opponent": "\u00c7aykur Rizespor",
       "competition_id": "T1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "st-mirren",
   "name": "St. Mirren FC",
   "league": "Scottish Premiership",
-  "rating": 1321.4,
+  "rating": 1309.9,
   "points": [
     {
       "date": "2021-07-31",
@@ -1506,6 +1506,13 @@
       "date": "2026-12-02",
       "rating": 1321.36,
       "opponent": "St Johnstone",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1309.93,
+      "opponent": "Heart of Midlothian",
       "competition_id": "SC0",
       "event": "match"
     }

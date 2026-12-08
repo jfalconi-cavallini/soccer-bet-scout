@@ -2,7 +2,7 @@
   "id": "alanyaspor",
   "name": "Alanyaspor",
   "league": "Super Lig",
-  "rating": 1359.5,
+  "rating": 1362.5,
   "points": [
     {
       "date": "2021-08-15",
@@ -1401,6 +1401,13 @@
       "date": "2026-11-27",
       "rating": 1359.45,
       "opponent": "Konyaspor",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1362.46,
+      "opponent": "Amedspor",
       "competition_id": "T1",
       "event": "match"
     }

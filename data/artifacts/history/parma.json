@@ -2,7 +2,7 @@
   "id": "parma",
   "name": "Parma Calcio 1913",
   "league": "Serie A",
-  "rating": 1470.0,
+  "rating": 1469.5,
   "points": [
     {
       "date": "2024-07-01",
@@ -645,6 +645,13 @@
       "date": "2026-11-28",
       "rating": 1469.96,
       "opponent": "Frosinone Calcio",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1469.49,
+      "opponent": "AC Milan",
       "competition_id": "I1",
       "event": "match"
     }

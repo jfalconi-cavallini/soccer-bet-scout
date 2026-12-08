@@ -2,7 +2,7 @@
   "id": "rennes",
   "name": "Stade Rennais FC 1901",
   "league": "Ligue 1",
-  "rating": 1560.1,
+  "rating": 1563.6,
   "points": [
     {
       "date": "2021-08-08",
@@ -1534,6 +1534,13 @@
       "date": "2026-11-29",
       "rating": 1560.06,
       "opponent": "Toulouse FC",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1563.65,
+      "opponent": "Stade Brestois 29",
       "competition_id": "F1",
       "event": "match"
     }

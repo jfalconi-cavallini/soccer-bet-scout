@@ -2,7 +2,7 @@
   "id": "lille",
   "name": "Lille OSC",
   "league": "Ligue 1",
-  "rating": 1570.9,
+  "rating": 1570.2,
   "points": [
     {
       "date": "2021-08-08",
@@ -1625,6 +1625,13 @@
       "date": "2026-11-28",
       "rating": 1570.9,
       "opponent": "Le Mans FC",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1570.21,
+      "opponent": "AJ Auxerre",
       "competition_id": "F1",
       "event": "match"
     }

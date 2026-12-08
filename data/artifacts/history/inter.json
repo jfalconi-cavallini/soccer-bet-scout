@@ -2,7 +2,7 @@
   "id": "inter",
   "name": "FC Internazionale Milano",
   "league": "Serie A",
-  "rating": 1749.0,
+  "rating": 1744.4,
   "points": [
     {
       "date": "2021-08-21",
@@ -1870,6 +1870,13 @@
       "date": "2026-11-28",
       "rating": 1748.96,
       "opponent": "Genoa CFC",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1744.38,
+      "opponent": "Frosinone Calcio",
       "competition_id": "I1",
       "event": "match"
     }

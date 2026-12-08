@@ -2,7 +2,7 @@
   "id": "casa-pia",
   "name": "Casa Pia AC",
   "league": "Primeira Liga",
-  "rating": 1386.5,
+  "rating": 1391.5,
   "points": [
     {
       "date": "2022-07-01",
@@ -1072,6 +1072,13 @@
       "date": "2026-11-30",
       "rating": 1386.52,
       "opponent": "Sporting Clube de Braga",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1391.48,
+      "opponent": "Rio Ave FC",
       "competition_id": "P1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "sparta",
   "name": "Sparta Rotterdam",
   "league": "Eredivisie",
-  "rating": 1403.4,
+  "rating": 1388.9,
   "points": [
     {
       "date": "2021-08-15",
@@ -1324,6 +1324,13 @@
       "date": "2026-11-28",
       "rating": 1403.37,
       "opponent": "SC Cambuur-Leeuwarden",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1388.85,
+      "opponent": "Nijmegen",
       "competition_id": "N1",
       "event": "match"
     }

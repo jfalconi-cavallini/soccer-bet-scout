@@ -2,7 +2,7 @@
   "id": "toulouse",
   "name": "Toulouse FC",
   "league": "Ligue 1",
-  "rating": 1549.6,
+  "rating": 1545.6,
   "points": [
     {
       "date": "2022-07-01",
@@ -1156,6 +1156,13 @@
       "date": "2026-11-29",
       "rating": 1549.58,
       "opponent": "Stade Rennais FC 1901",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-04",
+      "rating": 1545.6,
+      "opponent": "Paris Saint-Germain FC",
       "competition_id": "F1",
       "event": "match"
     }

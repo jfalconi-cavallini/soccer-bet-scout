@@ -2,7 +2,7 @@
   "id": "malaga",
   "name": "M\u00e1laga CF",
   "league": "La Liga",
-  "rating": 1474.7,
+  "rating": 1466.5,
   "points": [
     {
       "date": "2026-07-01",
@@ -106,6 +106,13 @@
       "date": "2026-11-28",
       "rating": 1474.66,
       "opponent": "Athletic Club",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-07",
+      "rating": 1466.54,
+      "opponent": "Sevilla FC",
       "competition_id": "SP1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "roma",
   "name": "AS Roma",
   "league": "Serie A",
-  "rating": 1703.2,
+  "rating": 1699.9,
   "points": [
     {
       "date": "2021-08-22",
@@ -1870,6 +1870,13 @@
       "date": "2026-11-29",
       "rating": 1703.24,
       "opponent": "AC Monza",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-04",
+      "rating": 1699.95,
+      "opponent": "Bologna FC 1909",
       "competition_id": "I1",
       "event": "match"
     }

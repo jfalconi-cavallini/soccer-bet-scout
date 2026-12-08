@@ -2,7 +2,7 @@
   "id": "sunderland",
   "name": "Sunderland AFC",
   "league": "Premier League",
-  "rating": 1585.0,
+  "rating": 1594.2,
   "points": [
     {
       "date": "2025-07-01",
@@ -372,6 +372,13 @@
       "date": "2026-12-02",
       "rating": 1584.98,
       "opponent": "Liverpool FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1594.21,
+      "opponent": "Newcastle United FC",
       "competition_id": "E0",
       "event": "match"
     }

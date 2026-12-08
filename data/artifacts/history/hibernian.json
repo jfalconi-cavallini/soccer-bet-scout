@@ -2,7 +2,7 @@
   "id": "hibernian",
   "name": "Hibernian FC",
   "league": "Scottish Premiership",
-  "rating": 1409.2,
+  "rating": 1403.2,
   "points": [
     {
       "date": "2021-08-01",
@@ -1520,6 +1520,13 @@
       "date": "2026-12-02",
       "rating": 1409.21,
       "opponent": "Kilmarnock FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-07",
+      "rating": 1403.16,
+      "opponent": "Rangers FC",
       "competition_id": "SC0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "lyon",
   "name": "Olympique Lyonnais",
   "league": "Ligue 1",
-  "rating": 1582.0,
+  "rating": 1585.1,
   "points": [
     {
       "date": "2021-08-07",
@@ -1520,6 +1520,13 @@
       "date": "2026-11-29",
       "rating": 1581.97,
       "opponent": "AS Monaco FC",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1585.06,
+      "opponent": "ES Troyes AC",
       "competition_id": "F1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "atromitos",
   "name": "Atromitos",
   "league": "Super League Greece",
-  "rating": 1372.4,
+  "rating": 1366.4,
   "points": [
     {
       "date": "2021-09-12",
@@ -1282,6 +1282,13 @@
       "date": "2026-11-29",
       "rating": 1372.37,
       "opponent": "Panathinaikos",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-07",
+      "rating": 1366.38,
+      "opponent": "Panetolikos",
       "competition_id": "G1",
       "event": "match"
     }

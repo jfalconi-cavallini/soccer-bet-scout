@@ -2,7 +2,7 @@
   "id": "rio-ave",
   "name": "Rio Ave FC",
   "league": "Primeira Liga",
-  "rating": 1381.0,
+  "rating": 1376.1,
   "points": [
     {
       "date": "2022-07-01",
@@ -1072,6 +1072,13 @@
       "date": "2026-11-28",
       "rating": 1381.05,
       "opponent": "FC Arouca",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1376.09,
+      "opponent": "Casa Pia AC",
       "competition_id": "P1",
       "event": "match"
     }

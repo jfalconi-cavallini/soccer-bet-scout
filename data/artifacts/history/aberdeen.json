@@ -2,7 +2,7 @@
   "id": "aberdeen",
   "name": "Aberdeen FC",
   "league": "Scottish Premiership",
-  "rating": 1345.3,
+  "rating": 1339.9,
   "points": [
     {
       "date": "2021-08-01",
@@ -1534,6 +1534,13 @@
       "date": "2026-12-02",
       "rating": 1345.29,
       "opponent": "Heart of Midlothian",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1339.85,
+      "opponent": "Dundee United",
       "competition_id": "SC0",
       "event": "match"
     }

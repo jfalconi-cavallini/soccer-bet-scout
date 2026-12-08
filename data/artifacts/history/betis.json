@@ -2,7 +2,7 @@
   "id": "betis",
   "name": "Real Betis Balompi\u00e9",
   "league": "La Liga",
-  "rating": 1652.0,
+  "rating": 1658.5,
   "points": [
     {
       "date": "2021-08-14",
@@ -1800,6 +1800,13 @@
       "date": "2026-11-28",
       "rating": 1652.03,
       "opponent": "Rayo Vallecano de Madrid",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1658.49,
+      "opponent": "Club Atl\u00e9tico de Madrid",
       "competition_id": "SP1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "academico-viseu",
   "name": "Acad\u00e9mico de Viseu FC",
   "league": "Primeira Liga",
-  "rating": 1416.8,
+  "rating": 1411.5,
   "points": [
     {
       "date": "2026-07-01",
@@ -92,6 +92,13 @@
       "date": "2026-11-28",
       "rating": 1416.76,
       "opponent": "FC Alverca",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1411.53,
+      "opponent": "FC Famalic\u00e3o",
       "competition_id": "P1",
       "event": "match"
     }

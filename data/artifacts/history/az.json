@@ -2,7 +2,7 @@
   "id": "az",
   "name": "AZ Alkmaar",
   "league": "Eredivisie",
-  "rating": 1535.2,
+  "rating": 1533.6,
   "points": [
     {
       "date": "2021-08-14",
@@ -1632,6 +1632,13 @@
       "date": "2026-11-29",
       "rating": 1535.2,
       "opponent": "PEC Zwolle",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1533.6,
+      "opponent": "PSV Eindhoven",
       "competition_id": "N1",
       "event": "match"
     }

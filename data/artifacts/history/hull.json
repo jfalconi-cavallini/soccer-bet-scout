@@ -2,7 +2,7 @@
   "id": "hull",
   "name": "Hull City AFC",
   "league": "Premier League",
-  "rating": 1577.7,
+  "rating": 1592.9,
   "points": [
     {
       "date": "2026-07-01",
@@ -99,6 +99,13 @@
       "date": "2026-12-02",
       "rating": 1577.72,
       "opponent": "Nottingham Forest FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1592.86,
+      "opponent": "AFC Bournemouth",
       "competition_id": "E0",
       "event": "match"
     }

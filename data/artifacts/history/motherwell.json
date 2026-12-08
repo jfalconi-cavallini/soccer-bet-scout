@@ -2,7 +2,7 @@
   "id": "motherwell",
   "name": "Motherwell FC",
   "league": "Scottish Premiership",
-  "rating": 1416.5,
+  "rating": 1404.7,
   "points": [
     {
       "date": "2021-08-01",
@@ -1478,6 +1478,13 @@
       "date": "2026-12-02",
       "rating": 1416.54,
       "opponent": "Falkirk FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1404.74,
+      "opponent": "Kilmarnock FC",
       "competition_id": "SC0",
       "event": "match"
     }

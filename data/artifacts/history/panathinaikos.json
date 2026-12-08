@@ -2,7 +2,7 @@
   "id": "panathinaikos",
   "name": "Panathinaikos",
   "league": "Super League Greece",
-  "rating": 1551.5,
+  "rating": 1557.2,
   "points": [
     {
       "date": "2021-09-11",
@@ -1520,6 +1520,13 @@
       "date": "2026-11-29",
       "rating": 1551.51,
       "opponent": "Atromitos",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1557.24,
+      "opponent": "Aris Saloniki",
       "competition_id": "G1",
       "event": "match"
     }

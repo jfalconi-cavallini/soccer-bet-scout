@@ -2,7 +2,7 @@
   "id": "fortuna-sittard",
   "name": "Fortuna Sittard",
   "league": "Eredivisie",
-  "rating": 1412.0,
+  "rating": 1410.9,
   "points": [
     {
       "date": "2021-08-14",
@@ -1324,6 +1324,13 @@
       "date": "2026-11-29",
       "rating": 1412.03,
       "opponent": "SC Heerenveen",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1410.93,
+      "opponent": "PEC Zwolle",
       "competition_id": "N1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "kalamata",
   "name": "Kalamata",
   "league": "Super League Greece",
-  "rating": 1329.4,
+  "rating": 1340.0,
   "points": [
     {
       "date": "2026-07-01",
@@ -92,6 +92,13 @@
       "date": "2026-11-28",
       "rating": 1329.35,
       "opponent": "AE Kifisias",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1340.01,
+      "opponent": "Levadeiakos",
       "competition_id": "G1",
       "event": "match"
     }

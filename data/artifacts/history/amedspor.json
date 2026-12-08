@@ -2,7 +2,7 @@
   "id": "amedspor",
   "name": "Amedspor",
   "league": "Super Lig",
-  "rating": 1420.0,
+  "rating": 1417.0,
   "points": [
     {
       "date": "2026-07-01",
@@ -99,6 +99,13 @@
       "date": "2026-11-28",
       "rating": 1419.97,
       "opponent": "Gaziantep FK",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1416.97,
+      "opponent": "Alanyaspor",
       "competition_id": "T1",
       "event": "match"
     }

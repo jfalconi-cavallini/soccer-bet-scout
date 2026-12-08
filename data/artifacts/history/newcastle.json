@@ -2,7 +2,7 @@
   "id": "newcastle",
   "name": "Newcastle United FC",
   "league": "Premier League",
-  "rating": 1649.5,
+  "rating": 1640.3,
   "points": [
     {
       "date": "2021-08-15",
@@ -1583,6 +1583,13 @@
       "date": "2026-12-02",
       "rating": 1649.54,
       "opponent": "Manchester United FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1640.3,
+      "opponent": "Sunderland AFC",
       "competition_id": "E0",
       "event": "match"
     }

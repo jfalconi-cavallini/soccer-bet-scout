@@ -2,7 +2,7 @@
   "id": "ajax",
   "name": "AFC Ajax",
   "league": "Eredivisie",
-  "rating": 1562.8,
+  "rating": 1571.0,
   "points": [
     {
       "date": "2021-08-14",
@@ -1688,6 +1688,13 @@
       "date": "2026-11-29",
       "rating": 1562.83,
       "opponent": "Feyenoord Rotterdam",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1570.98,
+      "opponent": "FC Utrecht",
       "competition_id": "N1",
       "event": "match"
     }

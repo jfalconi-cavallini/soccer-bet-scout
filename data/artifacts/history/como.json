@@ -2,7 +2,7 @@
   "id": "como",
   "name": "Como 1907",
   "league": "Serie A",
-  "rating": 1712.0,
+  "rating": 1694.2,
   "points": [
     {
       "date": "2024-07-01",
@@ -680,6 +680,13 @@
       "date": "2026-11-29",
       "rating": 1712.01,
       "opponent": "Juventus FC",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-05",
+      "rating": 1694.18,
+      "opponent": "AC Monza",
       "competition_id": "I1",
       "event": "match"
     }

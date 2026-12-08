@@ -2,7 +2,7 @@
   "id": "telstar",
   "name": "Telstar 1963",
   "league": "Eredivisie",
-  "rating": 1392.5,
+  "rating": 1389.4,
   "points": [
     {
       "date": "2025-07-01",
@@ -351,6 +351,13 @@
       "date": "2026-11-28",
       "rating": 1392.51,
       "opponent": "SBV Excelsior",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-04",
+      "rating": 1389.37,
+      "opponent": "FC Groningen",
       "competition_id": "N1",
       "event": "match"
     }

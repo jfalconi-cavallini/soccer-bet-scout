@@ -2,7 +2,7 @@
   "id": "cagliari",
   "name": "Cagliari Calcio",
   "league": "Serie A",
-  "rating": 1510.7,
+  "rating": 1500.4,
   "points": [
     {
       "date": "2021-08-23",
@@ -1191,6 +1191,13 @@
       "date": "2026-11-30",
       "rating": 1510.7,
       "opponent": "AC Milan",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-07",
+      "rating": 1500.35,
+      "opponent": "ACF Fiorentina",
       "competition_id": "I1",
       "event": "match"
     }

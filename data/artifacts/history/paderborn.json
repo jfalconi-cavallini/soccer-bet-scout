@@ -2,7 +2,7 @@
   "id": "paderborn",
   "name": "SC Paderborn 07",
   "league": "Bundesliga",
-  "rating": 1485.7,
+  "rating": 1487.9,
   "points": [
     {
       "date": "2026-07-01",
@@ -85,6 +85,13 @@
       "date": "2026-11-28",
       "rating": 1485.74,
       "opponent": "FC Schalke 04",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-04",
+      "rating": 1487.92,
+      "opponent": "FC Bayern M\u00fcnchen",
       "competition_id": "D1",
       "event": "match"
     }

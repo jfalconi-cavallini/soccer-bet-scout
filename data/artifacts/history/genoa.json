@@ -2,7 +2,7 @@
   "id": "genoa",
   "name": "Genoa CFC",
   "league": "Serie A",
-  "rating": 1527.4,
+  "rating": 1523.1,
   "points": [
     {
       "date": "2021-08-21",
@@ -1191,6 +1191,13 @@
       "date": "2026-11-28",
       "rating": 1527.4,
       "opponent": "FC Internazionale Milano",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1523.14,
+      "opponent": "Torino FC",
       "competition_id": "I1",
       "event": "match"
     }

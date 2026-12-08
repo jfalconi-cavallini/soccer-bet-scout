@@ -2,7 +2,7 @@
   "id": "sporting",
   "name": "Sporting Clube de Portugal",
   "league": "Primeira Liga",
-  "rating": 1654.0,
+  "rating": 1651.0,
   "points": [
     {
       "date": "2021-08-06",
@@ -1709,6 +1709,13 @@
       "date": "2026-11-29",
       "rating": 1653.95,
       "opponent": "FC Porto",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-04",
+      "rating": 1650.96,
+      "opponent": "CS Mar\u00edtimo",
       "competition_id": "P1",
       "event": "match"
     }

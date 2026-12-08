@@ -2,7 +2,7 @@
   "id": "bayern",
   "name": "FC Bayern M\u00fcnchen",
   "league": "Bundesliga",
-  "rating": 1792.3,
+  "rating": 1790.1,
   "points": [
     {
       "date": "2021-08-13",
@@ -1758,6 +1758,13 @@
       "date": "2026-11-28",
       "rating": 1792.29,
       "opponent": "Hamburger SV",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-04",
+      "rating": 1790.11,
+      "opponent": "SC Paderborn 07",
       "competition_id": "D1",
       "event": "match"
     }

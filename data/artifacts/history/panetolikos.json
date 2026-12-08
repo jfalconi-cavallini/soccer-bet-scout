@@ -2,7 +2,7 @@
   "id": "panetolikos",
   "name": "Panetolikos",
   "league": "Super League Greece",
-  "rating": 1311.6,
+  "rating": 1317.6,
   "points": [
     {
       "date": "2021-09-11",
@@ -1310,6 +1310,13 @@
       "date": "2026-11-28",
       "rating": 1311.6,
       "opponent": "Iraklis",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-07",
+      "rating": 1317.6,
+      "opponent": "Atromitos",
       "competition_id": "G1",
       "event": "match"
     }

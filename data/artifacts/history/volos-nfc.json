@@ -2,7 +2,7 @@
   "id": "volos-nfc",
   "name": "Volos NFC",
   "league": "Super League Greece",
-  "rating": 1277.0,
+  "rating": 1276.1,
   "points": [
     {
       "date": "2021-09-12",
@@ -1303,6 +1303,13 @@
       "date": "2026-11-28",
       "rating": 1276.96,
       "opponent": "Asteras Tripolis",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1276.13,
+      "opponent": "PAOK Saloniki",
       "competition_id": "G1",
       "event": "match"
     }

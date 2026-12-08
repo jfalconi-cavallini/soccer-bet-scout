@@ -2,7 +2,7 @@
   "id": "cambuur",
   "name": "SC Cambuur-Leeuwarden",
   "league": "Eredivisie",
-  "rating": 1392.5,
+  "rating": 1394.0,
   "points": [
     {
       "date": "2021-08-15",
@@ -610,6 +610,13 @@
       "date": "2026-11-28",
       "rating": 1392.51,
       "opponent": "Sparta Rotterdam",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1393.96,
+      "opponent": "SC Heerenveen",
       "competition_id": "N1",
       "event": "match"
     }

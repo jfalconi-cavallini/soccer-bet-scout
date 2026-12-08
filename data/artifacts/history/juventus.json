@@ -2,7 +2,7 @@
   "id": "juventus",
   "name": "Juventus FC",
   "league": "Serie A",
-  "rating": 1633.7,
+  "rating": 1635.5,
   "points": [
     {
       "date": "2021-08-22",
@@ -1751,6 +1751,13 @@
       "date": "2026-11-29",
       "rating": 1633.72,
       "opponent": "Como 1907",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-06",
+      "rating": 1635.51,
+      "opponent": "Udinese Calcio",
       "competition_id": "I1",
       "event": "match"
     }
