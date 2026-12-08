@@ -2,7 +2,7 @@
   "id": "barcelona",
   "name": "FC Barcelona",
   "league": "La Liga",
-  "rating": 1840.7,
+  "rating": 1847.0,
   "points": [
     {
       "date": "2021-08-15",
@@ -1906,6 +1906,13 @@
       "rating": 1840.72,
       "opponent": "RC Celta de Vigo",
       "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-08",
+      "rating": 1846.96,
+      "opponent": "Manchester City FC",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]

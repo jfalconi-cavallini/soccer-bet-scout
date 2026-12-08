@@ -2,7 +2,7 @@
   "id": "viking",
   "name": "Viking FK",
   "league": null,
-  "rating": 1360.4,
+  "rating": 1374.5,
   "points": [
     {
       "date": "2025-07-24",
@@ -71,6 +71,13 @@
       "date": "2026-11-25",
       "rating": 1360.42,
       "opponent": "Club Atl\u00e9tico de Madrid",
+      "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-08",
+      "rating": 1374.53,
+      "opponent": "Feyenoord Rotterdam",
       "competition_id": "UCL",
       "event": "match"
     }

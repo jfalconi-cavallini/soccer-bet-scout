@@ -2,7 +2,7 @@
   "id": "aston-villa",
   "name": "Aston Villa FC",
   "league": "Premier League",
-  "rating": 1667.5,
+  "rating": 1669.1,
   "points": [
     {
       "date": "2021-08-14",
@@ -1668,6 +1668,13 @@
       "rating": 1667.52,
       "opponent": "Crystal Palace FC",
       "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-08",
+      "rating": 1669.13,
+      "opponent": "Paris Saint-Germain FC",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]

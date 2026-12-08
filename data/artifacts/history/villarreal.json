@@ -2,7 +2,7 @@
   "id": "villarreal",
   "name": "Villarreal CF",
   "league": "La Liga",
-  "rating": 1632.7,
+  "rating": 1635.7,
   "points": [
     {
       "date": "2021-08-16",
@@ -1759,6 +1759,13 @@
       "rating": 1632.68,
       "opponent": "Real Sociedad de F\u00fatbol",
       "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-08",
+      "rating": 1635.67,
+      "opponent": "Sabah FK",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]

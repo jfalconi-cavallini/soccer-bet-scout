@@ -2,7 +2,7 @@
   "id": "sabah",
   "name": "Sabah FK",
   "league": null,
-  "rating": 1311.8,
+  "rating": 1308.9,
   "points": [
     {
       "date": "2024-07-25",
@@ -120,6 +120,13 @@
       "date": "2026-11-25",
       "rating": 1311.85,
       "opponent": "FC Barcelona",
+      "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-08",
+      "rating": 1308.86,
+      "opponent": "Villarreal CF",
       "competition_id": "UCL",
       "event": "match"
     }

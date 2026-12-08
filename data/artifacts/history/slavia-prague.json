@@ -2,7 +2,7 @@
   "id": "slavia-prague",
   "name": "SK Slavia Praha",
   "league": null,
-  "rating": 1338.0,
+  "rating": 1369.5,
   "points": [
     {
       "date": "2021-09-16",
@@ -393,6 +393,13 @@
       "date": "2026-11-25",
       "rating": 1337.98,
       "opponent": "Villarreal CF",
+      "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-08",
+      "rating": 1369.51,
+      "opponent": "FC Bayern M\u00fcnchen",
       "competition_id": "UCL",
       "event": "match"
     }

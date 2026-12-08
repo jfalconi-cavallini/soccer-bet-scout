@@ -2,7 +2,7 @@
   "id": "napoli",
   "name": "SSC Napoli",
   "league": "Serie A",
-  "rating": 1610.5,
+  "rating": 1619.8,
   "points": [
     {
       "date": "2021-08-22",
@@ -1738,6 +1738,13 @@
       "rating": 1610.54,
       "opponent": "US Lecce",
       "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-08",
+      "rating": 1619.85,
+      "opponent": "Club Brugge KV",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]
