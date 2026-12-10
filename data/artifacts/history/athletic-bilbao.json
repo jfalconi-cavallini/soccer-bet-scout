@@ -2,7 +2,7 @@
   "id": "athletic-bilbao",
   "name": "Athletic Club",
   "league": "La Liga",
-  "rating": 1592.7,
+  "rating": 1633.7,
   "points": [
     {
       "date": "2021-08-16",
@@ -1566,58 +1566,72 @@
       "event": "match"
     },
     {
+      "date": "2026-10-10",
+      "rating": 1597.64,
+      "opponent": "Rayo Vallecano de Madrid",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
       "date": "2026-10-17",
-      "rating": 1575.92,
+      "rating": 1597.27,
       "opponent": "Valencia CF",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-10-21",
-      "rating": 1569.78,
+      "rating": 1590.13,
       "opponent": "Levante UD",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-10-25",
-      "rating": 1575.77,
+      "rating": 1594.99,
       "opponent": "Getafe CF",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-11-01",
-      "rating": 1582.85,
+      "rating": 1601.49,
       "opponent": "Real Sociedad de F\u00fatbol",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-11-07",
-      "rating": 1587.18,
+      "rating": 1605.23,
       "opponent": "CA Osasuna",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-11-20",
-      "rating": 1579.81,
+      "rating": 1597.38,
       "opponent": "RCD Espanyol de Barcelona",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-11-28",
-      "rating": 1587.81,
+      "rating": 1604.82,
       "opponent": "M\u00e1laga CF",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-12-06",
-      "rating": 1592.66,
+      "rating": 1609.21,
       "opponent": "Real Madrid CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1633.65,
+      "opponent": "Rayo Vallecano de Madrid",
       "competition_id": "SP1",
       "event": "match"
     }

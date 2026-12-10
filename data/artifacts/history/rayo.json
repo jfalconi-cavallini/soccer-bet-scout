@@ -2,7 +2,7 @@
   "id": "rayo",
   "name": "Rayo Vallecano de Madrid",
   "league": "La Liga",
-  "rating": 1585.0,
+  "rating": 1543.5,
   "points": [
     {
       "date": "2021-08-15",
@@ -1433,51 +1433,65 @@
       "event": "match"
     },
     {
+      "date": "2026-10-10",
+      "rating": 1570.55,
+      "opponent": "Athletic Club",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
       "date": "2026-10-19",
-      "rating": 1596.99,
+      "rating": 1575.64,
       "opponent": "Getafe CF",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-10-24",
-      "rating": 1576.21,
+      "rating": 1555.9,
       "opponent": "Elche CF",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-10-31",
-      "rating": 1580.66,
+      "rating": 1561.43,
       "opponent": "RC Celta de Vigo",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-11-08",
-      "rating": 1577.05,
+      "rating": 1558.41,
       "opponent": "Real Sociedad de F\u00fatbol",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-11-21",
-      "rating": 1568.6,
+      "rating": 1550.52,
       "opponent": "Valencia CF",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-11-28",
-      "rating": 1579.85,
+      "rating": 1562.21,
       "opponent": "Real Betis Balompi\u00e9",
       "competition_id": "SP1",
       "event": "match"
     },
     {
       "date": "2026-12-05",
-      "rating": 1585.02,
+      "rating": 1567.9,
       "opponent": "Levante UD",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1543.46,
+      "opponent": "Athletic Club",
       "competition_id": "SP1",
       "event": "match"
     }
