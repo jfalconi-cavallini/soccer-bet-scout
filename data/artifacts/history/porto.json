@@ -2,7 +2,7 @@
   "id": "porto",
   "name": "FC Porto",
   "league": "Primeira Liga",
-  "rating": 1669.8,
+  "rating": 1685.0,
   "points": [
     {
       "date": "2021-08-08",
@@ -1605,6 +1605,13 @@
       "rating": 1669.83,
       "opponent": "CD Santa Clara",
       "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1684.97,
+      "opponent": "Liverpool FC",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]

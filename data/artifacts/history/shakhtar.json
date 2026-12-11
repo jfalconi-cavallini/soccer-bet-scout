@@ -2,7 +2,7 @@
   "id": "shakhtar",
   "name": "FK Shakhtar Donetsk",
   "league": null,
-  "rating": 1403.8,
+  "rating": 1422.2,
   "points": [
     {
       "date": "2021-09-15",
@@ -351,6 +351,13 @@
       "date": "2026-11-25",
       "rating": 1403.77,
       "opponent": "Fenerbah\u00e7e SK",
+      "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1422.15,
+      "opponent": "\u0160K Slovan Bratislava",
       "competition_id": "UCL",
       "event": "match"
     }

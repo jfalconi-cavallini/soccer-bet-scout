@@ -2,7 +2,7 @@
   "id": "psv",
   "name": "PSV Eindhoven",
   "league": "Eredivisie",
-  "rating": 1630.6,
+  "rating": 1630.2,
   "points": [
     {
       "date": "2021-08-14",
@@ -1703,6 +1703,13 @@
       "rating": 1630.56,
       "opponent": "AZ Alkmaar",
       "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1630.2,
+      "opponent": "Club Atl\u00e9tico de Madrid",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]

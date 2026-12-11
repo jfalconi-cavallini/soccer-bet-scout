@@ -2,7 +2,7 @@
   "id": "dortmund",
   "name": "Borussia Dortmund",
   "league": "Bundesliga",
-  "rating": 1681.0,
+  "rating": 1691.4,
   "points": [
     {
       "date": "2021-08-14",
@@ -1717,6 +1717,13 @@
       "rating": 1680.95,
       "opponent": "FC Schalke 04",
       "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1691.43,
+      "opponent": "FC Internazionale Milano",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]

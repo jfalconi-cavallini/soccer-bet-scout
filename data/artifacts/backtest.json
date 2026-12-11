@@ -1,6 +1,6 @@
 {
   "from": "2024-07-01",
-  "through": "2026-12-10",
+  "through": "2026-12-11",
   "seasons": [
     "2024-25",
     "2025-26",
@@ -1750,15 +1750,15 @@
     "Home -1 in the 40% to 60% band averages 45.1%, and the results landed 55.8%. The price is lower than the results."
   ],
   "cups": {
-    "matches": 1675,
-    "model_brier": 0.5855,
-    "model_log_loss": 0.9847,
-    "model_rps": 0.2111,
-    "model_accuracy": 0.5427,
-    "rates_brier": 0.6243,
-    "rates_log_loss": 1.0353,
-    "rates_rps": 0.2315,
-    "rates_accuracy": 0.4919,
+    "matches": 1684,
+    "model_brier": 0.5864,
+    "model_log_loss": 0.986,
+    "model_rps": 0.2113,
+    "model_accuracy": 0.5416,
+    "rates_brier": 0.625,
+    "rates_log_loss": 1.0363,
+    "rates_rps": 0.2316,
+    "rates_accuracy": 0.4905,
     "odds_matches": 0,
     "odds_books": {},
     "model_on_odds_brier": null,
@@ -1774,15 +1774,15 @@
     {
       "id": "UCL",
       "name": "Champions League",
-      "matches": 659,
-      "model_brier": 0.561,
-      "model_log_loss": 0.9514,
-      "model_rps": 0.207,
-      "model_accuracy": 0.5781,
-      "rates_brier": 0.6143,
-      "rates_log_loss": 1.0181,
-      "rates_rps": 0.2352,
-      "rates_accuracy": 0.5023,
+      "matches": 668,
+      "model_brier": 0.5635,
+      "model_log_loss": 0.9551,
+      "model_rps": 0.2077,
+      "model_accuracy": 0.5749,
+      "rates_brier": 0.6161,
+      "rates_log_loss": 1.0208,
+      "rates_rps": 0.2354,
+      "rates_accuracy": 0.4985,
       "odds_matches": 0,
       "odds_books": {},
       "model_on_odds_brier": null,
@@ -1862,5 +1862,5 @@
     "book_rps": null,
     "book_accuracy": null
   },
-  "generated_at": "2026-12-10T01:22:54+00:00"
+  "generated_at": "2026-12-11T04:14:30+00:00"
 }

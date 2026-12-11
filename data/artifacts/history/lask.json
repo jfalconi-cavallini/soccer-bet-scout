@@ -2,7 +2,7 @@
   "id": "lask",
   "name": "LASK Linz",
   "league": "Austrian Bundesliga",
-  "rating": 1441.6,
+  "rating": 1443.1,
   "points": [
     {
       "date": "2021-07-24",
@@ -1226,6 +1226,13 @@
       "date": "2026-11-24",
       "rating": 1441.61,
       "opponent": "FK Bod\u00f8/Glimt",
+      "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1443.11,
+      "opponent": "Fenerbah\u00e7e SK",
       "competition_id": "UCL",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "atletico-madrid",
   "name": "Club Atl\u00e9tico de Madrid",
   "league": "La Liga",
-  "rating": 1699.1,
+  "rating": 1699.5,
   "points": [
     {
       "date": "2021-08-15",
@@ -1878,6 +1878,13 @@
       "rating": 1699.1,
       "opponent": "Real Betis Balompi\u00e9",
       "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1699.47,
+      "opponent": "PSV Eindhoven",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]

@@ -2,7 +2,7 @@
   "id": "stuttgart",
   "name": "VfB Stuttgart",
   "league": "Bundesliga",
-  "rating": 1585.5,
+  "rating": 1571.6,
   "points": [
     {
       "date": "2021-08-14",
@@ -1402,6 +1402,13 @@
       "rating": 1585.54,
       "opponent": "SV 07 Elversberg",
       "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-09",
+      "rating": 1571.6,
+      "opponent": "Lille OSC",
+      "competition_id": "UCL",
       "event": "match"
     }
   ]
