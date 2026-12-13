@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T04:00:42+00:00",
+  "generated_at": "2026-12-13T02:37:04+00:00",
   "teams": [
     {
       "id": "barcelona",
       "name": "FC Barcelona",
-      "rating": 1846.9,
+      "rating": 1854.0,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [
         "UCL"
       ],
-      "played": 268,
+      "played": 269,
       "rank": 1
     },
     {
@@ -239,19 +239,6 @@
       "rank": 19
     },
     {
-      "id": "betis",
-      "name": "Real Betis Balompi\u00e9",
-      "rating": 1656.6,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [
-        "UCL"
-      ],
-      "played": 254,
-      "rank": 20
-    },
-    {
       "id": "sporting",
       "name": "Sporting Clube de Portugal",
       "rating": 1654.9,
@@ -262,7 +249,7 @@
         "UCL"
       ],
       "played": 241,
-      "rank": 21
+      "rank": 20
     },
     {
       "id": "leverkusen",
@@ -273,7 +260,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 239,
-      "rank": 22
+      "rank": 21
     },
     {
       "id": "milan",
@@ -284,7 +271,33 @@
       "country": "Italy",
       "tournaments": [],
       "played": 244,
+      "rank": 22
+    },
+    {
+      "id": "betis",
+      "name": "Real Betis Balompi\u00e9",
+      "rating": 1650.7,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [
+        "UCL"
+      ],
+      "played": 255,
       "rank": 23
+    },
+    {
+      "id": "villarreal",
+      "name": "Villarreal CF",
+      "rating": 1644.6,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [
+        "UCL"
+      ],
+      "played": 248,
+      "rank": 24
     },
     {
       "id": "nottingham-forest",
@@ -295,7 +308,7 @@
       "country": "England",
       "tournaments": [],
       "played": 166,
-      "rank": 24
+      "rank": 25
     },
     {
       "id": "tottenham",
@@ -306,7 +319,7 @@
       "country": "England",
       "tournaments": [],
       "played": 243,
-      "rank": 25
+      "rank": 26
     },
     {
       "id": "newcastle",
@@ -317,7 +330,7 @@
       "country": "England",
       "tournaments": [],
       "played": 222,
-      "rank": 26
+      "rank": 27
     },
     {
       "id": "chelsea",
@@ -328,7 +341,7 @@
       "country": "England",
       "tournaments": [],
       "played": 249,
-      "rank": 27
+      "rank": 28
     },
     {
       "id": "lazio",
@@ -339,19 +352,6 @@
       "country": "Italy",
       "tournaments": [],
       "played": 242,
-      "rank": 28
-    },
-    {
-      "id": "villarreal",
-      "name": "Villarreal CF",
-      "rating": 1635.7,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [
-        "UCL"
-      ],
-      "played": 247,
       "rank": 29
     },
     {
@@ -602,13 +602,24 @@
     {
       "id": "sevilla",
       "name": "Sevilla FC",
-      "rating": 1578.9,
+      "rating": 1579.9,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [],
-      "played": 236,
+      "played": 237,
       "rank": 51
+    },
+    {
+      "id": "alaves",
+      "name": "Deportivo Alav\u00e9s",
+      "rating": 1575.7,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 168,
+      "rank": 52
     },
     {
       "id": "valencia",
@@ -619,17 +630,6 @@
       "country": "Spain",
       "tournaments": [],
       "played": 205,
-      "rank": 52
-    },
-    {
-      "id": "alaves",
-      "name": "Deportivo Alav\u00e9s",
-      "rating": 1574.9,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 167,
       "rank": 53
     },
     {
@@ -946,19 +946,6 @@
       "rank": 80
     },
     {
-      "id": "rayo",
-      "name": "Rayo Vallecano de Madrid",
-      "rating": 1543.5,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [
-        "UECL"
-      ],
-      "played": 208,
-      "rank": 81
-    },
-    {
       "id": "deportivo",
       "name": "RC Deportivo La Coru\u00f1a",
       "rating": 1540.2,
@@ -967,7 +954,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 15,
-      "rank": 82
+      "rank": 81
     },
     {
       "id": "coventry",
@@ -978,7 +965,7 @@
       "country": "England",
       "tournaments": [],
       "played": 14,
-      "rank": 83
+      "rank": 82
     },
     {
       "id": "lorient",
@@ -989,7 +976,7 @@
       "country": "France",
       "tournaments": [],
       "played": 157,
-      "rank": 84
+      "rank": 83
     },
     {
       "id": "aek-athens",
@@ -1003,6 +990,19 @@
         "UECL"
       ],
       "played": 205,
+      "rank": 84
+    },
+    {
+      "id": "rayo",
+      "name": "Rayo Vallecano de Madrid",
+      "rating": 1534.5,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [
+        "UECL"
+      ],
+      "played": 209,
       "rank": 85
     },
     {
@@ -1019,6 +1019,17 @@
       "rank": 86
     },
     {
+      "id": "racing-santander",
+      "name": "Real Racing Club de Santander",
+      "rating": 1534.2,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 16,
+      "rank": 87
+    },
+    {
       "id": "az",
       "name": "AZ Alkmaar",
       "rating": 1533.6,
@@ -1029,7 +1040,7 @@
         "UECL"
       ],
       "played": 229,
-      "rank": 87
+      "rank": 88
     },
     {
       "id": "wolverhampton",
@@ -1040,7 +1051,7 @@
       "country": "England",
       "tournaments": [],
       "played": 190,
-      "rank": 88
+      "rank": 89
     },
     {
       "id": "hearts",
@@ -1051,7 +1062,7 @@
       "country": "Scotland",
       "tournaments": [],
       "played": 220,
-      "rank": 89
+      "rank": 90
     },
     {
       "id": "besiktas",
@@ -1065,17 +1076,6 @@
         "UECL"
       ],
       "played": 224,
-      "rank": 90
-    },
-    {
-      "id": "elche",
-      "name": "Elche CF",
-      "rating": 1529.7,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 129,
       "rank": 91
     },
     {
@@ -1090,14 +1090,14 @@
       "rank": 92
     },
     {
-      "id": "racing-santander",
-      "name": "Real Racing Club de Santander",
-      "rating": 1528.2,
+      "id": "elche",
+      "name": "Elche CF",
+      "rating": 1528.7,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [],
-      "played": 15,
+      "played": 130,
       "rank": 93
     },
     {
@@ -1125,17 +1125,6 @@
       "rank": 95
     },
     {
-      "id": "levante",
-      "name": "Levante UD",
-      "rating": 1522.9,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 91,
-      "rank": 96
-    },
-    {
       "id": "werder-bremen",
       "name": "SV Werder Bremen",
       "rating": 1522.5,
@@ -1144,6 +1133,17 @@
       "country": "Germany",
       "tournaments": [],
       "played": 148,
+      "rank": 96
+    },
+    {
+      "id": "levante",
+      "name": "Levante UD",
+      "rating": 1522.0,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 92,
       "rank": 97
     },
     {
@@ -1594,17 +1594,6 @@
       "rank": 136
     },
     {
-      "id": "malaga",
-      "name": "M\u00e1laga CF",
-      "rating": 1467.1,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 15,
-      "rank": 137
-    },
-    {
       "id": "standard-liege",
       "name": "Standard Li\u00e8ge",
       "rating": 1463.5,
@@ -1613,6 +1602,17 @@
       "country": "Belgium",
       "tournaments": [],
       "played": 200,
+      "rank": 137
+    },
+    {
+      "id": "malaga",
+      "name": "M\u00e1laga CF",
+      "rating": 1460.0,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 16,
       "rank": 138
     },
     {

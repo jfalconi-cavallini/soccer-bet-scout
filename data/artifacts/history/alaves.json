@@ -2,7 +2,7 @@
   "id": "alaves",
   "name": "Deportivo Alav\u00e9s",
   "league": "La Liga",
-  "rating": 1574.9,
+  "rating": 1575.7,
   "points": [
     {
       "date": "2021-08-14",
@@ -1205,6 +1205,13 @@
       "date": "2026-12-04",
       "rating": 1574.85,
       "opponent": "RCD Espanyol de Barcelona",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1575.74,
+      "opponent": "Levante UD",
       "competition_id": "SP1",
       "event": "match"
     }
