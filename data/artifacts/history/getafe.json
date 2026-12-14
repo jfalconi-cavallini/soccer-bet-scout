@@ -2,7 +2,7 @@
   "id": "getafe",
   "name": "Getafe CF",
   "league": "La Liga",
-  "rating": 1516.6,
+  "rating": 1505.5,
   "points": [
     {
       "date": "2021-08-13",
@@ -1471,6 +1471,13 @@
       "date": "2026-12-06",
       "rating": 1516.58,
       "opponent": "Valencia CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1505.52,
+      "opponent": "Real Sociedad de F\u00fatbol",
       "competition_id": "SP1",
       "event": "match"
     }

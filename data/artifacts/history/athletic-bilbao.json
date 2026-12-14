@@ -2,7 +2,7 @@
   "id": "athletic-bilbao",
   "name": "Athletic Club",
   "league": "La Liga",
-  "rating": 1633.7,
+  "rating": 1633.2,
   "points": [
     {
       "date": "2021-08-16",
@@ -1632,6 +1632,13 @@
       "date": "2026-12-09",
       "rating": 1633.65,
       "opponent": "Rayo Vallecano de Madrid",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1633.23,
+      "opponent": "RC Deportivo La Coru\u00f1a",
       "competition_id": "SP1",
       "event": "match"
     }

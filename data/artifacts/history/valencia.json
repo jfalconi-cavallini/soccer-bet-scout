@@ -2,7 +2,7 @@
   "id": "valencia",
   "name": "Valencia CF",
   "league": "La Liga",
-  "rating": 1575.1,
+  "rating": 1581.0,
   "points": [
     {
       "date": "2021-08-13",
@@ -1471,6 +1471,13 @@
       "date": "2026-12-06",
       "rating": 1575.15,
       "opponent": "Getafe CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1580.96,
+      "opponent": "Club Atl\u00e9tico de Madrid",
       "competition_id": "SP1",
       "event": "match"
     }

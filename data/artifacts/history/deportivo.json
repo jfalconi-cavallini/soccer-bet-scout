@@ -2,7 +2,7 @@
   "id": "deportivo",
   "name": "RC Deportivo La Coru\u00f1a",
   "league": "La Liga",
-  "rating": 1540.2,
+  "rating": 1540.6,
   "points": [
     {
       "date": "2026-07-01",
@@ -113,6 +113,13 @@
       "date": "2026-12-05",
       "rating": 1540.18,
       "opponent": "Real Racing Club de Santander",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1540.61,
+      "opponent": "Athletic Club",
       "competition_id": "SP1",
       "event": "match"
     }
