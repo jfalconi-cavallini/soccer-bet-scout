@@ -2,7 +2,7 @@
   "id": "auxerre",
   "name": "AJ Auxerre",
   "league": "Ligue 1",
-  "rating": 1471.4,
+  "rating": 1469.1,
   "points": [
     {
       "date": "2022-07-01",
@@ -869,6 +869,13 @@
       "date": "2026-12-05",
       "rating": 1471.4,
       "opponent": "Lille OSC",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-11",
+      "rating": 1469.13,
+      "opponent": "Toulouse FC",
       "competition_id": "F1",
       "event": "match"
     }

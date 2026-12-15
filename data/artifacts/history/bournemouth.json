@@ -2,7 +2,7 @@
   "id": "bournemouth",
   "name": "AFC Bournemouth",
   "league": "Premier League",
-  "rating": 1696.5,
+  "rating": 1689.8,
   "points": [
     {
       "date": "2022-07-01",
@@ -1198,6 +1198,13 @@
       "date": "2026-12-05",
       "rating": 1696.53,
       "opponent": "Hull City AFC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1689.76,
+      "opponent": "Arsenal FC",
       "competition_id": "E0",
       "event": "match"
     }

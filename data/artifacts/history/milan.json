@@ -2,7 +2,7 @@
   "id": "milan",
   "name": "AC Milan",
   "league": "Serie A",
-  "rating": 1650.7,
+  "rating": 1650.6,
   "points": [
     {
       "date": "2021-08-23",
@@ -1744,6 +1744,13 @@
       "date": "2026-12-06",
       "rating": 1650.66,
       "opponent": "Parma Calcio 1913",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1650.63,
+      "opponent": "SSC Napoli",
       "competition_id": "I1",
       "event": "match"
     }

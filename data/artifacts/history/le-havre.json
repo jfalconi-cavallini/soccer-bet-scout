@@ -2,7 +2,7 @@
   "id": "le-havre",
   "name": "Le Havre AC",
   "league": "Ligue 1",
-  "rating": 1427.9,
+  "rating": 1433.5,
   "points": [
     {
       "date": "2023-07-01",
@@ -834,6 +834,13 @@
       "date": "2026-12-05",
       "rating": 1427.85,
       "opponent": "Racing Club de Lens",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1433.48,
+      "opponent": "Le Mans FC",
       "competition_id": "F1",
       "event": "match"
     }

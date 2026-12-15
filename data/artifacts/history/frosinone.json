@@ -2,7 +2,7 @@
   "id": "frosinone",
   "name": "Frosinone Calcio",
   "league": "Serie A",
-  "rating": 1510.8,
+  "rating": 1520.3,
   "points": [
     {
       "date": "2023-07-01",
@@ -393,6 +393,13 @@
       "date": "2026-12-05",
       "rating": 1510.84,
       "opponent": "FC Internazionale Milano",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-11",
+      "rating": 1520.33,
+      "opponent": "Udinese Calcio",
       "competition_id": "I1",
       "event": "match"
     }

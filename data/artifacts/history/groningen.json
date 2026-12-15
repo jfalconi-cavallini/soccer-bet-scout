@@ -2,7 +2,7 @@
   "id": "groningen",
   "name": "FC Groningen",
   "league": "Eredivisie",
-  "rating": 1446.8,
+  "rating": 1451.8,
   "points": [
     {
       "date": "2021-08-15",
@@ -1093,6 +1093,13 @@
       "date": "2026-12-04",
       "rating": 1446.78,
       "opponent": "Telstar 1963",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1451.79,
+      "opponent": "Feyenoord Rotterdam",
       "competition_id": "N1",
       "event": "match"
     }

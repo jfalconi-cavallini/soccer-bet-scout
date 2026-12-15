@@ -2,7 +2,7 @@
   "id": "famalicao",
   "name": "FC Famalic\u00e3o",
   "league": "Primeira Liga",
-  "rating": 1496.5,
+  "rating": 1497.5,
   "points": [
     {
       "date": "2021-08-08",
@@ -1317,6 +1317,13 @@
       "date": "2026-12-06",
       "rating": 1496.52,
       "opponent": "Acad\u00e9mico de Viseu FC",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1497.48,
+      "opponent": "Moreirense FC",
       "competition_id": "P1",
       "event": "match"
     }

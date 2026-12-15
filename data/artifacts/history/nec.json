@@ -2,7 +2,7 @@
   "id": "nec",
   "name": "Nijmegen",
   "league": "Eredivisie",
-  "rating": 1487.0,
+  "rating": 1496.4,
   "points": [
     {
       "date": "2021-08-14",
@@ -1331,6 +1331,13 @@
       "date": "2026-12-05",
       "rating": 1486.99,
       "opponent": "Sparta Rotterdam",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1496.45,
+      "opponent": "AZ Alkmaar",
       "competition_id": "N1",
       "event": "match"
     }

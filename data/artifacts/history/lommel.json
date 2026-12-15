@@ -2,7 +2,7 @@
   "id": "lommel",
   "name": "Lommel SK",
   "league": "Belgian Pro League",
-  "rating": 1363.0,
+  "rating": 1362.6,
   "points": [
     {
       "date": "2026-07-01",
@@ -99,6 +99,13 @@
       "date": "2026-11-28",
       "rating": 1362.96,
       "opponent": "SV Zulte Waregem",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1362.56,
+      "opponent": "Kortrijk",
       "competition_id": "B1",
       "event": "match"
     }

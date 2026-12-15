@@ -2,7 +2,7 @@
   "id": "santa-clara",
   "name": "CD Santa Clara",
   "league": "Primeira Liga",
-  "rating": 1486.3,
+  "rating": 1477.2,
   "points": [
     {
       "date": "2021-08-08",
@@ -1121,6 +1121,13 @@
       "date": "2026-12-05",
       "rating": 1486.3,
       "opponent": "FC Porto",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1477.22,
+      "opponent": "GD Estoril Praia",
       "competition_id": "P1",
       "event": "match"
     }

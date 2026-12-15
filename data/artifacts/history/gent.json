@@ -2,7 +2,7 @@
   "id": "gent",
   "name": "KAA Gent",
   "league": "Belgian Pro League",
-  "rating": 1482.4,
+  "rating": 1478.0,
   "points": [
     {
       "date": "2021-07-25",
@@ -1744,6 +1744,13 @@
       "date": "2026-11-29",
       "rating": 1482.41,
       "opponent": "Royale Union Saint-Gilloise",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1477.97,
+      "opponent": "Sint-Truidense VV",
       "competition_id": "B1",
       "event": "match"
     }

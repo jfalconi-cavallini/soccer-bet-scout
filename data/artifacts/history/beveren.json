@@ -2,7 +2,7 @@
   "id": "beveren",
   "name": "Beveren",
   "league": "Belgian Pro League",
-  "rating": 1345.3,
+  "rating": 1362.1,
   "points": [
     {
       "date": "2026-07-01",
@@ -99,6 +99,13 @@
       "date": "2026-11-28",
       "rating": 1345.26,
       "opponent": "Sporting Charleroi",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1362.12,
+      "opponent": "Cercle Brugge",
       "competition_id": "B1",
       "event": "match"
     }

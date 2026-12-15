@@ -2,7 +2,7 @@
   "id": "konyaspor",
   "name": "Konyaspor",
   "league": "Super Lig",
-  "rating": 1390.3,
+  "rating": 1387.9,
   "points": [
     {
       "date": "2021-08-16",
@@ -1408,6 +1408,13 @@
       "date": "2026-12-05",
       "rating": 1390.31,
       "opponent": "Gaziantep FK",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1387.87,
+      "opponent": "G\u00f6ztepe",
       "competition_id": "T1",
       "event": "match"
     }

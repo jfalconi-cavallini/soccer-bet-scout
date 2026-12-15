@@ -2,7 +2,7 @@
   "id": "angers",
   "name": "Angers SCO",
   "league": "Ligue 1",
-  "rating": 1419.4,
+  "rating": 1425.6,
   "points": [
     {
       "date": "2021-08-08",
@@ -1135,6 +1135,13 @@
       "date": "2026-12-05",
       "rating": 1419.43,
       "opponent": "AS Monaco FC",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1425.64,
+      "opponent": "RC Strasbourg Alsace",
       "competition_id": "F1",
       "event": "match"
     }

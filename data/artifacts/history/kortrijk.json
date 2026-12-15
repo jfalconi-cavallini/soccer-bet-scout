@@ -2,7 +2,7 @@
   "id": "kortrijk",
   "name": "Kortrijk",
   "league": "Belgian Pro League",
-  "rating": 1305.4,
+  "rating": 1305.8,
   "points": [
     {
       "date": "2021-07-24",
@@ -1107,6 +1107,13 @@
       "date": "2026-11-27",
       "rating": 1305.44,
       "opponent": "Oud-Heverlee Leuven",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1305.84,
+      "opponent": "Lommel SK",
       "competition_id": "B1",
       "event": "match"
     }

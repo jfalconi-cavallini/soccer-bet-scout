@@ -2,7 +2,7 @@
   "id": "go-ahead-eagles",
   "name": "Go Ahead Eagles",
   "league": "Eredivisie",
-  "rating": 1434.0,
+  "rating": 1426.7,
   "points": [
     {
       "date": "2021-08-13",
@@ -1345,6 +1345,13 @@
       "date": "2026-12-06",
       "rating": 1434.03,
       "opponent": "FC Twente '65",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1426.66,
+      "opponent": "SC Heerenveen",
       "competition_id": "N1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "den-haag",
   "name": "ADO Den Haag",
   "league": "Eredivisie",
-  "rating": 1346.5,
+  "rating": 1350.5,
   "points": [
     {
       "date": "2026-07-01",
@@ -106,6 +106,13 @@
       "date": "2026-11-29",
       "rating": 1346.5,
       "opponent": "FC Utrecht",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1350.53,
+      "opponent": "Willem II Tilburg",
       "competition_id": "N1",
       "event": "match"
     }

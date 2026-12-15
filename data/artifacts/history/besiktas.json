@@ -2,7 +2,7 @@
   "id": "besiktas",
   "name": "Besiktas",
   "league": "Super Lig",
-  "rating": 1530.0,
+  "rating": 1537.9,
   "points": [
     {
       "date": "2021-08-13",
@@ -1604,6 +1604,13 @@
       "date": "2026-12-06",
       "rating": 1529.97,
       "opponent": "Samsunspor",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-14",
+      "rating": 1537.86,
+      "opponent": "Gaziantep FK",
       "competition_id": "T1",
       "event": "match"
     }

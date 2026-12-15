@@ -2,7 +2,7 @@
   "id": "excelsior",
   "name": "SBV Excelsior",
   "league": "Eredivisie",
-  "rating": 1406.9,
+  "rating": 1424.1,
   "points": [
     {
       "date": "2022-07-01",
@@ -848,6 +848,13 @@
       "date": "2026-11-28",
       "rating": 1406.86,
       "opponent": "Telstar 1963",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1424.11,
+      "opponent": "PEC Zwolle",
       "competition_id": "N1",
       "event": "match"
     }

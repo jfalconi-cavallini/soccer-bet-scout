@@ -2,7 +2,7 @@
   "id": "lens",
   "name": "Racing Club de Lens",
   "league": "Ligue 1",
-  "rating": 1554.9,
+  "rating": 1563.3,
   "points": [
     {
       "date": "2021-08-08",
@@ -1486,6 +1486,13 @@
       "rating": 1554.92,
       "opponent": "FK Bod\u00f8/Glimt",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1563.27,
+      "opponent": "OGC Nice",
+      "competition_id": "F1",
       "event": "match"
     }
   ]

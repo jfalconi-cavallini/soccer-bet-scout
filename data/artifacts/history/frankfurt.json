@@ -2,7 +2,7 @@
   "id": "frankfurt",
   "name": "Eintracht Frankfurt",
   "league": "Bundesliga",
-  "rating": 1543.7,
+  "rating": 1546.9,
   "points": [
     {
       "date": "2021-08-14",
@@ -1653,6 +1653,13 @@
       "date": "2026-12-05",
       "rating": 1543.66,
       "opponent": "SV Werder Bremen",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1546.87,
+      "opponent": "Borussia M\u00f6nchengladbach",
       "competition_id": "D1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "liverpool",
   "name": "Liverpool FC",
   "league": "Premier League",
-  "rating": 1712.5,
+  "rating": 1711.1,
   "points": [
     {
       "date": "2021-08-14",
@@ -1878,6 +1878,13 @@
       "rating": 1712.49,
       "opponent": "FC Porto",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1711.15,
+      "opponent": "Leeds United FC",
+      "competition_id": "E0",
       "event": "match"
     }
   ]

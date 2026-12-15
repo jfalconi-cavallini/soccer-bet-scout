@@ -2,7 +2,7 @@
   "id": "atalanta",
   "name": "Atalanta BC",
   "league": "Serie A",
-  "rating": 1588.4,
+  "rating": 1596.8,
   "points": [
     {
       "date": "2021-08-21",
@@ -1793,6 +1793,13 @@
       "date": "2026-12-06",
       "rating": 1588.41,
       "opponent": "Lazio Roma",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-14",
+      "rating": 1596.77,
+      "opponent": "Genoa CFC",
       "competition_id": "I1",
       "event": "match"
     }

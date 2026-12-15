@@ -2,7 +2,7 @@
   "id": "everton",
   "name": "Everton FC",
   "league": "Premier League",
-  "rating": 1618.2,
+  "rating": 1614.8,
   "points": [
     {
       "date": "2021-08-14",
@@ -1464,6 +1464,13 @@
       "date": "2026-12-06",
       "rating": 1618.19,
       "opponent": "Fulham FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1614.75,
+      "opponent": "Brighton & Hove Albion FC",
       "competition_id": "E0",
       "event": "match"
     }

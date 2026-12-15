@@ -2,7 +2,7 @@
   "id": "brugge",
   "name": "Club Brugge KV",
   "league": "Belgian Pro League",
-  "rating": 1627.3,
+  "rating": 1626.3,
   "points": [
     {
       "date": "2021-07-25",
@@ -1850,6 +1850,13 @@
       "rating": 1627.29,
       "opponent": "SSC Napoli",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1626.28,
+      "opponent": "KVC Westerlo",
+      "competition_id": "B1",
       "event": "match"
     }
   ]

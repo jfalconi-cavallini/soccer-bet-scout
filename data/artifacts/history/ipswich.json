@@ -2,7 +2,7 @@
   "id": "ipswich",
   "name": "Ipswich Town FC",
   "league": "Premier League",
-  "rating": 1529.4,
+  "rating": 1520.0,
   "points": [
     {
       "date": "2024-07-01",
@@ -386,6 +386,13 @@
       "date": "2026-12-05",
       "rating": 1529.35,
       "opponent": "Leeds United FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1520.05,
+      "opponent": "Newcastle United FC",
       "competition_id": "E0",
       "event": "match"
     }

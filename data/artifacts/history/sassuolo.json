@@ -2,7 +2,7 @@
   "id": "sassuolo",
   "name": "US Sassuolo Calcio",
   "league": "Serie A",
-  "rating": 1470.8,
+  "rating": 1480.1,
   "points": [
     {
       "date": "2021-08-21",
@@ -1198,6 +1198,13 @@
       "date": "2026-12-07",
       "rating": 1470.77,
       "opponent": "Venezia FC",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1480.14,
+      "opponent": "US Lecce",
       "competition_id": "I1",
       "event": "match"
     }

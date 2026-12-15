@@ -2,7 +2,7 @@
   "id": "koln",
   "name": "1. FC K\u00f6ln",
   "league": "Bundesliga",
-  "rating": 1497.2,
+  "rating": 1515.6,
   "points": [
     {
       "date": "2021-08-15",
@@ -1114,6 +1114,13 @@
       "date": "2026-12-05",
       "rating": 1497.19,
       "opponent": "FC Augsburg",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1515.64,
+      "opponent": "RB Leipzig",
       "competition_id": "D1",
       "event": "match"
     }

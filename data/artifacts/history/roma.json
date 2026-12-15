@@ -2,7 +2,7 @@
   "id": "roma",
   "name": "AS Roma",
   "league": "Serie A",
-  "rating": 1696.0,
+  "rating": 1690.3,
   "points": [
     {
       "date": "2021-08-22",
@@ -1885,6 +1885,13 @@
       "rating": 1696.04,
       "opponent": "Sporting Clube de Portugal",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1690.3,
+      "opponent": "Lazio Roma",
+      "competition_id": "I1",
       "event": "match"
     }
   ]

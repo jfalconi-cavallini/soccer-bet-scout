@@ -2,7 +2,7 @@
   "id": "charleroi",
   "name": "Sporting Charleroi",
   "league": "Belgian Pro League",
-  "rating": 1496.0,
+  "rating": 1484.5,
   "points": [
     {
       "date": "2021-07-24",
@@ -1429,6 +1429,13 @@
       "date": "2026-11-28",
       "rating": 1496.03,
       "opponent": "Beveren",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1484.5,
+      "opponent": "RSC Anderlecht",
       "competition_id": "B1",
       "event": "match"
     }

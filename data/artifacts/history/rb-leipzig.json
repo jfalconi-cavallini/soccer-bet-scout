@@ -2,7 +2,7 @@
   "id": "rb-leipzig",
   "name": "RB Leipzig",
   "league": "Bundesliga",
-  "rating": 1629.1,
+  "rating": 1610.6,
   "points": [
     {
       "date": "2021-08-15",
@@ -1605,6 +1605,13 @@
       "rating": 1629.08,
       "opponent": "Manchester United FC",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1610.63,
+      "opponent": "1. FC K\u00f6ln",
+      "competition_id": "D1",
       "event": "match"
     }
   ]

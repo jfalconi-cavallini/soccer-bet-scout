@@ -2,7 +2,7 @@
   "id": "fiorentina",
   "name": "ACF Fiorentina",
   "league": "Serie A",
-  "rating": 1547.2,
+  "rating": 1544.8,
   "points": [
     {
       "date": "2021-08-22",
@@ -1772,6 +1772,13 @@
       "date": "2026-12-07",
       "rating": 1547.2,
       "opponent": "Cagliari Calcio",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1544.78,
+      "opponent": "Parma Calcio 1913",
       "competition_id": "I1",
       "event": "match"
     }

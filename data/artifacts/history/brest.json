@@ -2,7 +2,7 @@
   "id": "brest",
   "name": "Stade Brestois 29",
   "league": "Ligue 1",
-  "rating": 1544.6,
+  "rating": 1532.9,
   "points": [
     {
       "date": "2021-08-07",
@@ -1443,6 +1443,13 @@
       "date": "2026-12-06",
       "rating": 1544.64,
       "opponent": "Stade Rennais FC 1901",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1532.93,
+      "opponent": "ES Troyes AC",
       "competition_id": "F1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "lorient",
   "name": "FC Lorient",
   "league": "Ligue 1",
-  "rating": 1538.5,
+  "rating": 1551.1,
   "points": [
     {
       "date": "2021-08-08",
@@ -1135,6 +1135,13 @@
       "date": "2026-12-05",
       "rating": 1538.53,
       "opponent": "RC Strasbourg Alsace",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1551.14,
+      "opponent": "Lille OSC",
       "competition_id": "F1",
       "event": "match"
     }

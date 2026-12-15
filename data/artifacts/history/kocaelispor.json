@@ -2,7 +2,7 @@
   "id": "kocaelispor",
   "name": "Kocaelispor",
   "league": "Super Lig",
-  "rating": 1417.1,
+  "rating": 1420.9,
   "points": [
     {
       "date": "2025-07-01",
@@ -351,6 +351,13 @@
       "date": "2026-12-06",
       "rating": 1417.07,
       "opponent": "Erzurumspor",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1420.9,
+      "opponent": "Genclerbirligi",
       "competition_id": "T1",
       "event": "match"
     }

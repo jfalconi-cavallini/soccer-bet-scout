@@ -2,7 +2,7 @@
   "id": "heerenveen",
   "name": "SC Heerenveen",
   "league": "Eredivisie",
-  "rating": 1517.4,
+  "rating": 1524.8,
   "points": [
     {
       "date": "2021-08-13",
@@ -1331,6 +1331,13 @@
       "date": "2026-12-06",
       "rating": 1517.45,
       "opponent": "SC Cambuur-Leeuwarden",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1524.81,
+      "opponent": "Go Ahead Eagles",
       "competition_id": "N1",
       "event": "match"
     }

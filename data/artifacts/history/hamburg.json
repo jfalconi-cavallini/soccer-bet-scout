@@ -2,7 +2,7 @@
   "id": "hamburg",
   "name": "Hamburger SV",
   "league": "Bundesliga",
-  "rating": 1508.0,
+  "rating": 1491.0,
   "points": [
     {
       "date": "2025-07-01",
@@ -337,6 +337,13 @@
       "date": "2026-12-05",
       "rating": 1508.05,
       "opponent": "1. FC Union Berlin",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-11",
+      "rating": 1491.0,
+      "opponent": "FC Schalke 04",
       "competition_id": "D1",
       "event": "match"
     }

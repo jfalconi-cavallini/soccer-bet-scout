@@ -2,7 +2,7 @@
   "id": "iraklis",
   "name": "Iraklis",
   "league": "Super League Greece",
-  "rating": 1322.7,
+  "rating": 1318.0,
   "points": [
     {
       "date": "2026-07-01",
@@ -99,6 +99,13 @@
       "date": "2026-12-06",
       "rating": 1322.68,
       "opponent": "OFI Heraklion",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1317.98,
+      "opponent": "Aris Saloniki",
       "competition_id": "G1",
       "event": "match"
     }

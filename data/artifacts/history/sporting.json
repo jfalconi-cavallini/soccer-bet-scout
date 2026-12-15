@@ -2,7 +2,7 @@
   "id": "sporting",
   "name": "Sporting Clube de Portugal",
   "league": "Primeira Liga",
-  "rating": 1654.9,
+  "rating": 1665.8,
   "points": [
     {
       "date": "2021-08-06",
@@ -1724,6 +1724,13 @@
       "rating": 1654.87,
       "opponent": "AS Roma",
       "competition_id": "UCL",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-12",
+      "rating": 1665.85,
+      "opponent": "Gil Vicente FC",
+      "competition_id": "P1",
       "event": "match"
     }
   ]

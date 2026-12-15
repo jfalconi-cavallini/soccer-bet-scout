@@ -2,7 +2,7 @@
   "id": "monaco",
   "name": "AS Monaco FC",
   "league": "Ligue 1",
-  "rating": 1584.1,
+  "rating": 1574.6,
   "points": [
     {
       "date": "2021-08-06",
@@ -1625,6 +1625,13 @@
       "date": "2026-12-05",
       "rating": 1584.11,
       "opponent": "Angers SCO",
+      "competition_id": "F1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-13",
+      "rating": 1574.58,
+      "opponent": "Stade Rennais FC 1901",
       "competition_id": "F1",
       "event": "match"
     }
