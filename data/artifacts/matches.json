@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:20:29+00:00",
+  "generated_at": "2026-12-16T04:59:29+00:00",
   "matches": [
     {
       "id": "2026-12-18-frosinone-lazio",
@@ -116,7 +116,7 @@
         },
         "home_totals": {
           "0.5": 76.7,
-          "1.5": 42.8,
+          "1.5": 42.7,
           "2.5": 18.0
         },
         "away_totals": {
@@ -185,7 +185,7 @@
           {
             "key": "away_under_2.5",
             "label": "Lazio Roma under 2.5",
-            "pct": 82.9
+            "pct": 83.0
           }
         ],
         "elo_home": 1520.3,
@@ -255,12 +255,12 @@
           "first_half_share": 0.469,
           "first_half_share_home": 0.498,
           "first_half_share_away": 0.441,
-          "lambda_home_before_elo": 1.489,
-          "lambda_away_before_elo": 1.389,
-          "home_attack": 1.335,
+          "lambda_home_before_elo": 1.488,
+          "lambda_away_before_elo": 1.388,
+          "home_attack": 1.334,
           "away_attack": 1.079,
-          "home_defense": 1.077,
-          "away_defense": 0.811
+          "home_defense": 1.076,
+          "away_defense": 0.812
         },
         "kickoff_ct": "Fri, Dec 18, 2026, 11:30 AM CST",
         "competition": "Serie A",
@@ -282,7 +282,7 @@
       "home_name": "Telstar 1963",
       "away_name": "Willem II Tilburg",
       "prediction": {
-        "home_win_pct": 52.5,
+        "home_win_pct": 52.4,
         "draw_pct": 22.0,
         "away_win_pct": 25.6,
         "xg_home": 2.24,
@@ -330,16 +330,16 @@
         "second_half": {
           "xg_home": 1.25,
           "xg_away": 0.76,
-          "home_win_pct": 46.5,
+          "home_win_pct": 46.4,
           "draw_pct": 32.1,
           "away_win_pct": 21.5,
           "btts_pct": 39.4,
           "over": {
-            "0.5": 85.4,
+            "0.5": 85.3,
             "1.5": 61.0
           },
           "under": {
-            "0.5": 14.6,
+            "0.5": 14.7,
             "1.5": 39.0
           },
           "top_scorelines": [
@@ -349,7 +349,7 @@
             },
             {
               "score": "0-0",
-              "pct": 14.6
+              "pct": 14.7
             },
             {
               "score": "1-1",
@@ -382,7 +382,7 @@
         },
         "home_totals": {
           "0.5": 89.3,
-          "1.5": 65.3,
+          "1.5": 65.2,
           "2.5": 38.3
         },
         "away_totals": {
@@ -405,7 +405,7 @@
           },
           {
             "score": "3-1",
-            "pct": 6.7
+            "pct": 6.6
           },
           {
             "score": "1-2",
@@ -451,7 +451,7 @@
           {
             "key": "2h_over_0.5",
             "label": "2H Over 0.5",
-            "pct": 85.4
+            "pct": 85.3
           }
         ],
         "elo_home": 1385.9,
@@ -485,7 +485,7 @@
           "xg_against_pg": 2.19,
           "goals_minus_xg": 0.11,
           "xg_trend": "falling",
-          "attack": 0.81,
+          "attack": 0.82,
           "defense": 1.17,
           "rest_days": 5,
           "last_day": "2026-12-13",
@@ -504,7 +504,7 @@
           },
           {
             "title": "Attack against defense",
-            "body": "Telstar 1963 attack 0.92 against Willem II Tilburg defense 1.17. Willem II Tilburg attack 0.81 against Telstar 1963 defense 1.10. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
+            "body": "Telstar 1963 attack 0.92 against Willem II Tilburg defense 1.17. Willem II Tilburg attack 0.82 against Telstar 1963 defense 1.10. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
           },
           {
             "title": "Rest and travel",
@@ -521,11 +521,11 @@
           "first_half_share": 0.473,
           "first_half_share_home": 0.443,
           "first_half_share_away": 0.504,
-          "lambda_home_before_elo": 2.31,
+          "lambda_home_before_elo": 2.308,
           "lambda_away_before_elo": 1.471,
           "home_attack": 1.046,
           "away_attack": 0.853,
-          "home_defense": 1.132,
+          "home_defense": 1.131,
           "away_defense": 1.26
         },
         "kickoff_ct": "Fri, Dec 18, 2026, 1:00 PM CST",
@@ -550,8 +550,8 @@
       "prediction": {
         "home_win_pct": 64.0,
         "draw_pct": 18.6,
-        "away_win_pct": 17.3,
-        "xg_home": 2.7,
+        "away_win_pct": 17.4,
+        "xg_home": 2.69,
         "xg_away": 1.38,
         "xg_home_1h": 1.28,
         "xg_away_1h": 0.52,
@@ -598,15 +598,15 @@
           "xg_away": 0.86,
           "home_win_pct": 48.8,
           "draw_pct": 29.6,
-          "away_win_pct": 21.5,
+          "away_win_pct": 21.6,
           "btts_pct": 45.0,
           "over": {
             "0.5": 88.5,
-            "1.5": 67.7
+            "1.5": 67.6
           },
           "under": {
             "0.5": 11.5,
-            "1.5": 32.3
+            "1.5": 32.4
           },
           "top_scorelines": [
             {
@@ -717,7 +717,7 @@
           {
             "key": "home_under_4.5",
             "label": "FC Bayern M\u00fcnchen under 4.5",
-            "pct": 88.1
+            "pct": 88.2
           }
         ],
         "elo_home": 1737.6,
@@ -787,11 +787,11 @@
           "first_half_share": 0.425,
           "first_half_share_home": 0.474,
           "first_half_share_away": 0.377,
-          "lambda_home_before_elo": 2.813,
-          "lambda_away_before_elo": 1.262,
-          "home_attack": 1.635,
+          "lambda_home_before_elo": 2.811,
+          "lambda_away_before_elo": 1.263,
+          "home_attack": 1.633,
           "away_attack": 0.886,
-          "home_defense": 0.986,
+          "home_defense": 0.987,
           "away_defense": 0.964
         },
         "kickoff_ct": "Fri, Dec 18, 2026, 1:30 PM CST",
@@ -816,7 +816,7 @@
       "prediction": {
         "home_win_pct": 18.6,
         "draw_pct": 23.2,
-        "away_win_pct": 58.3,
+        "away_win_pct": 58.2,
         "xg_home": 1.07,
         "xg_away": 2.03,
         "xg_home_1h": 0.52,
@@ -826,7 +826,7 @@
           "xg_away": 0.93,
           "home_win_pct": 18.9,
           "draw_pct": 38.6,
-          "away_win_pct": 42.6,
+          "away_win_pct": 42.5,
           "btts_pct": 25.8,
           "over": {
             "0.5": 75.4,
@@ -851,7 +851,7 @@
             },
             {
               "score": "1-0",
-              "pct": 11.1
+              "pct": 11.2
             },
             {
               "score": "0-2",
@@ -862,22 +862,22 @@
         "second_half": {
           "xg_home": 0.55,
           "xg_away": 1.1,
-          "home_win_pct": 17.1,
+          "home_win_pct": 17.2,
           "draw_pct": 35.0,
-          "away_win_pct": 47.9,
+          "away_win_pct": 47.8,
           "btts_pct": 29.4,
           "over": {
-            "0.5": 79.7,
+            "0.5": 79.6,
             "1.5": 50.3
           },
           "under": {
-            "0.5": 20.3,
+            "0.5": 20.4,
             "1.5": 49.7
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 20.3
+              "pct": 20.4
             },
             {
               "score": "0-1",
@@ -901,15 +901,15 @@
         "clean_sheet_home_pct": 13.2,
         "clean_sheet_away_pct": 34.2,
         "over": {
-          "1.5": 82.5,
+          "1.5": 82.4,
           "2.5": 59.7,
-          "3.5": 37.3,
+          "3.5": 37.2,
           "4.5": 19.8
         },
         "under": {
-          "1.5": 17.5,
+          "1.5": 17.6,
           "2.5": 40.3,
-          "3.5": 62.7,
+          "3.5": 62.8,
           "4.5": 80.2
         },
         "home_totals": {
@@ -919,8 +919,8 @@
         },
         "away_totals": {
           "0.5": 86.8,
-          "1.5": 60.0,
-          "2.5": 32.8
+          "1.5": 59.9,
+          "2.5": 32.7
         },
         "top_scorelines": [
           {
@@ -958,7 +958,7 @@
           {
             "key": "away_under_4.5",
             "label": "FC Internazionale Milano under 4.5",
-            "pct": 94.9
+            "pct": 95.0
           },
           {
             "key": "over_0.5",
@@ -1053,10 +1053,10 @@
           "first_half_share": 0.473,
           "first_half_share_home": 0.488,
           "first_half_share_away": 0.457,
-          "lambda_home_before_elo": 0.963,
-          "lambda_away_before_elo": 2.14,
-          "home_attack": 0.766,
-          "away_attack": 1.567,
+          "lambda_home_before_elo": 0.964,
+          "lambda_away_before_elo": 2.138,
+          "home_attack": 0.767,
+          "away_attack": 1.566,
           "home_defense": 1.142,
           "away_defense": 0.915
         },
@@ -1121,7 +1121,7 @@
             },
             {
               "score": "2-0",
-              "pct": 6.6
+              "pct": 6.5
             }
           ]
         },
@@ -1320,10 +1320,10 @@
           "first_half_share_home": 0.438,
           "first_half_share_away": 0.494,
           "lambda_home_before_elo": 1.547,
-          "lambda_away_before_elo": 1.109,
-          "home_attack": 1.113,
+          "lambda_away_before_elo": 1.11,
+          "home_attack": 1.112,
           "away_attack": 0.998,
-          "home_defense": 0.92,
+          "home_defense": 0.921,
           "away_defense": 0.928
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 6:30 AM CST",
@@ -1400,11 +1400,11 @@
           "btts_pct": 27.9,
           "over": {
             "0.5": 77.2,
-            "1.5": 46.5
+            "1.5": 46.4
           },
           "under": {
             "0.5": 22.8,
-            "1.5": 53.5
+            "1.5": 53.6
           },
           "top_scorelines": [
             {
@@ -1505,7 +1505,7 @@
           {
             "key": "home_under_3.5",
             "label": "Sevilla FC under 3.5",
-            "pct": 89.5
+            "pct": 89.6
           },
           {
             "key": "away_under_2.5",
@@ -1585,12 +1585,12 @@
           "first_half_share": 0.489,
           "first_half_share_home": 0.457,
           "first_half_share_away": 0.521,
-          "lambda_home_before_elo": 1.851,
+          "lambda_home_before_elo": 1.85,
           "lambda_away_before_elo": 1.109,
           "home_attack": 0.965,
-          "away_attack": 1.017,
+          "away_attack": 1.016,
           "home_defense": 0.898,
-          "away_defense": 1.277
+          "away_defense": 1.276
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 7:00 AM CST",
         "competition": "La Liga",
@@ -1614,8 +1614,8 @@
       "prediction": {
         "home_win_pct": 64.0,
         "draw_pct": 18.6,
-        "away_win_pct": 17.3,
-        "xg_home": 2.7,
+        "away_win_pct": 17.4,
+        "xg_home": 2.69,
         "xg_away": 1.38,
         "xg_home_1h": 1.28,
         "xg_away_1h": 0.52,
@@ -1662,15 +1662,15 @@
           "xg_away": 0.86,
           "home_win_pct": 48.8,
           "draw_pct": 29.6,
-          "away_win_pct": 21.5,
+          "away_win_pct": 21.6,
           "btts_pct": 45.0,
           "over": {
             "0.5": 88.5,
-            "1.5": 67.7
+            "1.5": 67.6
           },
           "under": {
             "0.5": 11.5,
-            "1.5": 32.3
+            "1.5": 32.4
           },
           "top_scorelines": [
             {
@@ -1781,7 +1781,7 @@
           {
             "key": "home_under_4.5",
             "label": "FC Bayern M\u00fcnchen under 4.5",
-            "pct": 88.1
+            "pct": 88.2
           }
         ],
         "elo_home": 1737.6,
@@ -1851,11 +1851,11 @@
           "first_half_share": 0.425,
           "first_half_share_home": 0.474,
           "first_half_share_away": 0.377,
-          "lambda_home_before_elo": 2.813,
-          "lambda_away_before_elo": 1.262,
-          "home_attack": 1.635,
+          "lambda_home_before_elo": 2.811,
+          "lambda_away_before_elo": 1.263,
+          "home_attack": 1.633,
           "away_attack": 0.886,
-          "home_defense": 0.986,
+          "home_defense": 0.987,
           "away_defense": 0.964
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 8:00 AM CST",
@@ -1894,11 +1894,11 @@
           "btts_pct": 28.4,
           "over": {
             "0.5": 76.4,
-            "1.5": 45.3
+            "1.5": 45.4
           },
           "under": {
             "0.5": 23.6,
-            "1.5": 54.7
+            "1.5": 54.6
           },
           "top_scorelines": [
             {
@@ -2120,7 +2120,7 @@
           "lambda_home_before_elo": 1.897,
           "lambda_away_before_elo": 1.457,
           "home_attack": 1.039,
-          "away_attack": 1.203,
+          "away_attack": 1.202,
           "home_defense": 0.838,
           "away_defense": 1.023
         },
@@ -2148,7 +2148,7 @@
         "draw_pct": 27.3,
         "away_win_pct": 34.2,
         "xg_home": 1.48,
-        "xg_away": 1.38,
+        "xg_away": 1.39,
         "xg_home_1h": 0.65,
         "xg_away_1h": 0.69,
         "first_half": {
@@ -2192,10 +2192,10 @@
         "second_half": {
           "xg_home": 0.83,
           "xg_away": 0.7,
-          "home_win_pct": 34.6,
+          "home_win_pct": 34.7,
           "draw_pct": 38.7,
           "away_win_pct": 26.7,
-          "btts_pct": 29.6,
+          "btts_pct": 29.7,
           "over": {
             "0.5": 77.1,
             "1.5": 46.5
@@ -2228,18 +2228,18 @@
           ]
         },
         "btts_pct": 59.1,
-        "clean_sheet_home_pct": 25.1,
+        "clean_sheet_home_pct": 25.0,
         "clean_sheet_away_pct": 22.7,
         "over": {
           "1.5": 79.2,
           "2.5": 54.6,
-          "3.5": 32.2,
+          "3.5": 32.3,
           "4.5": 16.2
         },
         "under": {
           "1.5": 20.8,
           "2.5": 45.4,
-          "3.5": 67.8,
+          "3.5": 67.7,
           "4.5": 83.8
         },
         "home_totals": {
@@ -2248,14 +2248,14 @@
           "2.5": 18.6
         },
         "away_totals": {
-          "0.5": 74.9,
+          "0.5": 75.0,
           "1.5": 40.3,
           "2.5": 16.2
         },
         "top_scorelines": [
           {
             "score": "1-1",
-            "pct": 12.9
+            "pct": 12.8
           },
           {
             "score": "2-1",
@@ -2271,7 +2271,7 @@
           },
           {
             "score": "0-0",
-            "pct": 6.9
+            "pct": 6.8
           }
         ],
         "most_likely": [
@@ -2298,7 +2298,7 @@
           {
             "key": "over_0.5",
             "label": "Over 0.5",
-            "pct": 93.1
+            "pct": 93.2
           },
           {
             "key": "ah_home_+1.5",
@@ -2383,9 +2383,9 @@
           "first_half_share": 0.467,
           "first_half_share_home": 0.438,
           "first_half_share_away": 0.497,
-          "lambda_home_before_elo": 1.476,
+          "lambda_home_before_elo": 1.477,
           "lambda_away_before_elo": 1.392,
-          "home_attack": 0.732,
+          "home_attack": 0.733,
           "away_attack": 0.955,
           "home_defense": 1.009,
           "away_defense": 1.129
@@ -2426,11 +2426,11 @@
           "btts_pct": 28.4,
           "over": {
             "0.5": 76.1,
-            "1.5": 44.9
+            "1.5": 45.0
           },
           "under": {
             "0.5": 23.9,
-            "1.5": 55.1
+            "1.5": 55.0
           },
           "top_scorelines": [
             {
@@ -2511,11 +2511,11 @@
         "home_totals": {
           "0.5": 77.5,
           "1.5": 43.9,
-          "2.5": 18.8
+          "2.5": 18.9
         },
         "away_totals": {
           "0.5": 81.7,
-          "1.5": 50.7,
+          "1.5": 50.6,
           "2.5": 24.2
         },
         "top_scorelines": [
@@ -2569,7 +2569,7 @@
           {
             "key": "ah_away_+1.5",
             "label": "TSG 1899 Hoffenheim +1.5",
-            "pct": 84.2
+            "pct": 84.1
           },
           {
             "key": "over_1.5",
@@ -2649,7 +2649,7 @@
           "first_half_share": 0.464,
           "first_half_share_home": 0.443,
           "first_half_share_away": 0.484,
-          "lambda_home_before_elo": 1.471,
+          "lambda_home_before_elo": 1.472,
           "lambda_away_before_elo": 1.723,
           "home_attack": 0.844,
           "away_attack": 0.999,
@@ -2765,13 +2765,13 @@
         "over": {
           "1.5": 70.4,
           "2.5": 43.0,
-          "3.5": 22.0,
+          "3.5": 22.1,
           "4.5": 9.5
         },
         "under": {
           "1.5": 29.6,
           "2.5": 57.0,
-          "3.5": 78.0,
+          "3.5": 77.9,
           "4.5": 90.5
         },
         "home_totals": {
@@ -2781,7 +2781,7 @@
         },
         "away_totals": {
           "0.5": 66.1,
-          "1.5": 29.4,
+          "1.5": 29.5,
           "2.5": 9.6
         },
         "top_scorelines": [
@@ -2955,7 +2955,7 @@
           "home_win_pct": 40.2,
           "draw_pct": 39.0,
           "away_win_pct": 20.8,
-          "btts_pct": 26.5,
+          "btts_pct": 26.6,
           "over": {
             "0.5": 75.5,
             "1.5": 43.8
@@ -2971,7 +2971,7 @@
             },
             {
               "score": "1-0",
-              "pct": 19.7
+              "pct": 19.6
             },
             {
               "score": "1-1",
@@ -2990,7 +2990,7 @@
         "second_half": {
           "xg_home": 1.0,
           "xg_away": 0.66,
-          "home_win_pct": 41.5,
+          "home_win_pct": 41.4,
           "draw_pct": 36.3,
           "away_win_pct": 22.3,
           "btts_pct": 31.9,
@@ -3009,7 +3009,7 @@
             },
             {
               "score": "1-0",
-              "pct": 17.8
+              "pct": 17.7
             },
             {
               "score": "1-1",
@@ -3057,7 +3057,7 @@
           },
           {
             "score": "2-1",
-            "pct": 9.8
+            "pct": 9.7
           },
           {
             "score": "2-0",
@@ -3081,7 +3081,7 @@
           {
             "key": "away_under_3.5",
             "label": "SC Paderborn 07 under 3.5",
-            "pct": 96.5
+            "pct": 96.4
           },
           {
             "key": "home_under_4.5",
@@ -3184,7 +3184,7 @@
           "lambda_home_before_elo": 1.943,
           "lambda_away_before_elo": 1.174,
           "home_attack": 1.034,
-          "away_attack": 0.82,
+          "away_attack": 0.821,
           "home_defense": 0.99,
           "away_defense": 1.053
         },
@@ -3287,7 +3287,7 @@
             },
             {
               "score": "2-0",
-              "pct": 8.8
+              "pct": 8.7
             }
           ]
         },
@@ -3308,8 +3308,8 @@
         },
         "home_totals": {
           "0.5": 86.9,
-          "1.5": 60.3,
-          "2.5": 33.1
+          "1.5": 60.2,
+          "2.5": 33.0
         },
         "away_totals": {
           "0.5": 76.5,
@@ -3447,7 +3447,7 @@
           "first_half_share": 0.442,
           "first_half_share_home": 0.46,
           "first_half_share_away": 0.423,
-          "lambda_home_before_elo": 2.112,
+          "lambda_home_before_elo": 2.111,
           "lambda_away_before_elo": 1.375,
           "home_attack": 1.152,
           "away_attack": 0.87,
@@ -3527,11 +3527,11 @@
           "away_win_pct": 20.5,
           "btts_pct": 36.6,
           "over": {
-            "0.5": 83.9,
+            "0.5": 83.8,
             "1.5": 58.0
           },
           "under": {
-            "0.5": 16.1,
+            "0.5": 16.2,
             "1.5": 42.0
           },
           "top_scorelines": [
@@ -3541,7 +3541,7 @@
             },
             {
               "score": "0-0",
-              "pct": 16.1
+              "pct": 16.2
             },
             {
               "score": "1-1",
@@ -3574,8 +3574,8 @@
         },
         "home_totals": {
           "0.5": 89.8,
-          "1.5": 66.5,
-          "2.5": 39.7
+          "1.5": 66.4,
+          "2.5": 39.6
         },
         "away_totals": {
           "0.5": 74.7,
@@ -3623,7 +3623,7 @@
           {
             "key": "home_under_4.5",
             "label": "Bayer 04 Leverkusen under 4.5",
-            "pct": 92.5
+            "pct": 92.6
           },
           {
             "key": "ah_home_+1.5",
@@ -3713,12 +3713,12 @@
           "first_half_share": 0.482,
           "first_half_share_home": 0.477,
           "first_half_share_away": 0.487,
-          "lambda_home_before_elo": 2.385,
-          "lambda_away_before_elo": 1.284,
-          "home_attack": 1.218,
-          "away_attack": 1.052,
-          "home_defense": 0.845,
-          "away_defense": 1.098
+          "lambda_home_before_elo": 2.383,
+          "lambda_away_before_elo": 1.285,
+          "home_attack": 1.217,
+          "away_attack": 1.051,
+          "home_defense": 0.846,
+          "away_defense": 1.097
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 8:30 AM CST",
         "competition": "Bundesliga",
@@ -3829,13 +3829,13 @@
         "over": {
           "1.5": 81.4,
           "2.5": 57.9,
-          "3.5": 35.4,
+          "3.5": 35.5,
           "4.5": 18.5
         },
         "under": {
           "1.5": 18.6,
           "2.5": 42.1,
-          "3.5": 64.6,
+          "3.5": 64.5,
           "4.5": 81.5
         },
         "home_totals": {
@@ -4006,9 +4006,9 @@
       "home_name": "Arsenal FC",
       "away_name": "Manchester United FC",
       "prediction": {
-        "home_win_pct": 60.2,
+        "home_win_pct": 60.1,
         "draw_pct": 23.2,
-        "away_win_pct": 16.6,
+        "away_win_pct": 16.7,
         "xg_home": 2.0,
         "xg_away": 0.97,
         "xg_home_1h": 0.93,
@@ -4016,7 +4016,7 @@
         "first_half": {
           "xg_home": 0.93,
           "xg_away": 0.39,
-          "home_win_pct": 46.7,
+          "home_win_pct": 46.6,
           "draw_pct": 39.4,
           "away_win_pct": 14.0,
           "btts_pct": 20.3,
@@ -4093,20 +4093,20 @@
         "clean_sheet_home_pct": 38.0,
         "clean_sheet_away_pct": 13.6,
         "over": {
-          "1.5": 80.5,
+          "1.5": 80.4,
           "2.5": 56.7,
           "3.5": 34.2,
           "4.5": 17.5
         },
         "under": {
-          "1.5": 19.5,
+          "1.5": 19.6,
           "2.5": 43.3,
           "3.5": 65.8,
           "4.5": 82.5
         },
         "home_totals": {
           "0.5": 86.4,
-          "1.5": 59.2,
+          "1.5": 59.1,
           "2.5": 32.0
         },
         "away_totals": {
@@ -4175,7 +4175,7 @@
           {
             "key": "home_under_3.5",
             "label": "Arsenal FC under 3.5",
-            "pct": 86.1
+            "pct": 86.2
           }
         ],
         "elo_home": 1808.9,
@@ -4245,9 +4245,9 @@
           "first_half_share": 0.432,
           "first_half_share_home": 0.464,
           "first_half_share_away": 0.4,
-          "lambda_home_before_elo": 2.08,
+          "lambda_home_before_elo": 2.079,
           "lambda_away_before_elo": 0.885,
-          "home_attack": 1.254,
+          "home_attack": 1.253,
           "away_attack": 1.021,
           "home_defense": 0.718,
           "away_defense": 1.107
@@ -4357,7 +4357,7 @@
         },
         "btts_pct": 49.9,
         "clean_sheet_home_pct": 40.2,
-        "clean_sheet_away_pct": 18.5,
+        "clean_sheet_away_pct": 18.6,
         "over": {
           "1.5": 74.3,
           "2.5": 48.0,
@@ -4371,7 +4371,7 @@
           "4.5": 87.9
         },
         "home_totals": {
-          "0.5": 81.5,
+          "0.5": 81.4,
           "1.5": 50.2,
           "2.5": 23.8
         },
@@ -4512,11 +4512,11 @@
           "first_half_share_home": 0.426,
           "first_half_share_away": 0.405,
           "lambda_home_before_elo": 1.72,
-          "lambda_away_before_elo": 0.878,
+          "lambda_away_before_elo": 0.879,
           "home_attack": 1.026,
-          "away_attack": 0.827,
-          "home_defense": 0.879,
-          "away_defense": 1.119
+          "away_attack": 0.828,
+          "home_defense": 0.88,
+          "away_defense": 1.118
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 9:00 AM CST",
         "competition": "Premier League",
@@ -4539,8 +4539,8 @@
       "away_name": "Ipswich Town FC",
       "prediction": {
         "home_win_pct": 58.2,
-        "draw_pct": 23.7,
-        "away_win_pct": 18.0,
+        "draw_pct": 23.8,
+        "away_win_pct": 18.1,
         "xg_home": 1.95,
         "xg_away": 1.01,
         "xg_home_1h": 0.84,
@@ -4548,7 +4548,7 @@
         "first_half": {
           "xg_home": 0.84,
           "xg_away": 0.54,
-          "home_win_pct": 38.9,
+          "home_win_pct": 38.8,
           "draw_pct": 40.2,
           "away_win_pct": 20.9,
           "btts_pct": 24.8,
@@ -4622,7 +4622,7 @@
           ]
         },
         "btts_pct": 55.5,
-        "clean_sheet_home_pct": 36.5,
+        "clean_sheet_home_pct": 36.4,
         "clean_sheet_away_pct": 14.2,
         "over": {
           "1.5": 80.5,
@@ -4642,14 +4642,14 @@
           "2.5": 30.8
         },
         "away_totals": {
-          "0.5": 63.5,
+          "0.5": 63.6,
           "1.5": 26.8,
           "2.5": 8.2
         },
         "top_scorelines": [
           {
             "score": "1-1",
-            "pct": 11.2
+            "pct": 11.3
           },
           {
             "score": "2-1",
@@ -4777,12 +4777,12 @@
           "first_half_share": 0.482,
           "first_half_share_home": 0.429,
           "first_half_share_away": 0.535,
-          "lambda_home_before_elo": 2.016,
-          "lambda_away_before_elo": 0.948,
-          "home_attack": 1.132,
-          "away_attack": 0.926,
+          "lambda_home_before_elo": 2.014,
+          "lambda_away_before_elo": 0.949,
+          "home_attack": 1.131,
+          "away_attack": 0.927,
           "home_defense": 0.848,
-          "away_defense": 1.189
+          "away_defense": 1.188
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 9:00 AM CST",
         "competition": "Premier League",
@@ -4892,13 +4892,13 @@
         "clean_sheet_away_pct": 22.1,
         "over": {
           "1.5": 80.5,
-          "2.5": 56.7,
+          "2.5": 56.6,
           "3.5": 34.2,
           "4.5": 17.6
         },
         "under": {
           "1.5": 19.5,
-          "2.5": 43.3,
+          "2.5": 43.4,
           "3.5": 65.8,
           "4.5": 82.4
         },
@@ -4909,7 +4909,7 @@
         },
         "away_totals": {
           "0.5": 76.5,
-          "1.5": 42.5,
+          "1.5": 42.4,
           "2.5": 17.8
         },
         "top_scorelines": [
@@ -5043,10 +5043,10 @@
           "first_half_share": 0.439,
           "first_half_share_home": 0.446,
           "first_half_share_away": 0.432,
-          "lambda_home_before_elo": 1.502,
+          "lambda_home_before_elo": 1.503,
           "lambda_away_before_elo": 1.455,
           "home_attack": 1.038,
-          "away_attack": 1.128,
+          "away_attack": 1.127,
           "home_defense": 1.069,
           "away_defense": 0.966
         },
@@ -5072,7 +5072,7 @@
       "prediction": {
         "home_win_pct": 46.6,
         "draw_pct": 30.5,
-        "away_win_pct": 22.9,
+        "away_win_pct": 23.0,
         "xg_home": 1.35,
         "xg_away": 0.87,
         "xg_home_1h": 0.59,
@@ -5120,7 +5120,7 @@
           "xg_away": 0.52,
           "home_win_pct": 36.5,
           "draw_pct": 42.2,
-          "away_win_pct": 21.3,
+          "away_win_pct": 21.4,
           "btts_pct": 22.5,
           "over": {
             "0.5": 71.0,
@@ -5155,21 +5155,21 @@
         },
         "btts_pct": 44.4,
         "clean_sheet_home_pct": 41.8,
-        "clean_sheet_away_pct": 26.0,
+        "clean_sheet_away_pct": 25.9,
         "over": {
           "1.5": 66.3,
           "2.5": 38.3,
-          "3.5": 18.4,
+          "3.5": 18.5,
           "4.5": 7.4
         },
         "under": {
           "1.5": 33.7,
           "2.5": 61.7,
-          "3.5": 81.6,
+          "3.5": 81.5,
           "4.5": 92.6
         },
         "home_totals": {
-          "0.5": 74.0,
+          "0.5": 74.1,
           "1.5": 39.0,
           "2.5": 15.4
         },
@@ -5309,11 +5309,11 @@
           "first_half_share": 0.423,
           "first_half_share_home": 0.437,
           "first_half_share_away": 0.409,
-          "lambda_home_before_elo": 1.386,
+          "lambda_home_before_elo": 1.387,
           "lambda_away_before_elo": 0.835,
           "home_attack": 0.991,
-          "away_attack": 0.855,
-          "home_defense": 0.808,
+          "away_attack": 0.856,
+          "home_defense": 0.809,
           "away_defense": 0.934
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 9:00 AM CST",
@@ -5348,7 +5348,7 @@
           "xg_away": 0.51,
           "home_win_pct": 40.5,
           "draw_pct": 40.0,
-          "away_win_pct": 19.5,
+          "away_win_pct": 19.6,
           "btts_pct": 24.4,
           "over": {
             "0.5": 73.6,
@@ -5382,7 +5382,7 @@
           ]
         },
         "second_half": {
-          "xg_home": 0.94,
+          "xg_home": 0.93,
           "xg_away": 0.59,
           "home_win_pct": 40.9,
           "draw_pct": 37.9,
@@ -5420,7 +5420,7 @@
           ]
         },
         "btts_pct": 56.9,
-        "clean_sheet_home_pct": 33.1,
+        "clean_sheet_home_pct": 33.0,
         "clean_sheet_away_pct": 16.6,
         "over": {
           "1.5": 79.7,
@@ -5440,8 +5440,8 @@
           "2.5": 26.7
         },
         "away_totals": {
-          "0.5": 66.9,
-          "1.5": 30.3,
+          "0.5": 67.0,
+          "1.5": 30.4,
           "2.5": 10.1
         },
         "top_scorelines": [
@@ -5577,8 +5577,8 @@
           "first_half_share_away": 0.465,
           "lambda_home_before_elo": 1.821,
           "lambda_away_before_elo": 1.084,
-          "home_attack": 1.337,
-          "away_attack": 0.901,
+          "home_attack": 1.336,
+          "away_attack": 0.902,
           "home_defense": 0.996,
           "away_defense": 0.909
         },
@@ -5612,22 +5612,22 @@
         "first_half": {
           "xg_home": 0.58,
           "xg_away": 0.44,
-          "home_win_pct": 31.0,
+          "home_win_pct": 31.1,
           "draw_pct": 47.7,
           "away_win_pct": 21.2,
           "btts_pct": 16.5,
           "over": {
-            "0.5": 62.9,
+            "0.5": 63.0,
             "1.5": 28.0
           },
           "under": {
-            "0.5": 37.1,
+            "0.5": 37.0,
             "1.5": 72.0
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 37.1
+              "pct": 37.0
             },
             {
               "score": "1-0",
@@ -5651,7 +5651,7 @@
           "xg_home": 0.63,
           "xg_away": 0.57,
           "home_win_pct": 29.9,
-          "draw_pct": 44.0,
+          "draw_pct": 43.9,
           "away_win_pct": 26.1,
           "btts_pct": 21.6,
           "over": {
@@ -5685,23 +5685,23 @@
             }
           ]
         },
-        "btts_pct": 46.0,
+        "btts_pct": 46.1,
         "clean_sheet_home_pct": 36.4,
-        "clean_sheet_away_pct": 29.7,
+        "clean_sheet_away_pct": 29.6,
         "over": {
           "1.5": 66.5,
           "2.5": 38.4,
-          "3.5": 18.5,
+          "3.5": 18.6,
           "4.5": 7.5
         },
         "under": {
           "1.5": 33.5,
           "2.5": 61.6,
-          "3.5": 81.5,
+          "3.5": 81.4,
           "4.5": 92.5
         },
         "home_totals": {
-          "0.5": 70.3,
+          "0.5": 70.4,
           "1.5": 34.3,
           "2.5": 12.4
         },
@@ -5841,9 +5841,9 @@
           "first_half_share": 0.455,
           "first_half_share_home": 0.479,
           "first_half_share_away": 0.431,
-          "lambda_home_before_elo": 1.202,
-          "lambda_away_before_elo": 1.023,
-          "home_attack": 0.816,
+          "lambda_home_before_elo": 1.203,
+          "lambda_away_before_elo": 1.024,
+          "home_attack": 0.817,
           "away_attack": 0.94,
           "home_defense": 0.902,
           "away_defense": 0.983
@@ -5952,7 +5952,7 @@
           ]
         },
         "btts_pct": 52.8,
-        "clean_sheet_home_pct": 33.3,
+        "clean_sheet_home_pct": 33.2,
         "clean_sheet_away_pct": 22.8,
         "over": {
           "1.5": 74.1,
@@ -5972,7 +5972,7 @@
           "2.5": 18.5
         },
         "away_totals": {
-          "0.5": 66.7,
+          "0.5": 66.8,
           "1.5": 30.1,
           "2.5": 10.0
         },
@@ -6150,11 +6150,11 @@
           "btts_pct": 14.2,
           "over": {
             "0.5": 59.0,
-            "1.5": 24.0
+            "1.5": 24.1
           },
           "under": {
             "0.5": 41.0,
-            "1.5": 76.0
+            "1.5": 75.9
           },
           "top_scorelines": [
             {
@@ -6183,7 +6183,7 @@
           "xg_home": 0.72,
           "xg_away": 0.7,
           "home_win_pct": 30.5,
-          "draw_pct": 40.4,
+          "draw_pct": 40.3,
           "away_win_pct": 29.2,
           "btts_pct": 27.2,
           "over": {
@@ -6222,13 +6222,13 @@
         "clean_sheet_away_pct": 29.6,
         "over": {
           "1.5": 69.1,
-          "2.5": 41.3,
+          "2.5": 41.4,
           "3.5": 20.8,
           "4.5": 8.8
         },
         "under": {
           "1.5": 30.9,
-          "2.5": 58.7,
+          "2.5": 58.6,
           "3.5": 79.2,
           "4.5": 91.2
         },
@@ -6373,7 +6373,7 @@
           "first_half_share": 0.39,
           "first_half_share_home": 0.406,
           "first_half_share_away": 0.374,
-          "lambda_home_before_elo": 1.176,
+          "lambda_home_before_elo": 1.177,
           "lambda_away_before_elo": 1.161,
           "home_attack": 0.806,
           "away_attack": 0.913,
@@ -6400,7 +6400,7 @@
       "home_name": "SBV Excelsior",
       "away_name": "AZ Alkmaar",
       "prediction": {
-        "home_win_pct": 27.7,
+        "home_win_pct": 27.8,
         "draw_pct": 26.1,
         "away_win_pct": 46.1,
         "xg_home": 1.28,
@@ -6410,26 +6410,26 @@
         "first_half": {
           "xg_home": 0.61,
           "xg_away": 0.79,
-          "home_win_pct": 24.4,
+          "home_win_pct": 24.5,
           "draw_pct": 40.4,
           "away_win_pct": 35.2,
           "btts_pct": 26.2,
           "over": {
-            "0.5": 74.2,
-            "1.5": 42.1
+            "0.5": 74.3,
+            "1.5": 42.2
           },
           "under": {
-            "0.5": 25.8,
-            "1.5": 57.9
+            "0.5": 25.7,
+            "1.5": 57.8
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 25.8
+              "pct": 25.7
             },
             {
               "score": "0-1",
-              "pct": 18.3
+              "pct": 18.2
             },
             {
               "score": "1-0",
@@ -6450,8 +6450,8 @@
           "xg_away": 0.91,
           "home_win_pct": 24.1,
           "draw_pct": 37.8,
-          "away_win_pct": 38.1,
-          "btts_pct": 30.1,
+          "away_win_pct": 38.0,
+          "btts_pct": 30.2,
           "over": {
             "0.5": 77.9,
             "1.5": 47.8
@@ -6484,27 +6484,27 @@
           ]
         },
         "btts_pct": 60.0,
-        "clean_sheet_home_pct": 18.3,
+        "clean_sheet_home_pct": 18.4,
         "clean_sheet_away_pct": 27.9,
         "over": {
-          "1.5": 80.7,
+          "1.5": 80.8,
           "2.5": 57.0,
           "3.5": 34.5,
-          "4.5": 17.8
+          "4.5": 17.9
         },
         "under": {
-          "1.5": 19.3,
+          "1.5": 19.2,
           "2.5": 43.0,
           "3.5": 65.5,
-          "4.5": 82.2
+          "4.5": 82.1
         },
         "home_totals": {
           "0.5": 72.1,
-          "1.5": 36.4,
+          "1.5": 36.5,
           "2.5": 13.7
         },
         "away_totals": {
-          "0.5": 81.7,
+          "0.5": 81.6,
           "1.5": 50.5,
           "2.5": 24.1
         },
@@ -6534,7 +6534,7 @@
           {
             "key": "home_under_4.5",
             "label": "SBV Excelsior under 4.5",
-            "pct": 99.1
+            "pct": 99.0
           },
           {
             "key": "away_under_4.5",
@@ -6569,7 +6569,7 @@
           {
             "key": "under_4.5",
             "label": "Under 4.5",
-            "pct": 82.2
+            "pct": 82.1
           }
         ],
         "elo_home": 1424.1,
@@ -6639,12 +6639,12 @@
           "first_half_share": 0.473,
           "first_half_share_home": 0.48,
           "first_half_share_away": 0.466,
-          "lambda_home_before_elo": 1.196,
+          "lambda_home_before_elo": 1.197,
           "lambda_away_before_elo": 1.777,
           "home_attack": 0.799,
           "away_attack": 1.036,
           "home_defense": 1.126,
-          "away_defense": 0.854
+          "away_defense": 0.855
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 9:30 AM CST",
         "competition": "Eredivisie",
@@ -6750,7 +6750,7 @@
           ]
         },
         "btts_pct": 58.5,
-        "clean_sheet_home_pct": 22.6,
+        "clean_sheet_home_pct": 22.7,
         "clean_sheet_away_pct": 25.9,
         "over": {
           "1.5": 78.7,
@@ -6770,7 +6770,7 @@
           "2.5": 15.4
         },
         "away_totals": {
-          "0.5": 77.4,
+          "0.5": 77.3,
           "1.5": 43.7,
           "2.5": 18.7
         },
@@ -6869,7 +6869,7 @@
           "xg_against_pg": 1.27,
           "goals_minus_xg": 0.48,
           "xg_trend": "falling",
-          "attack": 1.27,
+          "attack": 1.26,
           "defense": 0.77,
           "rest_days": 7,
           "last_day": "2026-12-12",
@@ -6888,7 +6888,7 @@
           },
           {
             "title": "Attack against defense",
-            "body": "AC Milan attack 1.08 against Como 1907 defense 0.77. Como 1907 attack 1.27 against AC Milan defense 0.88. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
+            "body": "AC Milan attack 1.08 against Como 1907 defense 0.77. Como 1907 attack 1.26 against AC Milan defense 0.88. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
           },
           {
             "title": "Rest and travel",
@@ -6943,21 +6943,21 @@
           "xg_home": 0.78,
           "xg_away": 0.64,
           "home_win_pct": 34.0,
-          "draw_pct": 40.4,
+          "draw_pct": 40.3,
           "away_win_pct": 25.6,
           "btts_pct": 26.6,
           "over": {
-            "0.5": 74.4,
+            "0.5": 74.5,
             "1.5": 42.5
           },
           "under": {
-            "0.5": 25.6,
+            "0.5": 25.5,
             "1.5": 57.5
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 25.6
+              "pct": 25.5
             },
             {
               "score": "1-0",
@@ -6979,9 +6979,9 @@
         },
         "second_half": {
           "xg_home": 0.93,
-          "xg_away": 0.72,
+          "xg_away": 0.73,
           "home_win_pct": 37.5,
-          "draw_pct": 36.9,
+          "draw_pct": 36.8,
           "away_win_pct": 25.7,
           "btts_pct": 32.6,
           "over": {
@@ -7016,7 +7016,7 @@
           ]
         },
         "btts_pct": 62.0,
-        "clean_sheet_home_pct": 25.7,
+        "clean_sheet_home_pct": 25.6,
         "clean_sheet_away_pct": 18.1,
         "over": {
           "1.5": 82.2,
@@ -7036,7 +7036,7 @@
           "2.5": 24.4
         },
         "away_totals": {
-          "0.5": 74.3,
+          "0.5": 74.4,
           "1.5": 39.4,
           "2.5": 15.7
         },
@@ -7172,10 +7172,10 @@
           "first_half_share_home": 0.454,
           "first_half_share_away": 0.467,
           "lambda_home_before_elo": 1.785,
-          "lambda_away_before_elo": 1.286,
-          "home_attack": 1.27,
+          "lambda_away_before_elo": 1.287,
+          "home_attack": 1.269,
           "away_attack": 1.017,
-          "home_defense": 0.875,
+          "home_defense": 0.876,
           "away_defense": 0.788
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 11:30 AM CST",
@@ -7246,7 +7246,7 @@
         "second_half": {
           "xg_home": 0.89,
           "xg_away": 0.63,
-          "home_win_pct": 38.5,
+          "home_win_pct": 38.4,
           "draw_pct": 38.3,
           "away_win_pct": 23.2,
           "btts_pct": 28.9,
@@ -7384,7 +7384,7 @@
           "goals_minus_xg": -0.72,
           "xg_trend": "falling",
           "attack": 1.23,
-          "defense": 0.93,
+          "defense": 0.94,
           "rest_days": 7,
           "last_day": "2026-12-12",
           "short_rest": false,
@@ -7420,7 +7420,7 @@
           },
           {
             "title": "Attack against defense",
-            "body": "Liverpool FC attack 1.23 against Tottenham Hotspur FC defense 0.92. Tottenham Hotspur FC attack 0.96 against Liverpool FC defense 0.93. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
+            "body": "Liverpool FC attack 1.23 against Tottenham Hotspur FC defense 0.92. Tottenham Hotspur FC attack 0.96 against Liverpool FC defense 0.94. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
           },
           {
             "title": "Rest and travel",
@@ -7437,12 +7437,12 @@
           "first_half_share": 0.425,
           "first_half_share_home": 0.436,
           "first_half_share_away": 0.415,
-          "lambda_home_before_elo": 1.609,
+          "lambda_home_before_elo": 1.608,
           "lambda_away_before_elo": 1.053,
           "home_attack": 1.165,
           "away_attack": 0.961,
-          "home_defense": 0.907,
-          "away_defense": 0.921
+          "home_defense": 0.908,
+          "away_defense": 0.922
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 11:30 AM CST",
         "competition": "Premier League",
@@ -7475,7 +7475,7 @@
           "xg_home": 0.58,
           "xg_away": 0.58,
           "home_win_pct": 27.6,
-          "draw_pct": 44.9,
+          "draw_pct": 44.8,
           "away_win_pct": 27.6,
           "btts_pct": 20.5,
           "over": {
@@ -7513,16 +7513,16 @@
           "xg_home": 0.71,
           "xg_away": 0.68,
           "home_win_pct": 30.6,
-          "draw_pct": 40.8,
+          "draw_pct": 40.7,
           "away_win_pct": 28.7,
           "btts_pct": 26.5,
           "over": {
             "0.5": 74.1,
-            "1.5": 41.9
+            "1.5": 42.0
           },
           "under": {
             "0.5": 25.9,
-            "1.5": 58.1
+            "1.5": 58.0
           },
           "top_scorelines": [
             {
@@ -7531,7 +7531,7 @@
             },
             {
               "score": "1-0",
-              "pct": 16.4
+              "pct": 16.5
             },
             {
               "score": "0-1",
@@ -7552,13 +7552,13 @@
         "clean_sheet_away_pct": 27.4,
         "over": {
           "1.5": 73.8,
-          "2.5": 47.1,
+          "2.5": 47.2,
           "3.5": 25.5,
           "4.5": 11.7
         },
         "under": {
           "1.5": 26.2,
-          "2.5": 52.9,
+          "2.5": 52.8,
           "3.5": 74.5,
           "4.5": 88.3
         },
@@ -7704,9 +7704,9 @@
           "first_half_share_home": 0.449,
           "first_half_share_away": 0.46,
           "lambda_home_before_elo": 1.311,
-          "lambda_away_before_elo": 1.251,
-          "home_attack": 0.923,
-          "away_attack": 1.09,
+          "lambda_away_before_elo": 1.25,
+          "home_attack": 0.924,
+          "away_attack": 1.089,
           "home_defense": 0.944,
           "away_defense": 0.945
         },
@@ -7970,8 +7970,8 @@
           "first_half_share_home": 0.441,
           "first_half_share_away": 0.411,
           "lambda_home_before_elo": 1.676,
-          "lambda_away_before_elo": 1.763,
-          "home_attack": 0.881,
+          "lambda_away_before_elo": 1.762,
+          "home_attack": 0.882,
           "away_attack": 1.045,
           "home_defense": 1.107,
           "away_defense": 1.085
@@ -8046,7 +8046,7 @@
           "xg_away": 0.72,
           "home_win_pct": 30.5,
           "draw_pct": 40.0,
-          "away_win_pct": 29.6,
+          "away_win_pct": 29.5,
           "btts_pct": 27.8,
           "over": {
             "0.5": 75.3,
@@ -8081,22 +8081,22 @@
         },
         "btts_pct": 51.5,
         "clean_sheet_home_pct": 29.7,
-        "clean_sheet_away_pct": 28.6,
+        "clean_sheet_away_pct": 28.5,
         "over": {
-          "1.5": 71.8,
+          "1.5": 71.9,
           "2.5": 44.7,
           "3.5": 23.5,
           "4.5": 10.4
         },
         "under": {
-          "1.5": 28.2,
+          "1.5": 28.1,
           "2.5": 55.3,
           "3.5": 76.5,
           "4.5": 89.6
         },
         "home_totals": {
-          "0.5": 71.4,
-          "1.5": 35.6,
+          "0.5": 71.5,
+          "1.5": 35.7,
           "2.5": 13.2
         },
         "away_totals": {
@@ -8235,7 +8235,7 @@
           "first_half_share": 0.413,
           "first_half_share_home": 0.416,
           "first_half_share_away": 0.409,
-          "lambda_home_before_elo": 1.231,
+          "lambda_home_before_elo": 1.232,
           "lambda_away_before_elo": 1.235,
           "home_attack": 0.958,
           "away_attack": 0.977,
@@ -8303,14 +8303,14 @@
             },
             {
               "score": "2-0",
-              "pct": 7.8
+              "pct": 7.7
             }
           ]
         },
         "second_half": {
           "xg_home": 0.92,
           "xg_away": 0.56,
-          "home_win_pct": 41.2,
+          "home_win_pct": 41.1,
           "draw_pct": 38.5,
           "away_win_pct": 20.3,
           "btts_pct": 26.9,
@@ -8367,7 +8367,7 @@
         },
         "away_totals": {
           "0.5": 62.5,
-          "1.5": 25.7,
+          "1.5": 25.8,
           "2.5": 7.7
         },
         "top_scorelines": [
@@ -8502,10 +8502,10 @@
           "first_half_share_home": 0.428,
           "first_half_share_away": 0.43,
           "lambda_home_before_elo": 1.655,
-          "lambda_away_before_elo": 0.926,
-          "home_attack": 1.369,
+          "lambda_away_before_elo": 0.927,
+          "home_attack": 1.368,
           "away_attack": 1.066,
-          "home_defense": 0.727,
+          "home_defense": 0.728,
           "away_defense": 0.88
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 1:45 PM CST",
@@ -8603,7 +8603,7 @@
             },
             {
               "score": "0-1",
-              "pct": 12.1
+              "pct": 12.0
             },
             {
               "score": "2-0",
@@ -8771,7 +8771,7 @@
           "lambda_away_before_elo": 1.542,
           "home_attack": 0.977,
           "away_attack": 1.086,
-          "home_defense": 0.931,
+          "home_defense": 0.932,
           "away_defense": 0.955
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 2:00 PM CST",
@@ -8805,7 +8805,7 @@
           "xg_home": 1.29,
           "xg_away": 0.55,
           "home_win_pct": 53.6,
-          "draw_pct": 31.6,
+          "draw_pct": 31.7,
           "away_win_pct": 14.8,
           "btts_pct": 31.7,
           "over": {
@@ -8835,7 +8835,7 @@
             },
             {
               "score": "0-1",
-              "pct": 7.6
+              "pct": 7.7
             }
           ]
         },
@@ -8843,7 +8843,7 @@
           "xg_home": 1.62,
           "xg_away": 0.64,
           "home_win_pct": 60.0,
-          "draw_pct": 26.5,
+          "draw_pct": 26.6,
           "away_win_pct": 13.4,
           "btts_pct": 39.1,
           "over": {
@@ -8878,27 +8878,27 @@
           ]
         },
         "btts_pct": 66.3,
-        "clean_sheet_home_pct": 30.3,
+        "clean_sheet_home_pct": 30.4,
         "clean_sheet_away_pct": 5.6,
         "over": {
           "1.5": 91.9,
           "2.5": 77.0,
           "3.5": 57.4,
-          "4.5": 37.3
+          "4.5": 37.2
         },
         "under": {
           "1.5": 8.1,
           "2.5": 23.0,
           "3.5": 42.6,
-          "4.5": 62.7
+          "4.5": 62.8
         },
         "home_totals": {
           "0.5": 94.4,
-          "1.5": 78.1,
+          "1.5": 78.0,
           "2.5": 54.3
         },
         "away_totals": {
-          "0.5": 69.7,
+          "0.5": 69.6,
           "1.5": 33.5,
           "2.5": 11.9
         },
@@ -9033,11 +9033,11 @@
           "first_half_share": 0.451,
           "first_half_share_home": 0.442,
           "first_half_share_away": 0.461,
-          "lambda_home_before_elo": 3.081,
+          "lambda_home_before_elo": 3.078,
           "lambda_away_before_elo": 1.023,
-          "home_attack": 1.768,
+          "home_attack": 1.767,
           "away_attack": 1.11,
-          "home_defense": 0.758,
+          "home_defense": 0.759,
           "away_defense": 1.16
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 2:00 PM CST",
@@ -9175,7 +9175,7 @@
           },
           {
             "score": "1-0",
-            "pct": 10.6
+            "pct": 10.5
           },
           {
             "score": "2-1",
@@ -9304,7 +9304,7 @@
           "home_attack": 1.011,
           "away_attack": 0.876,
           "home_defense": 0.962,
-          "away_defense": 1.063
+          "away_defense": 1.062
         },
         "kickoff_ct": "Sat, Dec 19, 2026, 2:30 PM CST",
         "competition": "Primeira Liga",
@@ -9328,7 +9328,7 @@
       "prediction": {
         "home_win_pct": 49.4,
         "draw_pct": 25.4,
-        "away_win_pct": 25.1,
+        "away_win_pct": 25.2,
         "xg_home": 1.79,
         "xg_away": 1.23,
         "xg_home_1h": 0.72,
@@ -9374,7 +9374,7 @@
         "second_half": {
           "xg_home": 1.07,
           "xg_away": 0.82,
-          "home_win_pct": 39.6,
+          "home_win_pct": 39.5,
           "draw_pct": 34.3,
           "away_win_pct": 26.2,
           "btts_pct": 38.0,
@@ -9410,16 +9410,16 @@
           ]
         },
         "btts_pct": 59.9,
-        "clean_sheet_home_pct": 29.4,
+        "clean_sheet_home_pct": 29.3,
         "clean_sheet_away_pct": 16.7,
         "over": {
-          "1.5": 81.3,
+          "1.5": 81.4,
           "2.5": 57.9,
           "3.5": 35.5,
           "4.5": 18.5
         },
         "under": {
-          "1.5": 18.7,
+          "1.5": 18.6,
           "2.5": 42.1,
           "3.5": 64.5,
           "4.5": 81.5
@@ -9430,7 +9430,7 @@
           "2.5": 26.5
         },
         "away_totals": {
-          "0.5": 70.6,
+          "0.5": 70.7,
           "1.5": 34.7,
           "2.5": 12.6
         },
@@ -9441,7 +9441,7 @@
           },
           {
             "score": "2-1",
-            "pct": 9.7
+            "pct": 9.6
           },
           {
             "score": "2-0",
@@ -9566,9 +9566,9 @@
           "first_half_share_home": 0.404,
           "first_half_share_away": 0.333,
           "lambda_home_before_elo": 1.79,
-          "lambda_away_before_elo": 1.226,
+          "lambda_away_before_elo": 1.227,
           "home_attack": 1.042,
-          "away_attack": 0.763,
+          "away_attack": 0.764,
           "home_defense": 1.054,
           "away_defense": 0.98
         },
@@ -9835,7 +9835,7 @@
           "lambda_away_before_elo": 1.34,
           "home_attack": 1.033,
           "away_attack": 1.173,
-          "home_defense": 0.955,
+          "home_defense": 0.956,
           "away_defense": 0.88
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 5:30 AM CST",
@@ -9911,17 +9911,17 @@
           "away_win_pct": 24.1,
           "btts_pct": 24.9,
           "over": {
-            "0.5": 72.9,
+            "0.5": 73.0,
             "1.5": 40.3
           },
           "under": {
-            "0.5": 27.1,
+            "0.5": 27.0,
             "1.5": 59.7
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 27.1
+              "pct": 27.0
             },
             {
               "score": "1-0",
@@ -10002,7 +10002,7 @@
           {
             "key": "away_under_3.5",
             "label": "M\u00e1laga CF under 3.5",
-            "pct": 97.7
+            "pct": 97.6
           },
           {
             "key": "home_under_3.5",
@@ -10098,9 +10098,9 @@
           "first_half_share_home": 0.477,
           "first_half_share_away": 0.451,
           "lambda_home_before_elo": 1.456,
-          "lambda_away_before_elo": 1.073,
-          "home_attack": 0.873,
-          "away_attack": 0.761,
+          "lambda_away_before_elo": 1.074,
+          "home_attack": 0.874,
+          "away_attack": 0.762,
           "home_defense": 1.16,
           "away_defense": 1.11
         },
@@ -10165,7 +10165,7 @@
             },
             {
               "score": "0-2",
-              "pct": 8.0
+              "pct": 7.9
             }
           ]
         },
@@ -10230,7 +10230,7 @@
         "away_totals": {
           "0.5": 83.7,
           "1.5": 54.0,
-          "2.5": 27.2
+          "2.5": 27.1
         },
         "top_scorelines": [
           {
@@ -10366,8 +10366,8 @@
           "lambda_home_before_elo": 1.814,
           "lambda_away_before_elo": 1.824,
           "home_attack": 1.02,
-          "away_attack": 1.1,
-          "home_defense": 1.089,
+          "away_attack": 1.099,
+          "home_defense": 1.088,
           "away_defense": 1.015
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 7:30 AM CST",
@@ -10473,19 +10473,19 @@
             }
           ]
         },
-        "btts_pct": 66.8,
+        "btts_pct": 66.9,
         "clean_sheet_home_pct": 17.3,
         "clean_sheet_away_pct": 20.3,
         "over": {
           "1.5": 85.7,
           "2.5": 64.9,
-          "3.5": 42.8,
+          "3.5": 42.9,
           "4.5": 24.4
         },
         "under": {
           "1.5": 14.3,
           "2.5": 35.1,
-          "3.5": 57.2,
+          "3.5": 57.1,
           "4.5": 75.6
         },
         "home_totals": {
@@ -10495,7 +10495,7 @@
         },
         "away_totals": {
           "0.5": 82.7,
-          "1.5": 52.3,
+          "1.5": 52.2,
           "2.5": 25.6
         },
         "top_scorelines": [
@@ -10630,11 +10630,11 @@
           "first_half_share_home": 0.462,
           "first_half_share_away": 0.459,
           "lambda_home_before_elo": 1.55,
-          "lambda_away_before_elo": 1.8,
-          "home_attack": 1.115,
+          "lambda_away_before_elo": 1.799,
+          "home_attack": 1.114,
           "away_attack": 1.291,
-          "home_defense": 0.914,
-          "away_defense": 0.793
+          "home_defense": 0.915,
+          "away_defense": 0.794
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 7:30 AM CST",
         "competition": "Eredivisie",
@@ -10657,8 +10657,8 @@
       "away_name": "Ipswich Town FC",
       "prediction": {
         "home_win_pct": 58.2,
-        "draw_pct": 23.7,
-        "away_win_pct": 18.0,
+        "draw_pct": 23.8,
+        "away_win_pct": 18.1,
         "xg_home": 1.95,
         "xg_away": 1.01,
         "xg_home_1h": 0.84,
@@ -10666,7 +10666,7 @@
         "first_half": {
           "xg_home": 0.84,
           "xg_away": 0.54,
-          "home_win_pct": 38.9,
+          "home_win_pct": 38.8,
           "draw_pct": 40.2,
           "away_win_pct": 20.9,
           "btts_pct": 24.8,
@@ -10740,7 +10740,7 @@
           ]
         },
         "btts_pct": 55.5,
-        "clean_sheet_home_pct": 36.5,
+        "clean_sheet_home_pct": 36.4,
         "clean_sheet_away_pct": 14.2,
         "over": {
           "1.5": 80.5,
@@ -10760,14 +10760,14 @@
           "2.5": 30.8
         },
         "away_totals": {
-          "0.5": 63.5,
+          "0.5": 63.6,
           "1.5": 26.8,
           "2.5": 8.2
         },
         "top_scorelines": [
           {
             "score": "1-1",
-            "pct": 11.2
+            "pct": 11.3
           },
           {
             "score": "2-1",
@@ -10895,12 +10895,12 @@
           "first_half_share": 0.482,
           "first_half_share_home": 0.429,
           "first_half_share_away": 0.535,
-          "lambda_home_before_elo": 2.016,
-          "lambda_away_before_elo": 0.948,
-          "home_attack": 1.132,
-          "away_attack": 0.926,
+          "lambda_home_before_elo": 2.014,
+          "lambda_away_before_elo": 0.949,
+          "home_attack": 1.131,
+          "away_attack": 0.927,
           "home_defense": 0.848,
-          "away_defense": 1.189
+          "away_defense": 1.188
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 8:00 AM CST",
         "competition": "Premier League",
@@ -10932,22 +10932,22 @@
         "first_half": {
           "xg_home": 0.58,
           "xg_away": 0.44,
-          "home_win_pct": 31.0,
+          "home_win_pct": 31.1,
           "draw_pct": 47.7,
           "away_win_pct": 21.2,
           "btts_pct": 16.5,
           "over": {
-            "0.5": 62.9,
+            "0.5": 63.0,
             "1.5": 28.0
           },
           "under": {
-            "0.5": 37.1,
+            "0.5": 37.0,
             "1.5": 72.0
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 37.1
+              "pct": 37.0
             },
             {
               "score": "1-0",
@@ -10971,7 +10971,7 @@
           "xg_home": 0.63,
           "xg_away": 0.57,
           "home_win_pct": 29.9,
-          "draw_pct": 44.0,
+          "draw_pct": 43.9,
           "away_win_pct": 26.1,
           "btts_pct": 21.6,
           "over": {
@@ -11005,23 +11005,23 @@
             }
           ]
         },
-        "btts_pct": 46.0,
+        "btts_pct": 46.1,
         "clean_sheet_home_pct": 36.4,
-        "clean_sheet_away_pct": 29.7,
+        "clean_sheet_away_pct": 29.6,
         "over": {
           "1.5": 66.5,
           "2.5": 38.4,
-          "3.5": 18.5,
+          "3.5": 18.6,
           "4.5": 7.5
         },
         "under": {
           "1.5": 33.5,
           "2.5": 61.6,
-          "3.5": 81.5,
+          "3.5": 81.4,
           "4.5": 92.5
         },
         "home_totals": {
-          "0.5": 70.3,
+          "0.5": 70.4,
           "1.5": 34.3,
           "2.5": 12.4
         },
@@ -11161,9 +11161,9 @@
           "first_half_share": 0.455,
           "first_half_share_home": 0.479,
           "first_half_share_away": 0.431,
-          "lambda_home_before_elo": 1.202,
-          "lambda_away_before_elo": 1.023,
-          "home_attack": 0.816,
+          "lambda_home_before_elo": 1.203,
+          "lambda_away_before_elo": 1.024,
+          "home_attack": 0.817,
           "away_attack": 0.94,
           "home_defense": 0.902,
           "away_defense": 0.983
@@ -11272,7 +11272,7 @@
           ]
         },
         "btts_pct": 52.8,
-        "clean_sheet_home_pct": 33.3,
+        "clean_sheet_home_pct": 33.2,
         "clean_sheet_away_pct": 22.8,
         "over": {
           "1.5": 74.1,
@@ -11292,7 +11292,7 @@
           "2.5": 18.5
         },
         "away_totals": {
-          "0.5": 66.7,
+          "0.5": 66.8,
           "1.5": 30.1,
           "2.5": 10.0
         },
@@ -11554,7 +11554,7 @@
         },
         "home_totals": {
           "0.5": 76.7,
-          "1.5": 42.8,
+          "1.5": 42.7,
           "2.5": 18.0
         },
         "away_totals": {
@@ -11623,7 +11623,7 @@
           {
             "key": "away_under_2.5",
             "label": "Lazio Roma under 2.5",
-            "pct": 82.9
+            "pct": 83.0
           }
         ],
         "elo_home": 1520.3,
@@ -11693,12 +11693,12 @@
           "first_half_share": 0.469,
           "first_half_share_home": 0.498,
           "first_half_share_away": 0.441,
-          "lambda_home_before_elo": 1.489,
-          "lambda_away_before_elo": 1.389,
-          "home_attack": 1.335,
+          "lambda_home_before_elo": 1.488,
+          "lambda_away_before_elo": 1.388,
+          "home_attack": 1.334,
           "away_attack": 1.079,
-          "home_defense": 1.077,
-          "away_defense": 0.811
+          "home_defense": 1.076,
+          "away_defense": 0.812
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 8:00 AM CST",
         "competition": "Serie A",
@@ -11722,7 +11722,7 @@
       "prediction": {
         "home_win_pct": 18.6,
         "draw_pct": 23.2,
-        "away_win_pct": 58.3,
+        "away_win_pct": 58.2,
         "xg_home": 1.07,
         "xg_away": 2.03,
         "xg_home_1h": 0.52,
@@ -11732,7 +11732,7 @@
           "xg_away": 0.93,
           "home_win_pct": 18.9,
           "draw_pct": 38.6,
-          "away_win_pct": 42.6,
+          "away_win_pct": 42.5,
           "btts_pct": 25.8,
           "over": {
             "0.5": 75.4,
@@ -11757,7 +11757,7 @@
             },
             {
               "score": "1-0",
-              "pct": 11.1
+              "pct": 11.2
             },
             {
               "score": "0-2",
@@ -11768,22 +11768,22 @@
         "second_half": {
           "xg_home": 0.55,
           "xg_away": 1.1,
-          "home_win_pct": 17.1,
+          "home_win_pct": 17.2,
           "draw_pct": 35.0,
-          "away_win_pct": 47.9,
+          "away_win_pct": 47.8,
           "btts_pct": 29.4,
           "over": {
-            "0.5": 79.7,
+            "0.5": 79.6,
             "1.5": 50.3
           },
           "under": {
-            "0.5": 20.3,
+            "0.5": 20.4,
             "1.5": 49.7
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 20.3
+              "pct": 20.4
             },
             {
               "score": "0-1",
@@ -11807,15 +11807,15 @@
         "clean_sheet_home_pct": 13.2,
         "clean_sheet_away_pct": 34.2,
         "over": {
-          "1.5": 82.5,
+          "1.5": 82.4,
           "2.5": 59.7,
-          "3.5": 37.3,
+          "3.5": 37.2,
           "4.5": 19.8
         },
         "under": {
-          "1.5": 17.5,
+          "1.5": 17.6,
           "2.5": 40.3,
-          "3.5": 62.7,
+          "3.5": 62.8,
           "4.5": 80.2
         },
         "home_totals": {
@@ -11825,8 +11825,8 @@
         },
         "away_totals": {
           "0.5": 86.8,
-          "1.5": 60.0,
-          "2.5": 32.8
+          "1.5": 59.9,
+          "2.5": 32.7
         },
         "top_scorelines": [
           {
@@ -11864,7 +11864,7 @@
           {
             "key": "away_under_4.5",
             "label": "FC Internazionale Milano under 4.5",
-            "pct": 94.9
+            "pct": 95.0
           },
           {
             "key": "over_0.5",
@@ -11959,10 +11959,10 @@
           "first_half_share": 0.473,
           "first_half_share_home": 0.488,
           "first_half_share_away": 0.457,
-          "lambda_home_before_elo": 0.963,
-          "lambda_away_before_elo": 2.14,
-          "home_attack": 0.766,
-          "away_attack": 1.567,
+          "lambda_home_before_elo": 0.964,
+          "lambda_away_before_elo": 2.138,
+          "home_attack": 0.767,
+          "away_attack": 1.566,
           "home_defense": 1.142,
           "away_defense": 0.915
         },
@@ -12070,7 +12070,7 @@
           ]
         },
         "btts_pct": 58.5,
-        "clean_sheet_home_pct": 22.6,
+        "clean_sheet_home_pct": 22.7,
         "clean_sheet_away_pct": 25.9,
         "over": {
           "1.5": 78.7,
@@ -12090,7 +12090,7 @@
           "2.5": 15.4
         },
         "away_totals": {
-          "0.5": 77.4,
+          "0.5": 77.3,
           "1.5": 43.7,
           "2.5": 18.7
         },
@@ -12189,7 +12189,7 @@
           "xg_against_pg": 1.27,
           "goals_minus_xg": 0.48,
           "xg_trend": "falling",
-          "attack": 1.27,
+          "attack": 1.26,
           "defense": 0.77,
           "rest_days": 8,
           "last_day": "2026-12-12",
@@ -12208,7 +12208,7 @@
           },
           {
             "title": "Attack against defense",
-            "body": "AC Milan attack 1.08 against Como 1907 defense 0.77. Como 1907 attack 1.27 against AC Milan defense 0.88. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
+            "body": "AC Milan attack 1.08 against Como 1907 defense 0.77. Como 1907 attack 1.26 against AC Milan defense 0.88. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
           },
           {
             "title": "Rest and travel",
@@ -12293,14 +12293,14 @@
             },
             {
               "score": "2-0",
-              "pct": 7.8
+              "pct": 7.7
             }
           ]
         },
         "second_half": {
           "xg_home": 0.92,
           "xg_away": 0.56,
-          "home_win_pct": 41.2,
+          "home_win_pct": 41.1,
           "draw_pct": 38.5,
           "away_win_pct": 20.3,
           "btts_pct": 26.9,
@@ -12357,7 +12357,7 @@
         },
         "away_totals": {
           "0.5": 62.5,
-          "1.5": 25.7,
+          "1.5": 25.8,
           "2.5": 7.7
         },
         "top_scorelines": [
@@ -12492,10 +12492,10 @@
           "first_half_share_home": 0.428,
           "first_half_share_away": 0.43,
           "lambda_home_before_elo": 1.655,
-          "lambda_away_before_elo": 0.926,
-          "home_attack": 1.369,
+          "lambda_away_before_elo": 0.927,
+          "home_attack": 1.368,
           "away_attack": 1.066,
-          "home_defense": 0.727,
+          "home_defense": 0.728,
           "away_defense": 0.88
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 8:00 AM CST",
@@ -12607,13 +12607,13 @@
         "over": {
           "1.5": 70.4,
           "2.5": 43.0,
-          "3.5": 22.0,
+          "3.5": 22.1,
           "4.5": 9.5
         },
         "under": {
           "1.5": 29.6,
           "2.5": 57.0,
-          "3.5": 78.0,
+          "3.5": 77.9,
           "4.5": 90.5
         },
         "home_totals": {
@@ -12623,7 +12623,7 @@
         },
         "away_totals": {
           "0.5": 66.1,
-          "1.5": 29.4,
+          "1.5": 29.5,
           "2.5": 9.6
         },
         "top_scorelines": [
@@ -12832,7 +12832,7 @@
         "second_half": {
           "xg_home": 0.87,
           "xg_away": 0.77,
-          "home_win_pct": 34.2,
+          "home_win_pct": 34.1,
           "draw_pct": 37.3,
           "away_win_pct": 28.6,
           "btts_pct": 32.6,
@@ -12884,7 +12884,7 @@
         },
         "home_totals": {
           "0.5": 78.6,
-          "1.5": 45.6,
+          "1.5": 45.5,
           "2.5": 20.1
         },
         "away_totals": {
@@ -13060,8 +13060,8 @@
         "first_half": {
           "xg_home": 0.67,
           "xg_away": 0.6,
-          "home_win_pct": 30.9,
-          "draw_pct": 42.8,
+          "home_win_pct": 30.8,
+          "draw_pct": 42.9,
           "away_win_pct": 26.3,
           "btts_pct": 23.1,
           "over": {
@@ -13150,12 +13150,12 @@
         },
         "home_totals": {
           "0.5": 79.4,
-          "1.5": 46.9,
+          "1.5": 46.8,
           "2.5": 21.1
         },
         "away_totals": {
           "0.5": 74.9,
-          "1.5": 40.2,
+          "1.5": 40.1,
           "2.5": 16.2
         },
         "top_scorelines": [
@@ -13214,7 +13214,7 @@
           {
             "key": "away_under_2.5",
             "label": "AC Monza under 2.5",
-            "pct": 83.8
+            "pct": 83.9
           },
           {
             "key": "under_4.5",
@@ -13290,11 +13290,11 @@
           "first_half_share_home": 0.424,
           "first_half_share_away": 0.432,
           "lambda_home_before_elo": 1.605,
-          "lambda_away_before_elo": 1.359,
+          "lambda_away_before_elo": 1.358,
           "home_attack": 1.013,
           "away_attack": 1.011,
           "home_defense": 1.124,
-          "away_defense": 1.154
+          "away_defense": 1.153
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 8:00 AM CST",
         "competition": "Serie A",
@@ -13365,7 +13365,7 @@
           "xg_home": 0.74,
           "xg_away": 0.65,
           "home_win_pct": 32.5,
-          "draw_pct": 40.8,
+          "draw_pct": 40.7,
           "away_win_pct": 26.8,
           "btts_pct": 26.3,
           "over": {
@@ -13593,7 +13593,7 @@
           "xg_home": 1.29,
           "xg_away": 0.55,
           "home_win_pct": 53.6,
-          "draw_pct": 31.6,
+          "draw_pct": 31.7,
           "away_win_pct": 14.8,
           "btts_pct": 31.7,
           "over": {
@@ -13623,7 +13623,7 @@
             },
             {
               "score": "0-1",
-              "pct": 7.6
+              "pct": 7.7
             }
           ]
         },
@@ -13631,7 +13631,7 @@
           "xg_home": 1.62,
           "xg_away": 0.64,
           "home_win_pct": 60.0,
-          "draw_pct": 26.5,
+          "draw_pct": 26.6,
           "away_win_pct": 13.4,
           "btts_pct": 39.1,
           "over": {
@@ -13666,27 +13666,27 @@
           ]
         },
         "btts_pct": 66.3,
-        "clean_sheet_home_pct": 30.3,
+        "clean_sheet_home_pct": 30.4,
         "clean_sheet_away_pct": 5.6,
         "over": {
           "1.5": 91.9,
           "2.5": 77.0,
           "3.5": 57.4,
-          "4.5": 37.3
+          "4.5": 37.2
         },
         "under": {
           "1.5": 8.1,
           "2.5": 23.0,
           "3.5": 42.6,
-          "4.5": 62.7
+          "4.5": 62.8
         },
         "home_totals": {
           "0.5": 94.4,
-          "1.5": 78.1,
+          "1.5": 78.0,
           "2.5": 54.3
         },
         "away_totals": {
-          "0.5": 69.7,
+          "0.5": 69.6,
           "1.5": 33.5,
           "2.5": 11.9
         },
@@ -13821,11 +13821,11 @@
           "first_half_share": 0.451,
           "first_half_share_home": 0.442,
           "first_half_share_away": 0.461,
-          "lambda_home_before_elo": 3.081,
+          "lambda_home_before_elo": 3.078,
           "lambda_away_before_elo": 1.023,
-          "home_attack": 1.768,
+          "home_attack": 1.767,
           "away_attack": 1.11,
-          "home_defense": 0.758,
+          "home_defense": 0.759,
           "away_defense": 1.16
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 8:00 AM CST",
@@ -13859,7 +13859,7 @@
           "xg_home": 0.58,
           "xg_away": 0.58,
           "home_win_pct": 27.6,
-          "draw_pct": 44.9,
+          "draw_pct": 44.8,
           "away_win_pct": 27.6,
           "btts_pct": 20.5,
           "over": {
@@ -13897,16 +13897,16 @@
           "xg_home": 0.71,
           "xg_away": 0.68,
           "home_win_pct": 30.6,
-          "draw_pct": 40.8,
+          "draw_pct": 40.7,
           "away_win_pct": 28.7,
           "btts_pct": 26.5,
           "over": {
             "0.5": 74.1,
-            "1.5": 41.9
+            "1.5": 42.0
           },
           "under": {
             "0.5": 25.9,
-            "1.5": 58.1
+            "1.5": 58.0
           },
           "top_scorelines": [
             {
@@ -13915,7 +13915,7 @@
             },
             {
               "score": "1-0",
-              "pct": 16.4
+              "pct": 16.5
             },
             {
               "score": "0-1",
@@ -13936,13 +13936,13 @@
         "clean_sheet_away_pct": 27.4,
         "over": {
           "1.5": 73.8,
-          "2.5": 47.1,
+          "2.5": 47.2,
           "3.5": 25.5,
           "4.5": 11.7
         },
         "under": {
           "1.5": 26.2,
-          "2.5": 52.9,
+          "2.5": 52.8,
           "3.5": 74.5,
           "4.5": 88.3
         },
@@ -14088,9 +14088,9 @@
           "first_half_share_home": 0.449,
           "first_half_share_away": 0.46,
           "lambda_home_before_elo": 1.311,
-          "lambda_away_before_elo": 1.251,
-          "home_attack": 0.923,
-          "away_attack": 1.09,
+          "lambda_away_before_elo": 1.25,
+          "home_attack": 0.924,
+          "away_attack": 1.089,
           "home_defense": 0.944,
           "away_defense": 0.945
         },
@@ -14168,11 +14168,11 @@
           "btts_pct": 27.9,
           "over": {
             "0.5": 77.2,
-            "1.5": 46.5
+            "1.5": 46.4
           },
           "under": {
             "0.5": 22.8,
-            "1.5": 53.5
+            "1.5": 53.6
           },
           "top_scorelines": [
             {
@@ -14273,7 +14273,7 @@
           {
             "key": "home_under_3.5",
             "label": "Sevilla FC under 3.5",
-            "pct": 89.5
+            "pct": 89.6
           },
           {
             "key": "away_under_2.5",
@@ -14353,12 +14353,12 @@
           "first_half_share": 0.489,
           "first_half_share_home": 0.457,
           "first_half_share_away": 0.521,
-          "lambda_home_before_elo": 1.851,
+          "lambda_home_before_elo": 1.85,
           "lambda_away_before_elo": 1.109,
           "home_attack": 0.965,
-          "away_attack": 1.017,
+          "away_attack": 1.016,
           "home_defense": 0.898,
-          "away_defense": 1.277
+          "away_defense": 1.276
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 8:00 AM CST",
         "competition": "La Liga",
@@ -14396,11 +14396,11 @@
           "btts_pct": 14.2,
           "over": {
             "0.5": 59.0,
-            "1.5": 24.0
+            "1.5": 24.1
           },
           "under": {
             "0.5": 41.0,
-            "1.5": 76.0
+            "1.5": 75.9
           },
           "top_scorelines": [
             {
@@ -14429,7 +14429,7 @@
           "xg_home": 0.72,
           "xg_away": 0.7,
           "home_win_pct": 30.5,
-          "draw_pct": 40.4,
+          "draw_pct": 40.3,
           "away_win_pct": 29.2,
           "btts_pct": 27.2,
           "over": {
@@ -14468,13 +14468,13 @@
         "clean_sheet_away_pct": 29.6,
         "over": {
           "1.5": 69.1,
-          "2.5": 41.3,
+          "2.5": 41.4,
           "3.5": 20.8,
           "4.5": 8.8
         },
         "under": {
           "1.5": 30.9,
-          "2.5": 58.7,
+          "2.5": 58.6,
           "3.5": 79.2,
           "4.5": 91.2
         },
@@ -14619,7 +14619,7 @@
           "first_half_share": 0.39,
           "first_half_share_home": 0.406,
           "first_half_share_away": 0.374,
-          "lambda_home_before_elo": 1.176,
+          "lambda_home_before_elo": 1.177,
           "lambda_away_before_elo": 1.161,
           "home_attack": 0.806,
           "away_attack": 0.913,
@@ -14662,11 +14662,11 @@
           "btts_pct": 28.4,
           "over": {
             "0.5": 76.4,
-            "1.5": 45.3
+            "1.5": 45.4
           },
           "under": {
             "0.5": 23.6,
-            "1.5": 54.7
+            "1.5": 54.6
           },
           "top_scorelines": [
             {
@@ -14888,7 +14888,7 @@
           "lambda_home_before_elo": 1.897,
           "lambda_away_before_elo": 1.457,
           "home_attack": 1.039,
-          "away_attack": 1.203,
+          "away_attack": 1.202,
           "home_defense": 0.838,
           "away_defense": 1.023
         },
@@ -14962,7 +14962,7 @@
           "xg_away": 0.72,
           "home_win_pct": 30.5,
           "draw_pct": 40.0,
-          "away_win_pct": 29.6,
+          "away_win_pct": 29.5,
           "btts_pct": 27.8,
           "over": {
             "0.5": 75.3,
@@ -14997,22 +14997,22 @@
         },
         "btts_pct": 51.5,
         "clean_sheet_home_pct": 29.7,
-        "clean_sheet_away_pct": 28.6,
+        "clean_sheet_away_pct": 28.5,
         "over": {
-          "1.5": 71.8,
+          "1.5": 71.9,
           "2.5": 44.7,
           "3.5": 23.5,
           "4.5": 10.4
         },
         "under": {
-          "1.5": 28.2,
+          "1.5": 28.1,
           "2.5": 55.3,
           "3.5": 76.5,
           "4.5": 89.6
         },
         "home_totals": {
-          "0.5": 71.4,
-          "1.5": 35.6,
+          "0.5": 71.5,
+          "1.5": 35.7,
           "2.5": 13.2
         },
         "away_totals": {
@@ -15151,7 +15151,7 @@
           "first_half_share": 0.413,
           "first_half_share_home": 0.416,
           "first_half_share_away": 0.409,
-          "lambda_home_before_elo": 1.231,
+          "lambda_home_before_elo": 1.232,
           "lambda_away_before_elo": 1.235,
           "home_attack": 0.958,
           "away_attack": 0.977,
@@ -15293,7 +15293,7 @@
           },
           {
             "score": "1-0",
-            "pct": 10.6
+            "pct": 10.5
           },
           {
             "score": "2-1",
@@ -15422,7 +15422,7 @@
           "home_attack": 1.011,
           "away_attack": 0.876,
           "home_defense": 0.962,
-          "away_defense": 1.063
+          "away_defense": 1.062
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 9:00 AM CST",
         "competition": "Primeira Liga",
@@ -15454,10 +15454,10 @@
         "first_half": {
           "xg_home": 0.79,
           "xg_away": 0.55,
-          "home_win_pct": 37.0,
+          "home_win_pct": 36.9,
           "draw_pct": 41.1,
           "away_win_pct": 21.9,
-          "btts_pct": 24.2,
+          "btts_pct": 24.1,
           "over": {
             "0.5": 72.6,
             "1.5": 39.8
@@ -15493,7 +15493,7 @@
           "xg_home": 1.04,
           "xg_away": 0.69,
           "home_win_pct": 42.0,
-          "draw_pct": 35.4,
+          "draw_pct": 35.5,
           "away_win_pct": 22.5,
           "btts_pct": 33.5,
           "over": {
@@ -15532,20 +15532,20 @@
         "clean_sheet_away_pct": 16.0,
         "over": {
           "1.5": 82.1,
-          "2.5": 59.1,
+          "2.5": 59.0,
           "3.5": 36.6,
           "4.5": 19.4
         },
         "under": {
           "1.5": 17.9,
-          "2.5": 40.9,
+          "2.5": 41.0,
           "3.5": 63.4,
           "4.5": 80.6
         },
         "home_totals": {
           "0.5": 84.0,
           "1.5": 54.6,
-          "2.5": 27.7
+          "2.5": 27.6
         },
         "away_totals": {
           "0.5": 70.9,
@@ -15683,7 +15683,7 @@
           "first_half_share": 0.437,
           "first_half_share_home": 0.432,
           "first_half_share_away": 0.442,
-          "lambda_home_before_elo": 1.849,
+          "lambda_home_before_elo": 1.848,
           "lambda_away_before_elo": 1.219,
           "home_attack": 1.194,
           "away_attack": 1.058,
@@ -15833,7 +15833,7 @@
           },
           {
             "score": "0-0",
-            "pct": 8.8
+            "pct": 8.7
           },
           {
             "score": "0-2",
@@ -15949,10 +15949,10 @@
           "first_half_share": 0.445,
           "first_half_share_home": 0.441,
           "first_half_share_away": 0.449,
-          "lambda_home_before_elo": 1.086,
-          "lambda_away_before_elo": 1.503,
+          "lambda_home_before_elo": 1.087,
+          "lambda_away_before_elo": 1.502,
           "home_attack": 0.966,
-          "away_attack": 1.342,
+          "away_attack": 1.341,
           "home_defense": 0.921,
           "away_defense": 0.787
         },
@@ -15977,8 +15977,8 @@
       "away_name": "Sport Lisboa e Benfica",
       "prediction": {
         "home_win_pct": 16.1,
-        "draw_pct": 21.6,
-        "away_win_pct": 62.3,
+        "draw_pct": 21.7,
+        "away_win_pct": 62.2,
         "xg_home": 1.03,
         "xg_away": 2.18,
         "xg_home_1h": 0.46,
@@ -16017,7 +16017,7 @@
             },
             {
               "score": "1-0",
-              "pct": 9.2
+              "pct": 9.3
             }
           ]
         },
@@ -16051,7 +16051,7 @@
             },
             {
               "score": "0-2",
-              "pct": 11.8
+              "pct": 11.7
             },
             {
               "score": "1-0",
@@ -16065,13 +16065,13 @@
         "over": {
           "1.5": 83.8,
           "2.5": 62.0,
-          "3.5": 39.6,
+          "3.5": 39.5,
           "4.5": 21.6
         },
         "under": {
           "1.5": 16.2,
           "2.5": 38.0,
-          "3.5": 60.4,
+          "3.5": 60.5,
           "4.5": 78.4
         },
         "home_totals": {
@@ -16081,17 +16081,17 @@
         },
         "away_totals": {
           "0.5": 88.6,
-          "1.5": 63.8,
+          "1.5": 63.7,
           "2.5": 36.7
         },
         "top_scorelines": [
           {
             "score": "1-1",
-            "pct": 10.0
+            "pct": 10.1
           },
           {
             "score": "1-2",
-            "pct": 9.9
+            "pct": 10.0
           },
           {
             "score": "0-2",
@@ -16130,7 +16130,7 @@
           {
             "key": "away_under_4.5",
             "label": "Sport Lisboa e Benfica under 4.5",
-            "pct": 93.6
+            "pct": 93.7
           },
           {
             "key": "home_under_2.5",
@@ -16215,11 +16215,11 @@
           "first_half_share": 0.462,
           "first_half_share_home": 0.447,
           "first_half_share_away": 0.476,
-          "lambda_home_before_elo": 0.905,
-          "lambda_away_before_elo": 2.307,
+          "lambda_home_before_elo": 0.906,
+          "lambda_away_before_elo": 2.305,
           "home_attack": 0.815,
-          "away_attack": 1.424,
-          "home_defense": 1.332,
+          "away_attack": 1.423,
+          "home_defense": 1.331,
           "away_defense": 0.777
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 9:00 AM CST",
@@ -16244,7 +16244,7 @@
       "prediction": {
         "home_win_pct": 61.5,
         "draw_pct": 20.9,
-        "away_win_pct": 17.5,
+        "away_win_pct": 17.6,
         "xg_home": 2.31,
         "xg_away": 1.18,
         "xg_home_1h": 1.04,
@@ -16343,7 +16343,7 @@
         "home_totals": {
           "0.5": 90.0,
           "1.5": 66.8,
-          "2.5": 40.1
+          "2.5": 40.0
         },
         "away_totals": {
           "0.5": 69.2,
@@ -16357,7 +16357,7 @@
           },
           {
             "score": "1-1",
-            "pct": 9.2
+            "pct": 9.3
           },
           {
             "score": "2-0",
@@ -16481,9 +16481,9 @@
           "first_half_share": 0.447,
           "first_half_share_home": 0.451,
           "first_half_share_away": 0.443,
-          "lambda_home_before_elo": 2.369,
+          "lambda_home_before_elo": 2.367,
           "lambda_away_before_elo": 1.118,
-          "home_attack": 1.378,
+          "home_attack": 1.377,
           "away_attack": 0.956,
           "home_defense": 0.962,
           "away_defense": 1.202
@@ -16558,7 +16558,7 @@
           "xg_away": 0.85,
           "home_win_pct": 26.4,
           "draw_pct": 38.4,
-          "away_win_pct": 35.2,
+          "away_win_pct": 35.1,
           "btts_pct": 30.0,
           "over": {
             "0.5": 77.5,
@@ -16592,8 +16592,8 @@
           ]
         },
         "btts_pct": 55.0,
-        "clean_sheet_home_pct": 23.1,
-        "clean_sheet_away_pct": 30.1,
+        "clean_sheet_home_pct": 23.2,
+        "clean_sheet_away_pct": 30.0,
         "over": {
           "1.5": 75.7,
           "2.5": 49.8,
@@ -16607,14 +16607,14 @@
           "4.5": 86.9
         },
         "home_totals": {
-          "0.5": 69.9,
+          "0.5": 70.0,
           "1.5": 33.8,
           "2.5": 12.1
         },
         "away_totals": {
-          "0.5": 76.9,
-          "1.5": 43.0,
-          "2.5": 18.2
+          "0.5": 76.8,
+          "1.5": 42.9,
+          "2.5": 18.1
         },
         "top_scorelines": [
           {
@@ -16672,7 +16672,7 @@
           {
             "key": "ah_away_+1.5",
             "label": "Club Atl\u00e9tico de Madrid +1.5",
-            "pct": 87.2
+            "pct": 87.1
           },
           {
             "key": "under_4.5",
@@ -16747,8 +16747,8 @@
           "first_half_share": 0.42,
           "first_half_share_home": 0.42,
           "first_half_share_away": 0.42,
-          "lambda_home_before_elo": 1.171,
-          "lambda_away_before_elo": 1.496,
+          "lambda_home_before_elo": 1.172,
+          "lambda_away_before_elo": 1.495,
           "home_attack": 0.928,
           "away_attack": 1.177,
           "home_defense": 1.045,
@@ -16789,17 +16789,17 @@
           "away_win_pct": 23.7,
           "btts_pct": 21.5,
           "over": {
-            "0.5": 69.2,
+            "0.5": 69.3,
             "1.5": 35.4
           },
           "under": {
-            "0.5": 30.8,
+            "0.5": 30.7,
             "1.5": 64.6
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 30.8
+              "pct": 30.7
             },
             {
               "score": "1-0",
@@ -16827,21 +16827,21 @@
           "away_win_pct": 24.4,
           "btts_pct": 25.6,
           "over": {
-            "0.5": 73.6,
+            "0.5": 73.7,
             "1.5": 41.3
           },
           "under": {
-            "0.5": 26.4,
+            "0.5": 26.3,
             "1.5": 58.7
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 26.4
+              "pct": 26.3
             },
             {
               "score": "1-0",
-              "pct": 18.4
+              "pct": 18.3
             },
             {
               "score": "0-1",
@@ -17015,7 +17015,7 @@
           "first_half_share_away": 0.471,
           "lambda_home_before_elo": 1.482,
           "lambda_away_before_elo": 1.112,
-          "home_attack": 0.905,
+          "home_attack": 0.906,
           "away_attack": 0.875,
           "home_defense": 1.045,
           "away_defense": 1.145
@@ -17041,7 +17041,7 @@
       "away_name": "AFC Ajax",
       "prediction": {
         "home_win_pct": 34.2,
-        "draw_pct": 24.5,
+        "draw_pct": 24.6,
         "away_win_pct": 41.2,
         "xg_home": 1.62,
         "xg_away": 1.79,
@@ -17088,7 +17088,7 @@
         "second_half": {
           "xg_home": 0.93,
           "xg_away": 0.93,
-          "home_win_pct": 32.5,
+          "home_win_pct": 32.6,
           "draw_pct": 35.0,
           "away_win_pct": 32.5,
           "btts_pct": 37.9,
@@ -17146,7 +17146,7 @@
         "away_totals": {
           "0.5": 83.2,
           "1.5": 53.3,
-          "2.5": 26.5
+          "2.5": 26.4
         },
         "top_scorelines": [
           {
@@ -17322,11 +17322,11 @@
           "btts_pct": 28.4,
           "over": {
             "0.5": 76.1,
-            "1.5": 44.9
+            "1.5": 45.0
           },
           "under": {
             "0.5": 23.9,
-            "1.5": 55.1
+            "1.5": 55.0
           },
           "top_scorelines": [
             {
@@ -17407,11 +17407,11 @@
         "home_totals": {
           "0.5": 77.5,
           "1.5": 43.9,
-          "2.5": 18.8
+          "2.5": 18.9
         },
         "away_totals": {
           "0.5": 81.7,
-          "1.5": 50.7,
+          "1.5": 50.6,
           "2.5": 24.2
         },
         "top_scorelines": [
@@ -17465,7 +17465,7 @@
           {
             "key": "ah_away_+1.5",
             "label": "TSG 1899 Hoffenheim +1.5",
-            "pct": 84.2
+            "pct": 84.1
           },
           {
             "key": "over_1.5",
@@ -17545,7 +17545,7 @@
           "first_half_share": 0.464,
           "first_half_share_home": 0.443,
           "first_half_share_away": 0.484,
-          "lambda_home_before_elo": 1.471,
+          "lambda_home_before_elo": 1.472,
           "lambda_away_before_elo": 1.723,
           "home_attack": 0.844,
           "away_attack": 0.999,
@@ -17572,9 +17572,9 @@
       "home_name": "Arsenal FC",
       "away_name": "Manchester United FC",
       "prediction": {
-        "home_win_pct": 60.2,
+        "home_win_pct": 60.1,
         "draw_pct": 23.2,
-        "away_win_pct": 16.6,
+        "away_win_pct": 16.7,
         "xg_home": 2.0,
         "xg_away": 0.97,
         "xg_home_1h": 0.93,
@@ -17582,7 +17582,7 @@
         "first_half": {
           "xg_home": 0.93,
           "xg_away": 0.39,
-          "home_win_pct": 46.7,
+          "home_win_pct": 46.6,
           "draw_pct": 39.4,
           "away_win_pct": 14.0,
           "btts_pct": 20.3,
@@ -17659,20 +17659,20 @@
         "clean_sheet_home_pct": 38.0,
         "clean_sheet_away_pct": 13.6,
         "over": {
-          "1.5": 80.5,
+          "1.5": 80.4,
           "2.5": 56.7,
           "3.5": 34.2,
           "4.5": 17.5
         },
         "under": {
-          "1.5": 19.5,
+          "1.5": 19.6,
           "2.5": 43.3,
           "3.5": 65.8,
           "4.5": 82.5
         },
         "home_totals": {
           "0.5": 86.4,
-          "1.5": 59.2,
+          "1.5": 59.1,
           "2.5": 32.0
         },
         "away_totals": {
@@ -17741,7 +17741,7 @@
           {
             "key": "home_under_3.5",
             "label": "Arsenal FC under 3.5",
-            "pct": 86.1
+            "pct": 86.2
           }
         ],
         "elo_home": 1808.9,
@@ -17811,9 +17811,9 @@
           "first_half_share": 0.432,
           "first_half_share_home": 0.464,
           "first_half_share_away": 0.4,
-          "lambda_home_before_elo": 2.08,
+          "lambda_home_before_elo": 2.079,
           "lambda_away_before_elo": 0.885,
-          "home_attack": 1.254,
+          "home_attack": 1.253,
           "away_attack": 1.021,
           "home_defense": 0.718,
           "away_defense": 1.107
@@ -18079,10 +18079,10 @@
           "first_half_share_away": 0.468,
           "lambda_home_before_elo": 1.314,
           "lambda_away_before_elo": 1.244,
-          "home_attack": 0.896,
+          "home_attack": 0.897,
           "away_attack": 0.998,
           "home_defense": 1.043,
-          "away_defense": 1.067
+          "away_defense": 1.066
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 11:00 AM CST",
         "competition": "Serie A",
@@ -18120,11 +18120,11 @@
           "btts_pct": 19.9,
           "over": {
             "0.5": 67.6,
-            "1.5": 33.3
+            "1.5": 33.2
           },
           "under": {
             "0.5": 32.4,
-            "1.5": 66.7
+            "1.5": 66.8
           },
           "top_scorelines": [
             {
@@ -18343,11 +18343,11 @@
           "first_half_share": 0.411,
           "first_half_share_home": 0.415,
           "first_half_share_away": 0.407,
-          "lambda_home_before_elo": 1.617,
+          "lambda_home_before_elo": 1.616,
           "lambda_away_before_elo": 1.195,
-          "home_attack": 1.056,
+          "home_attack": 1.055,
           "away_attack": 0.935,
-          "home_defense": 1.052,
+          "home_defense": 1.051,
           "away_defense": 1.02
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 11:30 AM CST",
@@ -18386,11 +18386,11 @@
           "btts_pct": 15.4,
           "over": {
             "0.5": 61.9,
-            "1.5": 26.8
+            "1.5": 26.9
           },
           "under": {
             "0.5": 38.1,
-            "1.5": 73.2
+            "1.5": 73.1
           },
           "top_scorelines": [
             {
@@ -18419,7 +18419,7 @@
           "xg_home": 0.7,
           "xg_away": 0.63,
           "home_win_pct": 31.2,
-          "draw_pct": 41.9,
+          "draw_pct": 41.8,
           "away_win_pct": 27.0,
           "btts_pct": 24.6,
           "over": {
@@ -18457,14 +18457,14 @@
         "clean_sheet_home_pct": 36.2,
         "clean_sheet_away_pct": 27.3,
         "over": {
-          "1.5": 68.5,
-          "2.5": 40.7,
+          "1.5": 68.6,
+          "2.5": 40.8,
           "3.5": 20.3,
           "4.5": 8.5
         },
         "under": {
-          "1.5": 31.5,
-          "2.5": 59.3,
+          "1.5": 31.4,
+          "2.5": 59.2,
           "3.5": 79.7,
           "4.5": 91.5
         },
@@ -18612,7 +18612,7 @@
           "lambda_home_before_elo": 1.323,
           "lambda_away_before_elo": 0.992,
           "home_attack": 0.769,
-          "away_attack": 0.78,
+          "away_attack": 0.781,
           "home_defense": 1.045,
           "away_defense": 1.145
         },
@@ -18652,11 +18652,11 @@
           "btts_pct": 24.3,
           "over": {
             "0.5": 71.9,
-            "1.5": 38.9
+            "1.5": 38.8
           },
           "under": {
             "0.5": 28.1,
-            "1.5": 61.1
+            "1.5": 61.2
           },
           "top_scorelines": [
             {
@@ -18723,13 +18723,13 @@
         "clean_sheet_home_pct": 26.5,
         "clean_sheet_away_pct": 20.8,
         "over": {
-          "1.5": 79.7,
+          "1.5": 79.6,
           "2.5": 55.3,
           "3.5": 32.9,
           "4.5": 16.7
         },
         "under": {
-          "1.5": 20.3,
+          "1.5": 20.4,
           "2.5": 44.7,
           "3.5": 67.1,
           "4.5": 83.3
@@ -18875,12 +18875,12 @@
           "first_half_share": 0.456,
           "first_half_share_home": 0.409,
           "first_half_share_away": 0.503,
-          "lambda_home_before_elo": 1.559,
-          "lambda_away_before_elo": 1.342,
-          "home_attack": 0.942,
+          "lambda_home_before_elo": 1.558,
+          "lambda_away_before_elo": 1.341,
+          "home_attack": 0.941,
           "away_attack": 1.005,
           "home_defense": 1.097,
-          "away_defense": 1.158
+          "away_defense": 1.157
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 12:00 PM CST",
         "competition": "Primeira Liga",
@@ -18906,7 +18906,7 @@
         "draw_pct": 27.3,
         "away_win_pct": 34.2,
         "xg_home": 1.48,
-        "xg_away": 1.38,
+        "xg_away": 1.39,
         "xg_home_1h": 0.65,
         "xg_away_1h": 0.69,
         "first_half": {
@@ -18950,10 +18950,10 @@
         "second_half": {
           "xg_home": 0.83,
           "xg_away": 0.7,
-          "home_win_pct": 34.6,
+          "home_win_pct": 34.7,
           "draw_pct": 38.7,
           "away_win_pct": 26.7,
-          "btts_pct": 29.6,
+          "btts_pct": 29.7,
           "over": {
             "0.5": 77.1,
             "1.5": 46.5
@@ -18986,18 +18986,18 @@
           ]
         },
         "btts_pct": 59.1,
-        "clean_sheet_home_pct": 25.1,
+        "clean_sheet_home_pct": 25.0,
         "clean_sheet_away_pct": 22.7,
         "over": {
           "1.5": 79.2,
           "2.5": 54.6,
-          "3.5": 32.2,
+          "3.5": 32.3,
           "4.5": 16.2
         },
         "under": {
           "1.5": 20.8,
           "2.5": 45.4,
-          "3.5": 67.8,
+          "3.5": 67.7,
           "4.5": 83.8
         },
         "home_totals": {
@@ -19006,14 +19006,14 @@
           "2.5": 18.6
         },
         "away_totals": {
-          "0.5": 74.9,
+          "0.5": 75.0,
           "1.5": 40.3,
           "2.5": 16.2
         },
         "top_scorelines": [
           {
             "score": "1-1",
-            "pct": 12.9
+            "pct": 12.8
           },
           {
             "score": "2-1",
@@ -19029,7 +19029,7 @@
           },
           {
             "score": "0-0",
-            "pct": 6.9
+            "pct": 6.8
           }
         ],
         "most_likely": [
@@ -19056,7 +19056,7 @@
           {
             "key": "over_0.5",
             "label": "Over 0.5",
-            "pct": 93.1
+            "pct": 93.2
           },
           {
             "key": "ah_home_+1.5",
@@ -19141,9 +19141,9 @@
           "first_half_share": 0.467,
           "first_half_share_home": 0.438,
           "first_half_share_away": 0.497,
-          "lambda_home_before_elo": 1.476,
+          "lambda_home_before_elo": 1.477,
           "lambda_away_before_elo": 1.392,
-          "home_attack": 0.732,
+          "home_attack": 0.733,
           "away_attack": 0.955,
           "home_defense": 1.009,
           "away_defense": 1.129
@@ -19222,11 +19222,11 @@
           "btts_pct": 41.8,
           "over": {
             "0.5": 87.7,
-            "1.5": 65.7
+            "1.5": 65.6
           },
           "under": {
             "0.5": 12.3,
-            "1.5": 34.3
+            "1.5": 34.4
           },
           "top_scorelines": [
             {
@@ -19256,20 +19256,20 @@
         "clean_sheet_away_pct": 7.2,
         "over": {
           "1.5": 91.1,
-          "2.5": 75.3,
+          "2.5": 75.2,
           "3.5": 55.2,
-          "4.5": 35.3
+          "4.5": 35.2
         },
         "under": {
           "1.5": 8.9,
-          "2.5": 24.7,
+          "2.5": 24.8,
           "3.5": 44.8,
-          "4.5": 64.7
+          "4.5": 64.8
         },
         "home_totals": {
           "0.5": 92.8,
-          "1.5": 73.7,
-          "2.5": 48.4
+          "1.5": 73.6,
+          "2.5": 48.3
         },
         "away_totals": {
           "0.5": 73.3,
@@ -19407,9 +19407,9 @@
           "first_half_share": 0.441,
           "first_half_share_home": 0.457,
           "first_half_share_away": 0.424,
-          "lambda_home_before_elo": 2.754,
+          "lambda_home_before_elo": 2.752,
           "lambda_away_before_elo": 1.215,
-          "home_attack": 1.428,
+          "home_attack": 1.427,
           "away_attack": 0.857,
           "home_defense": 0.93,
           "away_defense": 1.101
@@ -19450,11 +19450,11 @@
           "btts_pct": 24.1,
           "over": {
             "0.5": 71.8,
-            "1.5": 38.8
+            "1.5": 38.7
           },
           "under": {
             "0.5": 28.2,
-            "1.5": 61.2
+            "1.5": 61.3
           },
           "top_scorelines": [
             {
@@ -19524,13 +19524,13 @@
           "1.5": 79.1,
           "2.5": 54.5,
           "3.5": 32.2,
-          "4.5": 16.2
+          "4.5": 16.1
         },
         "under": {
           "1.5": 20.9,
           "2.5": 45.5,
           "3.5": 67.8,
-          "4.5": 83.8
+          "4.5": 83.9
         },
         "home_totals": {
           "0.5": 77.6,
@@ -19539,7 +19539,7 @@
         },
         "away_totals": {
           "0.5": 74.5,
-          "1.5": 39.7,
+          "1.5": 39.6,
           "2.5": 15.8
         },
         "top_scorelines": [
@@ -19674,7 +19674,7 @@
           "first_half_share_home": 0.469,
           "first_half_share_away": 0.443,
           "lambda_home_before_elo": 1.496,
-          "lambda_away_before_elo": 1.37,
+          "lambda_away_before_elo": 1.369,
           "home_attack": 1.181,
           "away_attack": 1.047,
           "home_defense": 1.095,
@@ -19700,16 +19700,16 @@
       "home_name": "RC Deportivo La Coru\u00f1a",
       "away_name": "Real Madrid CF",
       "prediction": {
-        "home_win_pct": 19.5,
+        "home_win_pct": 19.6,
         "draw_pct": 23.2,
         "away_win_pct": 57.3,
-        "xg_home": 1.12,
+        "xg_home": 1.13,
         "xg_away": 2.04,
         "xg_home_1h": 0.5,
-        "xg_away_1h": 0.87,
+        "xg_away_1h": 0.86,
         "first_half": {
           "xg_home": 0.5,
-          "xg_away": 0.87,
+          "xg_away": 0.86,
           "home_win_pct": 19.0,
           "draw_pct": 40.0,
           "away_win_pct": 40.9,
@@ -19729,7 +19729,7 @@
             },
             {
               "score": "0-1",
-              "pct": 21.0
+              "pct": 20.9
             },
             {
               "score": "1-1",
@@ -19749,7 +19749,7 @@
           "xg_home": 0.62,
           "xg_away": 1.17,
           "home_win_pct": 18.4,
-          "draw_pct": 33.5,
+          "draw_pct": 33.6,
           "away_win_pct": 48.0,
           "btts_pct": 33.3,
           "over": {
@@ -19788,25 +19788,25 @@
         "clean_sheet_away_pct": 32.5,
         "over": {
           "1.5": 83.3,
-          "2.5": 61.1,
+          "2.5": 61.0,
           "3.5": 38.6,
           "4.5": 20.9
         },
         "under": {
           "1.5": 16.7,
-          "2.5": 38.9,
+          "2.5": 39.0,
           "3.5": 61.4,
           "4.5": 79.1
         },
         "home_totals": {
           "0.5": 67.5,
           "1.5": 31.0,
-          "2.5": 10.4
+          "2.5": 10.5
         },
         "away_totals": {
           "0.5": 86.9,
           "1.5": 60.2,
-          "2.5": 33.1
+          "2.5": 33.0
         },
         "top_scorelines": [
           {
@@ -19827,7 +19827,7 @@
           },
           {
             "score": "1-3",
-            "pct": 6.8
+            "pct": 6.7
           }
         ],
         "most_likely": [
@@ -19844,7 +19844,7 @@
           {
             "key": "away_under_4.5",
             "label": "Real Madrid CF under 4.5",
-            "pct": 94.8
+            "pct": 94.9
           },
           {
             "key": "over_0.5",
@@ -19869,7 +19869,7 @@
           {
             "key": "away_under_3.5",
             "label": "Real Madrid CF under 3.5",
-            "pct": 85.4
+            "pct": 85.5
           }
         ],
         "elo_home": 1538.7,
@@ -19930,7 +19930,7 @@
           },
           {
             "title": "Game script",
-            "body": "Real Madrid CF are the side more likely to control the game, even away from home. The grid expects a high-event match. Both teams are likelier than not to score. First-half xG uses each side's scoring share of the full match (45% RC Deportivo La Coru\u00f1a, 42% Real Madrid CF): 0.50 to 0.87. The second half is the rest of each side's xG, on its own grid."
+            "body": "Real Madrid CF are the side more likely to control the game, even away from home. The grid expects a high-event match. Both teams are likelier than not to score. First-half xG uses each side's scoring share of the full match (45% RC Deportivo La Coru\u00f1a, 42% Real Madrid CF): 0.50 to 0.86. The second half is the rest of each side's xG, on its own grid."
           }
         ],
         "model": {
@@ -19939,12 +19939,12 @@
           "first_half_share": 0.435,
           "first_half_share_home": 0.446,
           "first_half_share_away": 0.424,
-          "lambda_home_before_elo": 1.042,
-          "lambda_away_before_elo": 2.122,
+          "lambda_home_before_elo": 1.043,
+          "lambda_away_before_elo": 2.12,
           "home_attack": 0.895,
-          "away_attack": 1.705,
+          "away_attack": 1.703,
           "home_defense": 1.024,
-          "away_defense": 0.775
+          "away_defense": 0.776
         },
         "kickoff_ct": "Sun, Dec 20, 2026, 2:00 PM CST",
         "competition": "La Liga",
@@ -19972,10 +19972,10 @@
         "xg_home": 1.39,
         "xg_away": 0.93,
         "xg_home_1h": 0.65,
-        "xg_away_1h": 0.38,
+        "xg_away_1h": 0.39,
         "first_half": {
           "xg_home": 0.65,
-          "xg_away": 0.38,
+          "xg_away": 0.39,
           "home_win_pct": 35.2,
           "draw_pct": 46.9,
           "away_win_pct": 17.9,
@@ -19999,7 +19999,7 @@
             },
             {
               "score": "0-1",
-              "pct": 12.8
+              "pct": 12.9
             },
             {
               "score": "1-1",
@@ -20016,7 +20016,7 @@
           "xg_away": 0.55,
           "home_win_pct": 34.9,
           "draw_pct": 42.1,
-          "away_win_pct": 22.9,
+          "away_win_pct": 23.0,
           "btts_pct": 23.2,
           "over": {
             "0.5": 71.4,
@@ -20053,20 +20053,20 @@
         "clean_sheet_home_pct": 39.3,
         "clean_sheet_away_pct": 25.0,
         "over": {
-          "1.5": 68.6,
+          "1.5": 68.7,
           "2.5": 40.9,
-          "3.5": 20.4,
+          "3.5": 20.5,
           "4.5": 8.6
         },
         "under": {
-          "1.5": 31.4,
+          "1.5": 31.3,
           "2.5": 59.1,
-          "3.5": 79.6,
+          "3.5": 79.5,
           "4.5": 91.4
         },
         "home_totals": {
           "0.5": 75.0,
-          "1.5": 40.3,
+          "1.5": 40.4,
           "2.5": 16.3
         },
         "away_totals": {
@@ -20196,7 +20196,7 @@
           },
           {
             "title": "Game script",
-            "body": "CD Santa Clara are the side more likely to control the game. The grid expects a normal tempo. Both teams scoring is close to a coin flip. First-half xG uses each side's scoring share of the full match (47% CD Santa Clara, 41% Vit\u00f3ria Guimar\u00e3es): 0.65 to 0.38. The second half is the rest of each side's xG, on its own grid."
+            "body": "CD Santa Clara are the side more likely to control the game. The grid expects a normal tempo. Both teams scoring is close to a coin flip. First-half xG uses each side's scoring share of the full match (47% CD Santa Clara, 41% Vit\u00f3ria Guimar\u00e3es): 0.65 to 0.39. The second half is the rest of each side's xG, on its own grid."
           }
         ],
         "model": {
@@ -20208,7 +20208,7 @@
           "lambda_home_before_elo": 1.426,
           "lambda_away_before_elo": 0.895,
           "home_attack": 0.976,
-          "away_attack": 0.802,
+          "away_attack": 0.803,
           "home_defense": 0.917,
           "away_defense": 1.021
         },
@@ -20233,8 +20233,8 @@
       "away_name": "Sport Lisboa e Benfica",
       "prediction": {
         "home_win_pct": 16.1,
-        "draw_pct": 21.6,
-        "away_win_pct": 62.3,
+        "draw_pct": 21.7,
+        "away_win_pct": 62.2,
         "xg_home": 1.03,
         "xg_away": 2.18,
         "xg_home_1h": 0.46,
@@ -20273,7 +20273,7 @@
             },
             {
               "score": "1-0",
-              "pct": 9.2
+              "pct": 9.3
             }
           ]
         },
@@ -20307,7 +20307,7 @@
             },
             {
               "score": "0-2",
-              "pct": 11.8
+              "pct": 11.7
             },
             {
               "score": "1-0",
@@ -20321,13 +20321,13 @@
         "over": {
           "1.5": 83.8,
           "2.5": 62.0,
-          "3.5": 39.6,
+          "3.5": 39.5,
           "4.5": 21.6
         },
         "under": {
           "1.5": 16.2,
           "2.5": 38.0,
-          "3.5": 60.4,
+          "3.5": 60.5,
           "4.5": 78.4
         },
         "home_totals": {
@@ -20337,17 +20337,17 @@
         },
         "away_totals": {
           "0.5": 88.6,
-          "1.5": 63.8,
+          "1.5": 63.7,
           "2.5": 36.7
         },
         "top_scorelines": [
           {
             "score": "1-1",
-            "pct": 10.0
+            "pct": 10.1
           },
           {
             "score": "1-2",
-            "pct": 9.9
+            "pct": 10.0
           },
           {
             "score": "0-2",
@@ -20386,7 +20386,7 @@
           {
             "key": "away_under_4.5",
             "label": "Sport Lisboa e Benfica under 4.5",
-            "pct": 93.6
+            "pct": 93.7
           },
           {
             "key": "home_under_2.5",
@@ -20471,11 +20471,11 @@
           "first_half_share": 0.462,
           "first_half_share_home": 0.447,
           "first_half_share_away": 0.476,
-          "lambda_home_before_elo": 0.905,
-          "lambda_away_before_elo": 2.307,
+          "lambda_home_before_elo": 0.906,
+          "lambda_away_before_elo": 2.305,
           "home_attack": 0.815,
-          "away_attack": 1.424,
-          "home_defense": 1.332,
+          "away_attack": 1.423,
+          "home_defense": 1.331,
           "away_defense": 0.777
         },
         "kickoff_ct": "Mon, Dec 21, 2026, 12:45 PM CST",
@@ -20586,13 +20586,13 @@
         "clean_sheet_away_pct": 22.1,
         "over": {
           "1.5": 80.5,
-          "2.5": 56.7,
+          "2.5": 56.6,
           "3.5": 34.2,
           "4.5": 17.6
         },
         "under": {
           "1.5": 19.5,
-          "2.5": 43.3,
+          "2.5": 43.4,
           "3.5": 65.8,
           "4.5": 82.4
         },
@@ -20603,7 +20603,7 @@
         },
         "away_totals": {
           "0.5": 76.5,
-          "1.5": 42.5,
+          "1.5": 42.4,
           "2.5": 17.8
         },
         "top_scorelines": [
@@ -20737,10 +20737,10 @@
           "first_half_share": 0.439,
           "first_half_share_home": 0.446,
           "first_half_share_away": 0.432,
-          "lambda_home_before_elo": 1.502,
+          "lambda_home_before_elo": 1.503,
           "lambda_away_before_elo": 1.455,
           "home_attack": 1.038,
-          "away_attack": 1.128,
+          "away_attack": 1.127,
           "home_defense": 1.069,
           "away_defense": 0.966
         },
@@ -20813,7 +20813,7 @@
           "xg_home": 0.74,
           "xg_away": 0.65,
           "home_win_pct": 32.5,
-          "draw_pct": 40.8,
+          "draw_pct": 40.7,
           "away_win_pct": 26.8,
           "btts_pct": 26.3,
           "over": {
@@ -21153,7 +21153,7 @@
           },
           {
             "score": "0-0",
-            "pct": 8.8
+            "pct": 8.7
           },
           {
             "score": "0-2",
@@ -21269,10 +21269,10 @@
           "first_half_share": 0.445,
           "first_half_share_home": 0.441,
           "first_half_share_away": 0.449,
-          "lambda_home_before_elo": 1.086,
-          "lambda_away_before_elo": 1.503,
+          "lambda_home_before_elo": 1.087,
+          "lambda_away_before_elo": 1.502,
           "home_attack": 0.966,
-          "away_attack": 1.342,
+          "away_attack": 1.341,
           "home_defense": 0.921,
           "away_defense": 0.787
         },
@@ -21306,10 +21306,10 @@
         "first_half": {
           "xg_home": 0.79,
           "xg_away": 0.55,
-          "home_win_pct": 37.0,
+          "home_win_pct": 36.9,
           "draw_pct": 41.1,
           "away_win_pct": 21.9,
-          "btts_pct": 24.2,
+          "btts_pct": 24.1,
           "over": {
             "0.5": 72.6,
             "1.5": 39.8
@@ -21345,7 +21345,7 @@
           "xg_home": 1.04,
           "xg_away": 0.69,
           "home_win_pct": 42.0,
-          "draw_pct": 35.4,
+          "draw_pct": 35.5,
           "away_win_pct": 22.5,
           "btts_pct": 33.5,
           "over": {
@@ -21384,20 +21384,20 @@
         "clean_sheet_away_pct": 16.0,
         "over": {
           "1.5": 82.1,
-          "2.5": 59.1,
+          "2.5": 59.0,
           "3.5": 36.6,
           "4.5": 19.4
         },
         "under": {
           "1.5": 17.9,
-          "2.5": 40.9,
+          "2.5": 41.0,
           "3.5": 63.4,
           "4.5": 80.6
         },
         "home_totals": {
           "0.5": 84.0,
           "1.5": 54.6,
-          "2.5": 27.7
+          "2.5": 27.6
         },
         "away_totals": {
           "0.5": 70.9,
@@ -21535,7 +21535,7 @@
           "first_half_share": 0.437,
           "first_half_share_home": 0.432,
           "first_half_share_away": 0.442,
-          "lambda_home_before_elo": 1.849,
+          "lambda_home_before_elo": 1.848,
           "lambda_away_before_elo": 1.219,
           "home_attack": 1.194,
           "away_attack": 1.058,
@@ -21564,7 +21564,7 @@
       "prediction": {
         "home_win_pct": 61.5,
         "draw_pct": 20.9,
-        "away_win_pct": 17.5,
+        "away_win_pct": 17.6,
         "xg_home": 2.31,
         "xg_away": 1.18,
         "xg_home_1h": 1.04,
@@ -21663,7 +21663,7 @@
         "home_totals": {
           "0.5": 90.0,
           "1.5": 66.8,
-          "2.5": 40.1
+          "2.5": 40.0
         },
         "away_totals": {
           "0.5": 69.2,
@@ -21677,7 +21677,7 @@
           },
           {
             "score": "1-1",
-            "pct": 9.2
+            "pct": 9.3
           },
           {
             "score": "2-0",
@@ -21801,9 +21801,9 @@
           "first_half_share": 0.447,
           "first_half_share_home": 0.451,
           "first_half_share_away": 0.443,
-          "lambda_home_before_elo": 2.369,
+          "lambda_home_before_elo": 2.367,
           "lambda_away_before_elo": 1.118,
-          "home_attack": 1.378,
+          "home_attack": 1.377,
           "away_attack": 0.956,
           "home_defense": 0.962,
           "away_defense": 1.202
@@ -21832,7 +21832,7 @@
         "draw_pct": 28.0,
         "away_win_pct": 26.9,
         "xg_home": 1.52,
-        "xg_away": 1.12,
+        "xg_away": 1.13,
         "xg_home_1h": 0.66,
         "xg_away_1h": 0.49,
         "first_half": {
@@ -22148,11 +22148,11 @@
           "btts_pct": 30.8,
           "over": {
             "0.5": 77.9,
-            "1.5": 47.8
+            "1.5": 47.9
           },
           "under": {
             "0.5": 22.1,
-            "1.5": 52.2
+            "1.5": 52.1
           },
           "top_scorelines": [
             {
@@ -22184,17 +22184,17 @@
           "1.5": 75.6,
           "2.5": 49.6,
           "3.5": 27.7,
-          "4.5": 13.0
+          "4.5": 13.1
         },
         "under": {
           "1.5": 24.4,
           "2.5": 50.4,
           "3.5": 72.3,
-          "4.5": 87.0
+          "4.5": 86.9
         },
         "home_totals": {
           "0.5": 76.5,
-          "1.5": 42.4,
+          "1.5": 42.5,
           "2.5": 17.8
         },
         "away_totals": {
@@ -22363,7 +22363,7 @@
         "home_win_pct": 35.8,
         "draw_pct": 29.4,
         "away_win_pct": 34.8,
-        "xg_home": 1.27,
+        "xg_home": 1.28,
         "xg_away": 1.25,
         "xg_home_1h": 0.52,
         "xg_away_1h": 0.54,
@@ -22435,7 +22435,7 @@
             },
             {
               "score": "1-1",
-              "pct": 13.6
+              "pct": 13.7
             },
             {
               "score": "2-0",
@@ -22711,7 +22711,7 @@
         },
         "btts_pct": 55.7,
         "clean_sheet_home_pct": 23.5,
-        "clean_sheet_away_pct": 28.8,
+        "clean_sheet_away_pct": 28.7,
         "over": {
           "1.5": 76.2,
           "2.5": 50.5,
@@ -22725,9 +22725,9 @@
           "4.5": 86.5
         },
         "home_totals": {
-          "0.5": 71.2,
+          "0.5": 71.3,
           "1.5": 35.4,
-          "2.5": 13.0
+          "2.5": 13.1
         },
         "away_totals": {
           "0.5": 76.5,
@@ -22785,7 +22785,7 @@
           {
             "key": "home_under_2.5",
             "label": "Ipswich Town FC under 2.5",
-            "pct": 87.0
+            "pct": 86.9
           },
           {
             "key": "under_4.5",
@@ -22865,8 +22865,8 @@
           "first_half_share": 0.486,
           "first_half_share_home": 0.535,
           "first_half_share_away": 0.438,
-          "lambda_home_before_elo": 1.252,
-          "lambda_away_before_elo": 1.443,
+          "lambda_home_before_elo": 1.253,
+          "lambda_away_before_elo": 1.442,
           "home_attack": 0.833,
           "away_attack": 1.044,
           "home_defense": 1.144,
@@ -22894,7 +22894,7 @@
       "prediction": {
         "home_win_pct": 39.2,
         "draw_pct": 27.9,
-        "away_win_pct": 33.0,
+        "away_win_pct": 32.9,
         "xg_home": 1.45,
         "xg_away": 1.31,
         "xg_home_1h": 0.6,
@@ -23049,13 +23049,13 @@
             "pct": 92.5
           },
           {
-            "key": "under_4.5",
-            "label": "Under 4.5",
+            "key": "away_under_2.5",
+            "label": "AFC Bournemouth under 2.5",
             "pct": 85.5
           },
           {
-            "key": "away_under_2.5",
-            "label": "AFC Bournemouth under 2.5",
+            "key": "under_4.5",
+            "label": "Under 4.5",
             "pct": 85.5
           },
           {
@@ -23134,8 +23134,8 @@
           "lambda_home_before_elo": 1.463,
           "lambda_away_before_elo": 1.296,
           "home_attack": 0.957,
-          "away_attack": 1.16,
-          "home_defense": 0.925,
+          "away_attack": 1.159,
+          "home_defense": 0.926,
           "away_defense": 1.02
         },
         "kickoff_ct": "Sat, Dec 26, 2026, 9:00 AM CST",
@@ -23160,7 +23160,7 @@
       "prediction": {
         "home_win_pct": 32.0,
         "draw_pct": 26.4,
-        "away_win_pct": 41.6,
+        "away_win_pct": 41.5,
         "xg_home": 1.39,
         "xg_away": 1.61,
         "xg_home_1h": 0.65,
@@ -23187,7 +23187,7 @@
             },
             {
               "score": "0-1",
-              "pct": 17.1
+              "pct": 17.0
             },
             {
               "score": "1-0",
@@ -23206,7 +23206,7 @@
         "second_half": {
           "xg_home": 0.74,
           "xg_away": 0.91,
-          "home_win_pct": 26.8,
+          "home_win_pct": 26.9,
           "draw_pct": 37.1,
           "away_win_pct": 36.1,
           "btts_pct": 32.6,
@@ -23242,7 +23242,7 @@
           ]
         },
         "btts_pct": 61.1,
-        "clean_sheet_home_pct": 20.0,
+        "clean_sheet_home_pct": 20.1,
         "clean_sheet_away_pct": 24.9,
         "over": {
           "1.5": 81.1,
@@ -23262,7 +23262,7 @@
           "2.5": 16.4
         },
         "away_totals": {
-          "0.5": 80.0,
+          "0.5": 79.9,
           "1.5": 47.7,
           "2.5": 21.8
         },
@@ -23362,7 +23362,7 @@
           "goals_minus_xg": -0.72,
           "xg_trend": "falling",
           "attack": 1.23,
-          "defense": 0.93,
+          "defense": 0.94,
           "rest_days": 14,
           "last_day": "2026-12-12",
           "short_rest": false,
@@ -23380,7 +23380,7 @@
           },
           {
             "title": "Attack against defense",
-            "body": "Hull City AFC attack 0.92 against Liverpool FC defense 0.93. Liverpool FC attack 1.23 against Hull City AFC defense 0.98. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
+            "body": "Hull City AFC attack 0.92 against Liverpool FC defense 0.94. Liverpool FC attack 1.23 against Hull City AFC defense 0.98. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
           },
           {
             "title": "Rest and travel",
@@ -23398,10 +23398,10 @@
           "first_half_share_home": 0.465,
           "first_half_share_away": 0.436,
           "lambda_home_before_elo": 1.361,
-          "lambda_away_before_elo": 1.638,
-          "home_attack": 0.943,
+          "lambda_away_before_elo": 1.637,
+          "home_attack": 0.944,
           "away_attack": 1.3,
-          "home_defense": 1.044,
+          "home_defense": 1.043,
           "away_defense": 0.963
         },
         "kickoff_ct": "Sat, Dec 26, 2026, 11:30 AM CST",
@@ -23453,7 +23453,7 @@
             },
             {
               "score": "0-1",
-              "pct": 17.1
+              "pct": 17.0
             },
             {
               "score": "1-0",
@@ -23478,11 +23478,11 @@
           "btts_pct": 30.2,
           "over": {
             "0.5": 77.7,
-            "1.5": 47.5
+            "1.5": 47.4
           },
           "under": {
             "0.5": 22.3,
-            "1.5": 52.5
+            "1.5": 52.6
           },
           "top_scorelines": [
             {
@@ -23529,7 +23529,7 @@
         },
         "away_totals": {
           "0.5": 81.1,
-          "1.5": 49.6,
+          "1.5": 49.5,
           "2.5": 23.3
         },
         "top_scorelines": [
@@ -23588,7 +23588,7 @@
           {
             "key": "home_under_2.5",
             "label": "Newcastle United FC under 2.5",
-            "pct": 84.2
+            "pct": 84.1
           },
           {
             "key": "over_1.5",
@@ -23663,10 +23663,10 @@
           "first_half_share": 0.487,
           "first_half_share_home": 0.494,
           "first_half_share_away": 0.48,
-          "lambda_home_before_elo": 1.316,
-          "lambda_away_before_elo": 1.719,
-          "home_attack": 1.042,
-          "away_attack": 1.295,
+          "lambda_home_before_elo": 1.317,
+          "lambda_away_before_elo": 1.718,
+          "home_attack": 1.041,
+          "away_attack": 1.294,
           "home_defense": 1.1,
           "away_defense": 0.844
         },
@@ -23773,20 +23773,20 @@
             }
           ]
         },
-        "btts_pct": 64.8,
-        "clean_sheet_home_pct": 18.4,
+        "btts_pct": 64.7,
+        "clean_sheet_home_pct": 18.5,
         "clean_sheet_away_pct": 21.9,
         "over": {
           "1.5": 84.0,
           "2.5": 62.2,
-          "3.5": 39.9,
-          "4.5": 22.0
+          "3.5": 39.8,
+          "4.5": 21.9
         },
         "under": {
           "1.5": 16.0,
           "2.5": 37.8,
-          "3.5": 60.1,
-          "4.5": 78.0
+          "3.5": 60.2,
+          "4.5": 78.1
         },
         "home_totals": {
           "0.5": 78.1,
@@ -23794,7 +23794,7 @@
           "2.5": 19.6
         },
         "away_totals": {
-          "0.5": 81.6,
+          "0.5": 81.5,
           "1.5": 50.3,
           "2.5": 23.9
         },
@@ -23930,10 +23930,10 @@
           "first_half_share_home": 0.405,
           "first_half_share_away": 0.446,
           "lambda_home_before_elo": 1.506,
-          "lambda_away_before_elo": 1.708,
+          "lambda_away_before_elo": 1.706,
           "home_attack": 0.912,
           "away_attack": 1.097,
-          "home_defense": 1.289,
+          "home_defense": 1.288,
           "away_defense": 1.102
         },
         "kickoff_ct": "Sun, Dec 27, 2026, 8:00 AM CST",
@@ -24007,7 +24007,7 @@
           "home_win_pct": 33.9,
           "draw_pct": 39.1,
           "away_win_pct": 27.0,
-          "btts_pct": 28.9,
+          "btts_pct": 29.0,
           "over": {
             "0.5": 76.5,
             "1.5": 45.5
@@ -24197,10 +24197,10 @@
           "first_half_share_away": 0.451,
           "lambda_home_before_elo": 1.553,
           "lambda_away_before_elo": 1.251,
-          "home_attack": 1.571,
-          "away_attack": 1.323,
+          "home_attack": 1.57,
+          "away_attack": 1.322,
           "home_defense": 0.778,
-          "away_defense": 0.691
+          "away_defense": 0.692
         },
         "kickoff_ct": "Sun, Dec 27, 2026, 9:00 AM CST",
         "competition": "Primeira Liga",
@@ -24237,17 +24237,17 @@
           "away_win_pct": 30.1,
           "btts_pct": 18.7,
           "over": {
-            "0.5": 65.6,
+            "0.5": 65.7,
             "1.5": 31.0
           },
           "under": {
-            "0.5": 34.4,
+            "0.5": 34.3,
             "1.5": 69.0
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 34.4
+              "pct": 34.3
             },
             {
               "score": "0-1",
@@ -24301,7 +24301,7 @@
             },
             {
               "score": "0-2",
-              "pct": 7.5
+              "pct": 7.4
             }
           ]
         },
@@ -24312,17 +24312,17 @@
           "1.5": 71.5,
           "2.5": 44.3,
           "3.5": 23.1,
-          "4.5": 10.1
+          "4.5": 10.2
         },
         "under": {
           "1.5": 28.5,
           "2.5": 55.7,
           "3.5": 76.9,
-          "4.5": 89.9
+          "4.5": 89.8
         },
         "home_totals": {
           "0.5": 66.5,
-          "1.5": 29.8,
+          "1.5": 29.9,
           "2.5": 9.8
         },
         "away_totals": {
@@ -24461,12 +24461,12 @@
           "first_half_share": 0.449,
           "first_half_share_home": 0.458,
           "first_half_share_away": 0.441,
-          "lambda_home_before_elo": 1.053,
+          "lambda_home_before_elo": 1.054,
           "lambda_away_before_elo": 1.395,
           "home_attack": 0.769,
           "away_attack": 1.002,
-          "home_defense": 1.145,
-          "away_defense": 0.958
+          "home_defense": 1.144,
+          "away_defense": 0.959
         },
         "kickoff_ct": "Sun, Dec 27, 2026, 9:00 AM CST",
         "competition": "Primeira Liga",
@@ -24594,7 +24594,7 @@
         "away_totals": {
           "0.5": 76.7,
           "1.5": 42.7,
-          "2.5": 18.0
+          "2.5": 17.9
         },
         "top_scorelines": [
           {
@@ -24642,7 +24642,7 @@
           {
             "key": "over_0.5",
             "label": "Over 0.5",
-            "pct": 93.4
+            "pct": 93.3
           },
           {
             "key": "under_4.5",
@@ -24728,7 +24728,7 @@
           "first_half_share_home": 0.443,
           "first_half_share_away": 0.416,
           "lambda_home_before_elo": 1.429,
-          "lambda_away_before_elo": 1.475,
+          "lambda_away_before_elo": 1.474,
           "home_attack": 0.961,
           "away_attack": 1.068,
           "home_defense": 1.136,
@@ -24770,11 +24770,11 @@
           "btts_pct": 18.0,
           "over": {
             "0.5": 64.9,
-            "1.5": 30.1
+            "1.5": 30.2
           },
           "under": {
             "0.5": 35.1,
-            "1.5": 69.9
+            "1.5": 69.8
           },
           "top_scorelines": [
             {
@@ -24808,11 +24808,11 @@
           "btts_pct": 30.7,
           "over": {
             "0.5": 78.0,
-            "1.5": 47.9
+            "1.5": 48.0
           },
           "under": {
             "0.5": 22.0,
-            "1.5": 52.1
+            "1.5": 52.0
           },
           "top_scorelines": [
             {
@@ -24997,7 +24997,7 @@
           "lambda_away_before_elo": 1.164,
           "home_attack": 0.993,
           "away_attack": 1.021,
-          "home_defense": 0.937,
+          "home_defense": 0.938,
           "away_defense": 1.046
         },
         "kickoff_ct": "Sun, Dec 27, 2026, 9:00 AM CST",
@@ -25030,8 +25030,8 @@
         "first_half": {
           "xg_home": 0.56,
           "xg_away": 0.67,
-          "home_win_pct": 25.0,
-          "draw_pct": 43.4,
+          "home_win_pct": 25.1,
+          "draw_pct": 43.5,
           "away_win_pct": 31.5,
           "btts_pct": 22.1,
           "over": {
@@ -25126,7 +25126,7 @@
         "away_totals": {
           "0.5": 78.6,
           "1.5": 45.6,
-          "2.5": 20.2
+          "2.5": 20.1
         },
         "top_scorelines": [
           {
@@ -25259,12 +25259,12 @@
           "first_half_share": 0.468,
           "first_half_share_home": 0.503,
           "first_half_share_away": 0.432,
-          "lambda_home_before_elo": 1.087,
-          "lambda_away_before_elo": 1.579,
-          "home_attack": 0.876,
+          "lambda_home_before_elo": 1.088,
+          "lambda_away_before_elo": 1.578,
+          "home_attack": 0.877,
           "away_attack": 1.152,
           "home_defense": 1.127,
-          "away_defense": 0.867
+          "away_defense": 0.868
         },
         "kickoff_ct": "Sun, Dec 27, 2026, 9:00 AM CST",
         "competition": "Primeira Liga",
@@ -25552,7 +25552,7 @@
       "home_name": "FC Porto",
       "away_name": "CD Nacional",
       "prediction": {
-        "home_win_pct": 64.4,
+        "home_win_pct": 64.3,
         "draw_pct": 22.9,
         "away_win_pct": 12.8,
         "xg_home": 1.95,
@@ -25562,10 +25562,10 @@
         "first_half": {
           "xg_home": 0.88,
           "xg_away": 0.35,
-          "home_win_pct": 45.8,
+          "home_win_pct": 45.7,
           "draw_pct": 40.9,
           "away_win_pct": 13.4,
-          "btts_pct": 18.2,
+          "btts_pct": 18.3,
           "over": {
             "0.5": 69.8,
             "1.5": 35.7
@@ -25589,7 +25589,7 @@
             },
             {
               "score": "1-1",
-              "pct": 9.9
+              "pct": 10.0
             },
             {
               "score": "0-1",
@@ -25601,7 +25601,7 @@
           "xg_home": 1.07,
           "xg_away": 0.4,
           "home_win_pct": 51.3,
-          "draw_pct": 35.8,
+          "draw_pct": 35.9,
           "away_win_pct": 12.8,
           "btts_pct": 22.8,
           "over": {
@@ -25640,20 +25640,20 @@
         "clean_sheet_away_pct": 14.3,
         "over": {
           "1.5": 76.1,
-          "2.5": 50.6,
+          "2.5": 50.5,
           "3.5": 28.4,
           "4.5": 13.4
         },
         "under": {
           "1.5": 23.9,
-          "2.5": 49.4,
+          "2.5": 49.5,
           "3.5": 71.6,
           "4.5": 86.6
         },
         "home_totals": {
           "0.5": 85.7,
           "1.5": 57.8,
-          "2.5": 30.7
+          "2.5": 30.6
         },
         "away_totals": {
           "0.5": 53.1,
@@ -25791,9 +25791,9 @@
           "first_half_share": 0.458,
           "first_half_share_home": 0.449,
           "first_half_share_away": 0.466,
-          "lambda_home_before_elo": 2.013,
-          "lambda_away_before_elo": 0.692,
-          "home_attack": 1.323,
+          "lambda_home_before_elo": 2.011,
+          "lambda_away_before_elo": 0.693,
+          "home_attack": 1.322,
           "away_attack": 0.782,
           "home_defense": 0.728,
           "away_defense": 1.064
@@ -25818,16 +25818,16 @@
       "home_name": "Vit\u00f3ria Guimar\u00e3es",
       "away_name": "Rio Ave FC",
       "prediction": {
-        "home_win_pct": 50.3,
+        "home_win_pct": 50.2,
         "draw_pct": 28.7,
         "away_win_pct": 21.1,
         "xg_home": 1.49,
         "xg_away": 0.88,
         "xg_home_1h": 0.62,
-        "xg_away_1h": 0.39,
+        "xg_away_1h": 0.4,
         "first_half": {
           "xg_home": 0.62,
-          "xg_away": 0.39,
+          "xg_away": 0.4,
           "home_win_pct": 33.6,
           "draw_pct": 47.6,
           "away_win_pct": 18.8,
@@ -25872,11 +25872,11 @@
           "btts_pct": 23.7,
           "over": {
             "0.5": 73.4,
-            "1.5": 40.7
+            "1.5": 40.8
           },
           "under": {
             "0.5": 26.6,
-            "1.5": 59.3
+            "1.5": 59.2
           },
           "top_scorelines": [
             {
@@ -25923,7 +25923,7 @@
         },
         "away_totals": {
           "0.5": 58.7,
-          "1.5": 22.1,
+          "1.5": 22.2,
           "2.5": 6.0
         },
         "top_scorelines": [
@@ -26048,7 +26048,7 @@
           },
           {
             "title": "Game script",
-            "body": "Vit\u00f3ria Guimar\u00e3es are the side more likely to control the game. The grid expects a normal tempo. Both teams scoring is close to a coin flip. First-half xG uses each side's scoring share of the full match (41% Vit\u00f3ria Guimar\u00e3es, 45% Rio Ave FC): 0.62 to 0.39. The second half is the rest of each side's xG, on its own grid."
+            "body": "Vit\u00f3ria Guimar\u00e3es are the side more likely to control the game. The grid expects a normal tempo. Both teams scoring is close to a coin flip. First-half xG uses each side's scoring share of the full match (41% Vit\u00f3ria Guimar\u00e3es, 45% Rio Ave FC): 0.62 to 0.40. The second half is the rest of each side's xG, on its own grid."
           }
         ],
         "model": {
@@ -26058,10 +26058,10 @@
           "first_half_share_home": 0.413,
           "first_half_share_away": 0.447,
           "lambda_home_before_elo": 1.548,
-          "lambda_away_before_elo": 0.829,
+          "lambda_away_before_elo": 0.83,
           "home_attack": 1.02,
           "away_attack": 0.828,
-          "home_defense": 0.823,
+          "home_defense": 0.824,
           "away_defense": 1.062
         },
         "kickoff_ct": "Sun, Dec 27, 2026, 9:00 AM CST",
@@ -26253,7 +26253,7 @@
           {
             "key": "under_4.5",
             "label": "Under 4.5",
-            "pct": 85.3
+            "pct": 85.4
           }
         ],
         "elo_home": 1477.2,
@@ -26323,12 +26323,12 @@
           "first_half_share": 0.437,
           "first_half_share_home": 0.465,
           "first_half_share_away": 0.409,
-          "lambda_home_before_elo": 1.568,
-          "lambda_away_before_elo": 1.204,
+          "lambda_home_before_elo": 1.567,
+          "lambda_away_before_elo": 1.203,
           "home_attack": 0.976,
           "away_attack": 1.079,
           "home_defense": 0.917,
-          "away_defense": 1.123
+          "away_defense": 1.122
         },
         "kickoff_ct": "Sun, Dec 27, 2026, 9:30 AM CST",
         "competition": "Primeira Liga",
@@ -26355,27 +26355,27 @@
         "away_win_pct": 34.9,
         "xg_home": 1.86,
         "xg_away": 1.71,
-        "xg_home_1h": 0.75,
+        "xg_home_1h": 0.74,
         "xg_away_1h": 0.82,
         "first_half": {
-          "xg_home": 0.75,
+          "xg_home": 0.74,
           "xg_away": 0.82,
           "home_win_pct": 28.7,
           "draw_pct": 38.4,
           "away_win_pct": 32.9,
           "btts_pct": 30.6,
           "over": {
-            "0.5": 77.8,
-            "1.5": 47.6
+            "0.5": 77.7,
+            "1.5": 47.5
           },
           "under": {
-            "0.5": 22.2,
-            "1.5": 52.4
+            "0.5": 22.3,
+            "1.5": 52.5
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 22.2
+              "pct": 22.3
             },
             {
               "score": "0-1",
@@ -26400,15 +26400,15 @@
           "xg_away": 0.89,
           "home_win_pct": 39.4,
           "draw_pct": 33.2,
-          "away_win_pct": 27.5,
+          "away_win_pct": 27.4,
           "btts_pct": 41.0,
           "over": {
             "0.5": 85.2,
-            "1.5": 61.0
+            "1.5": 60.9
           },
           "under": {
             "0.5": 14.8,
-            "1.5": 39.0
+            "1.5": 39.1
           },
           "top_scorelines": [
             {
@@ -26438,13 +26438,13 @@
         "clean_sheet_away_pct": 15.6,
         "over": {
           "1.5": 88.0,
-          "2.5": 69.1,
+          "2.5": 69.0,
           "3.5": 47.6,
           "4.5": 28.4
         },
         "under": {
           "1.5": 12.0,
-          "2.5": 30.9,
+          "2.5": 31.0,
           "3.5": 52.4,
           "4.5": 71.6
         },
@@ -26499,7 +26499,7 @@
           {
             "key": "away_under_3.5",
             "label": "Nottingham Forest FC under 3.5",
-            "pct": 90.7
+            "pct": 90.8
           },
           {
             "key": "home_under_3.5",
@@ -26580,7 +26580,7 @@
           },
           {
             "title": "Game script",
-            "body": "This projects as an even game, with neither side clearly controlling it. The grid expects a high-event match. Both teams are likelier than not to score. First-half xG uses each side's scoring share of the full match (40% Manchester United FC, 48% Nottingham Forest FC): 0.75 to 0.82. The second half is the rest of each side's xG, on its own grid."
+            "body": "This projects as an even game, with neither side clearly controlling it. The grid expects a high-event match. Both teams are likelier than not to score. First-half xG uses each side's scoring share of the full match (40% Manchester United FC, 48% Nottingham Forest FC): 0.74 to 0.82. The second half is the rest of each side's xG, on its own grid."
           }
         ],
         "model": {
@@ -26589,11 +26589,11 @@
           "first_half_share": 0.439,
           "first_half_share_home": 0.4,
           "first_half_share_away": 0.479,
-          "lambda_home_before_elo": 1.862,
-          "lambda_away_before_elo": 1.709,
+          "lambda_home_before_elo": 1.861,
+          "lambda_away_before_elo": 1.708,
           "home_attack": 1.204,
           "away_attack": 1.226,
-          "home_defense": 1.155,
+          "home_defense": 1.154,
           "away_defense": 1.032
         },
         "kickoff_ct": "Sun, Dec 27, 2026, 10:30 AM CST",
@@ -26629,7 +26629,7 @@
           "home_win_pct": 18.0,
           "draw_pct": 42.7,
           "away_win_pct": 39.3,
-          "btts_pct": 20.1,
+          "btts_pct": 20.2,
           "over": {
             "0.5": 69.3,
             "1.5": 35.3
@@ -26669,17 +26669,17 @@
           "away_win_pct": 39.7,
           "btts_pct": 27.6,
           "over": {
-            "0.5": 76.3,
+            "0.5": 76.2,
             "1.5": 45.1
           },
           "under": {
-            "0.5": 23.7,
+            "0.5": 23.8,
             "1.5": 54.9
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 23.7
+              "pct": 23.8
             },
             {
               "score": "0-1",
@@ -26700,7 +26700,7 @@
           ]
         },
         "btts_pct": 53.3,
-        "clean_sheet_home_pct": 18.7,
+        "clean_sheet_home_pct": 18.8,
         "clean_sheet_away_pct": 35.8,
         "over": {
           "1.5": 76.3,
@@ -26720,8 +26720,8 @@
           "2.5": 8.5
         },
         "away_totals": {
-          "0.5": 81.3,
-          "1.5": 49.9,
+          "0.5": 81.2,
+          "1.5": 49.8,
           "2.5": 23.5
         },
         "top_scorelines": [
@@ -26856,9 +26856,9 @@
           "first_half_share_home": 0.426,
           "first_half_share_away": 0.464,
           "lambda_home_before_elo": 0.978,
-          "lambda_away_before_elo": 1.726,
+          "lambda_away_before_elo": 1.725,
           "home_attack": 0.911,
-          "away_attack": 1.173,
+          "away_attack": 1.172,
           "home_defense": 1.219,
           "away_defense": 0.716
         },
@@ -26892,8 +26892,8 @@
         "first_half": {
           "xg_home": 0.56,
           "xg_away": 0.67,
-          "home_win_pct": 25.0,
-          "draw_pct": 43.4,
+          "home_win_pct": 25.1,
+          "draw_pct": 43.5,
           "away_win_pct": 31.5,
           "btts_pct": 22.1,
           "over": {
@@ -26988,7 +26988,7 @@
         "away_totals": {
           "0.5": 78.6,
           "1.5": 45.6,
-          "2.5": 20.2
+          "2.5": 20.1
         },
         "top_scorelines": [
           {
@@ -27121,12 +27121,12 @@
           "first_half_share": 0.468,
           "first_half_share_home": 0.503,
           "first_half_share_away": 0.432,
-          "lambda_home_before_elo": 1.087,
-          "lambda_away_before_elo": 1.579,
-          "home_attack": 0.876,
+          "lambda_home_before_elo": 1.088,
+          "lambda_away_before_elo": 1.578,
+          "home_attack": 0.877,
           "away_attack": 1.152,
           "home_defense": 1.127,
-          "away_defense": 0.867
+          "away_defense": 0.868
         },
         "kickoff_ct": "Mon, Dec 28, 2026, 12:00 PM CST",
         "competition": "Primeira Liga",
@@ -27164,11 +27164,11 @@
           "btts_pct": 18.0,
           "over": {
             "0.5": 64.9,
-            "1.5": 30.1
+            "1.5": 30.2
           },
           "under": {
             "0.5": 35.1,
-            "1.5": 69.9
+            "1.5": 69.8
           },
           "top_scorelines": [
             {
@@ -27202,11 +27202,11 @@
           "btts_pct": 30.7,
           "over": {
             "0.5": 78.0,
-            "1.5": 47.9
+            "1.5": 48.0
           },
           "under": {
             "0.5": 22.0,
-            "1.5": 52.1
+            "1.5": 52.0
           },
           "top_scorelines": [
             {
@@ -27391,7 +27391,7 @@
           "lambda_away_before_elo": 1.164,
           "home_attack": 0.993,
           "away_attack": 1.021,
-          "home_defense": 0.937,
+          "home_defense": 0.938,
           "away_defense": 1.046
         },
         "kickoff_ct": "Mon, Dec 28, 2026, 12:45 PM CST",
@@ -27414,7 +27414,7 @@
       "home_name": "FC Porto",
       "away_name": "CD Nacional",
       "prediction": {
-        "home_win_pct": 64.4,
+        "home_win_pct": 64.3,
         "draw_pct": 22.9,
         "away_win_pct": 12.8,
         "xg_home": 1.95,
@@ -27424,10 +27424,10 @@
         "first_half": {
           "xg_home": 0.88,
           "xg_away": 0.35,
-          "home_win_pct": 45.8,
+          "home_win_pct": 45.7,
           "draw_pct": 40.9,
           "away_win_pct": 13.4,
-          "btts_pct": 18.2,
+          "btts_pct": 18.3,
           "over": {
             "0.5": 69.8,
             "1.5": 35.7
@@ -27451,7 +27451,7 @@
             },
             {
               "score": "1-1",
-              "pct": 9.9
+              "pct": 10.0
             },
             {
               "score": "0-1",
@@ -27463,7 +27463,7 @@
           "xg_home": 1.07,
           "xg_away": 0.4,
           "home_win_pct": 51.3,
-          "draw_pct": 35.8,
+          "draw_pct": 35.9,
           "away_win_pct": 12.8,
           "btts_pct": 22.8,
           "over": {
@@ -27502,20 +27502,20 @@
         "clean_sheet_away_pct": 14.3,
         "over": {
           "1.5": 76.1,
-          "2.5": 50.6,
+          "2.5": 50.5,
           "3.5": 28.4,
           "4.5": 13.4
         },
         "under": {
           "1.5": 23.9,
-          "2.5": 49.4,
+          "2.5": 49.5,
           "3.5": 71.6,
           "4.5": 86.6
         },
         "home_totals": {
           "0.5": 85.7,
           "1.5": 57.8,
-          "2.5": 30.7
+          "2.5": 30.6
         },
         "away_totals": {
           "0.5": 53.1,
@@ -27653,9 +27653,9 @@
           "first_half_share": 0.458,
           "first_half_share_home": 0.449,
           "first_half_share_away": 0.466,
-          "lambda_home_before_elo": 2.013,
-          "lambda_away_before_elo": 0.692,
-          "home_attack": 1.323,
+          "lambda_home_before_elo": 2.011,
+          "lambda_away_before_elo": 0.693,
+          "home_attack": 1.322,
           "away_attack": 0.782,
           "home_defense": 0.728,
           "away_defense": 1.064
@@ -27695,17 +27695,17 @@
           "away_win_pct": 30.1,
           "btts_pct": 18.7,
           "over": {
-            "0.5": 65.6,
+            "0.5": 65.7,
             "1.5": 31.0
           },
           "under": {
-            "0.5": 34.4,
+            "0.5": 34.3,
             "1.5": 69.0
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 34.4
+              "pct": 34.3
             },
             {
               "score": "0-1",
@@ -27759,7 +27759,7 @@
             },
             {
               "score": "0-2",
-              "pct": 7.5
+              "pct": 7.4
             }
           ]
         },
@@ -27770,17 +27770,17 @@
           "1.5": 71.5,
           "2.5": 44.3,
           "3.5": 23.1,
-          "4.5": 10.1
+          "4.5": 10.2
         },
         "under": {
           "1.5": 28.5,
           "2.5": 55.7,
           "3.5": 76.9,
-          "4.5": 89.9
+          "4.5": 89.8
         },
         "home_totals": {
           "0.5": 66.5,
-          "1.5": 29.8,
+          "1.5": 29.9,
           "2.5": 9.8
         },
         "away_totals": {
@@ -27919,12 +27919,12 @@
           "first_half_share": 0.449,
           "first_half_share_home": 0.458,
           "first_half_share_away": 0.441,
-          "lambda_home_before_elo": 1.053,
+          "lambda_home_before_elo": 1.054,
           "lambda_away_before_elo": 1.395,
           "home_attack": 0.769,
           "away_attack": 1.002,
-          "home_defense": 1.145,
-          "away_defense": 0.958
+          "home_defense": 1.144,
+          "away_defense": 0.959
         },
         "kickoff_ct": "Tue, Dec 29, 2026, 12:45 PM CST",
         "competition": "Primeira Liga",
@@ -27946,7 +27946,7 @@
       "home_name": "Hull City AFC",
       "away_name": "Leeds United FC",
       "prediction": {
-        "home_win_pct": 37.6,
+        "home_win_pct": 37.7,
         "draw_pct": 29.7,
         "away_win_pct": 32.6,
         "xg_home": 1.29,
@@ -27999,17 +27999,17 @@
           "away_win_pct": 28.6,
           "btts_pct": 25.4,
           "over": {
-            "0.5": 73.0,
+            "0.5": 73.1,
             "1.5": 40.5
           },
           "under": {
-            "0.5": 27.0,
+            "0.5": 26.9,
             "1.5": 59.5
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 27.0
+              "pct": 26.9
             },
             {
               "score": "1-0",
@@ -28185,11 +28185,11 @@
           "first_half_share": 0.451,
           "first_half_share_home": 0.465,
           "first_half_share_away": 0.437,
-          "lambda_home_before_elo": 1.303,
+          "lambda_home_before_elo": 1.304,
           "lambda_away_before_elo": 1.169,
-          "home_attack": 0.943,
+          "home_attack": 0.944,
           "away_attack": 0.928,
-          "home_defense": 1.044,
+          "home_defense": 1.043,
           "away_defense": 0.922
         },
         "kickoff_ct": "Tue, Dec 29, 2026, 1:30 PM CST",
@@ -28455,7 +28455,7 @@
           "lambda_away_before_elo": 1.139,
           "home_attack": 0.957,
           "away_attack": 1.02,
-          "home_defense": 0.925,
+          "home_defense": 0.926,
           "away_defense": 0.909
         },
         "kickoff_ct": "Tue, Dec 29, 2026, 1:30 PM CST",
@@ -28478,7 +28478,7 @@
       "home_name": "Everton FC",
       "away_name": "Manchester City FC",
       "prediction": {
-        "home_win_pct": 27.2,
+        "home_win_pct": 27.3,
         "draw_pct": 26.4,
         "away_win_pct": 46.3,
         "xg_home": 1.24,
@@ -28553,7 +28553,7 @@
             },
             {
               "score": "1-0",
-              "pct": 13.3
+              "pct": 13.4
             },
             {
               "score": "0-2",
@@ -28561,7 +28561,7 @@
             }
           ]
         },
-        "btts_pct": 58.7,
+        "btts_pct": 58.6,
         "clean_sheet_home_pct": 18.9,
         "clean_sheet_away_pct": 29.1,
         "over": {
@@ -28637,7 +28637,7 @@
           {
             "key": "ah_away_+1.5",
             "label": "Manchester City FC +1.5",
-            "pct": 88.3
+            "pct": 88.2
           },
           {
             "key": "home_under_2.5",
@@ -28717,10 +28717,10 @@
           "first_half_share": 0.456,
           "first_half_share_home": 0.431,
           "first_half_share_away": 0.48,
-          "lambda_home_before_elo": 1.173,
-          "lambda_away_before_elo": 1.731,
+          "lambda_home_before_elo": 1.174,
+          "lambda_away_before_elo": 1.729,
           "home_attack": 0.928,
-          "away_attack": 1.295,
+          "away_attack": 1.294,
           "home_defense": 1.107,
           "away_defense": 0.844
         },
@@ -28795,7 +28795,7 @@
           "home_win_pct": 33.9,
           "draw_pct": 39.1,
           "away_win_pct": 27.0,
-          "btts_pct": 28.9,
+          "btts_pct": 29.0,
           "over": {
             "0.5": 76.5,
             "1.5": 45.5
@@ -28985,10 +28985,10 @@
           "first_half_share_away": 0.451,
           "lambda_home_before_elo": 1.553,
           "lambda_away_before_elo": 1.251,
-          "home_attack": 1.571,
-          "away_attack": 1.323,
+          "home_attack": 1.57,
+          "away_attack": 1.322,
           "home_defense": 0.778,
-          "away_defense": 0.691
+          "away_defense": 0.692
         },
         "kickoff_ct": "Tue, Dec 29, 2026, 2:45 PM CST",
         "competition": "Primeira Liga",
@@ -29063,17 +29063,17 @@
           "away_win_pct": 34.4,
           "btts_pct": 34.8,
           "over": {
-            "0.5": 81.0,
+            "0.5": 80.9,
             "1.5": 52.9
           },
           "under": {
-            "0.5": 19.0,
+            "0.5": 19.1,
             "1.5": 47.1
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 19.0
+              "pct": 19.1
             },
             {
               "score": "0-1",
@@ -29099,13 +29099,13 @@
         "over": {
           "1.5": 81.1,
           "2.5": 57.5,
-          "3.5": 35.1,
+          "3.5": 35.0,
           "4.5": 18.2
         },
         "under": {
           "1.5": 18.9,
           "2.5": 42.5,
-          "3.5": 64.9,
+          "3.5": 65.0,
           "4.5": 81.8
         },
         "home_totals": {
@@ -29249,11 +29249,11 @@
           "first_half_share": 0.421,
           "first_half_share_home": 0.405,
           "first_half_share_away": 0.438,
-          "lambda_home_before_elo": 1.371,
-          "lambda_away_before_elo": 1.625,
+          "lambda_home_before_elo": 1.372,
+          "lambda_away_before_elo": 1.624,
           "home_attack": 0.912,
           "away_attack": 1.044,
-          "home_defense": 1.289,
+          "home_defense": 1.288,
           "away_defense": 1.003
         },
         "kickoff_ct": "Wed, Dec 30, 2026, 1:30 PM CST",
@@ -29291,17 +29291,17 @@
           "away_win_pct": 32.4,
           "btts_pct": 24.4,
           "over": {
-            "0.5": 72.2,
+            "0.5": 72.1,
             "1.5": 39.2
           },
           "under": {
-            "0.5": 27.8,
+            "0.5": 27.9,
             "1.5": 60.8
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 27.8
+              "pct": 27.9
             },
             {
               "score": "0-1",
@@ -29326,7 +29326,7 @@
           "xg_away": 0.96,
           "home_win_pct": 28.2,
           "draw_pct": 35.6,
-          "away_win_pct": 36.2,
+          "away_win_pct": 36.1,
           "btts_pct": 35.8,
           "over": {
             "0.5": 81.8,
@@ -29382,7 +29382,7 @@
         "away_totals": {
           "0.5": 81.3,
           "1.5": 49.9,
-          "2.5": 23.6
+          "2.5": 23.5
         },
         "top_scorelines": [
           {
@@ -29515,10 +29515,10 @@
           "first_half_share": 0.426,
           "first_half_share_home": 0.426,
           "first_half_share_away": 0.426,
-          "lambda_home_before_elo": 1.393,
-          "lambda_away_before_elo": 1.707,
+          "lambda_home_before_elo": 1.394,
+          "lambda_away_before_elo": 1.706,
           "home_attack": 0.911,
-          "away_attack": 1.16,
+          "away_attack": 1.159,
           "home_defense": 1.219,
           "away_defense": 1.02
         },
@@ -29571,11 +29571,11 @@
             },
             {
               "score": "0-1",
-              "pct": 21.4
+              "pct": 21.3
             },
             {
               "score": "1-0",
-              "pct": 13.4
+              "pct": 13.5
             },
             {
               "score": "1-1",
@@ -29590,17 +29590,17 @@
         "second_half": {
           "xg_home": 0.61,
           "xg_away": 0.76,
-          "home_win_pct": 25.0,
+          "home_win_pct": 25.1,
           "draw_pct": 41.0,
           "away_win_pct": 33.9,
           "btts_pct": 25.4,
           "over": {
             "0.5": 73.3,
-            "1.5": 40.8
+            "1.5": 40.9
           },
           "under": {
             "0.5": 26.7,
-            "1.5": 59.2
+            "1.5": 59.1
           },
           "top_scorelines": [
             {
@@ -29647,7 +29647,7 @@
         },
         "away_totals": {
           "0.5": 75.6,
-          "1.5": 41.2,
+          "1.5": 41.1,
           "2.5": 16.9
         },
         "top_scorelines": [
@@ -29669,7 +29669,7 @@
           },
           {
             "score": "0-2",
-            "pct": 8.7
+            "pct": 8.6
           }
         ],
         "most_likely": [
@@ -29781,10 +29781,10 @@
           "first_half_share": 0.436,
           "first_half_share_home": 0.409,
           "first_half_share_away": 0.464,
-          "lambda_home_before_elo": 1.009,
+          "lambda_home_before_elo": 1.01,
           "lambda_away_before_elo": 1.434,
           "home_attack": 0.94,
-          "away_attack": 1.173,
+          "away_attack": 1.172,
           "home_defense": 1.013,
           "away_defense": 0.716
         },
@@ -30047,11 +30047,11 @@
           "first_half_share": 0.392,
           "first_half_share_home": 0.4,
           "first_half_share_away": 0.384,
-          "lambda_home_before_elo": 1.876,
+          "lambda_home_before_elo": 1.875,
           "lambda_away_before_elo": 1.269,
           "home_attack": 1.204,
           "away_attack": 0.91,
-          "home_defense": 1.155,
+          "home_defense": 1.154,
           "away_defense": 1.039
         },
         "kickoff_ct": "Wed, Dec 30, 2026, 1:30 PM CST",
@@ -30077,7 +30077,7 @@
         "home_win_pct": 38.4,
         "draw_pct": 25.4,
         "away_win_pct": 36.2,
-        "xg_home": 1.65,
+        "xg_home": 1.64,
         "xg_away": 1.59,
         "xg_home_1h": 0.81,
         "xg_away_1h": 0.76,
@@ -30086,8 +30086,8 @@
           "xg_away": 0.76,
           "home_win_pct": 32.3,
           "draw_pct": 38.2,
-          "away_win_pct": 29.5,
-          "btts_pct": 31.0,
+          "away_win_pct": 29.4,
+          "btts_pct": 30.9,
           "over": {
             "0.5": 78.0,
             "1.5": 48.0
@@ -30161,13 +30161,13 @@
         "clean_sheet_home_pct": 20.4,
         "clean_sheet_away_pct": 19.3,
         "over": {
-          "1.5": 84.4,
+          "1.5": 84.3,
           "2.5": 62.7,
           "3.5": 40.4,
           "4.5": 22.4
         },
         "under": {
-          "1.5": 15.6,
+          "1.5": 15.7,
           "2.5": 37.3,
           "3.5": 59.6,
           "4.5": 77.6
@@ -30233,7 +30233,7 @@
           {
             "key": "over_1.5",
             "label": "Over 1.5",
-            "pct": 84.4
+            "pct": 84.3
           },
           {
             "key": "ah_home_+1.5",
@@ -30314,8 +30314,8 @@
           "first_half_share_home": 0.494,
           "first_half_share_away": 0.479,
           "lambda_home_before_elo": 1.61,
-          "lambda_away_before_elo": 1.628,
-          "home_attack": 1.042,
+          "lambda_away_before_elo": 1.627,
+          "home_attack": 1.041,
           "away_attack": 1.226,
           "home_defense": 1.1,
           "away_defense": 1.032
@@ -30355,17 +30355,17 @@
           "away_win_pct": 28.2,
           "btts_pct": 25.7,
           "over": {
-            "0.5": 73.4,
+            "0.5": 73.3,
             "1.5": 40.9
           },
           "under": {
-            "0.5": 26.6,
+            "0.5": 26.7,
             "1.5": 59.1
           },
           "top_scorelines": [
             {
               "score": "0-0",
-              "pct": 26.6
+              "pct": 26.7
             },
             {
               "score": "1-0",
@@ -30430,13 +30430,13 @@
           "1.5": 83.3,
           "2.5": 61.0,
           "3.5": 38.6,
-          "4.5": 21.0
+          "4.5": 20.9
         },
         "under": {
           "1.5": 16.7,
           "2.5": 39.0,
           "3.5": 61.4,
-          "4.5": 79.0
+          "4.5": 79.1
         },
         "home_totals": {
           "0.5": 80.4,
@@ -30544,7 +30544,7 @@
           "goals_minus_xg": -0.72,
           "xg_trend": "falling",
           "attack": 1.23,
-          "defense": 0.93,
+          "defense": 0.94,
           "rest_days": 18,
           "last_day": "2026-12-12",
           "short_rest": false,
@@ -30562,7 +30562,7 @@
           },
           {
             "title": "Attack against defense",
-            "body": "Aston Villa FC attack 1.13 against Liverpool FC defense 0.93. Liverpool FC attack 1.23 against Aston Villa FC defense 0.97. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
+            "body": "Aston Villa FC attack 1.13 against Liverpool FC defense 0.94. Liverpool FC attack 1.23 against Aston Villa FC defense 0.97. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
           },
           {
             "title": "Rest and travel",
@@ -30580,7 +30580,7 @@
           "first_half_share_home": 0.432,
           "first_half_share_away": 0.436,
           "lambda_home_before_elo": 1.621,
-          "lambda_away_before_elo": 1.534,
+          "lambda_away_before_elo": 1.533,
           "home_attack": 1.124,
           "away_attack": 1.3,
           "home_defense": 0.977,
@@ -30606,7 +30606,7 @@
       "home_name": "Ipswich Town FC",
       "away_name": "Chelsea FC",
       "prediction": {
-        "home_win_pct": 33.5,
+        "home_win_pct": 33.6,
         "draw_pct": 27.1,
         "away_win_pct": 39.3,
         "xg_home": 1.38,
@@ -30647,7 +30647,7 @@
             },
             {
               "score": "2-0",
-              "pct": 6.6
+              "pct": 6.7
             }
           ]
         },
@@ -30846,7 +30846,7 @@
           "first_half_share_home": 0.535,
           "first_half_share_away": 0.446,
           "lambda_home_before_elo": 1.375,
-          "lambda_away_before_elo": 1.516,
+          "lambda_away_before_elo": 1.515,
           "home_attack": 0.833,
           "away_attack": 1.097,
           "home_defense": 1.144,
@@ -30978,7 +30978,7 @@
         "away_totals": {
           "0.5": 76.7,
           "1.5": 42.7,
-          "2.5": 18.0
+          "2.5": 17.9
         },
         "top_scorelines": [
           {
@@ -31026,7 +31026,7 @@
           {
             "key": "over_0.5",
             "label": "Over 0.5",
-            "pct": 93.4
+            "pct": 93.3
           },
           {
             "key": "under_4.5",
@@ -31112,7 +31112,7 @@
           "first_half_share_home": 0.443,
           "first_half_share_away": 0.416,
           "lambda_home_before_elo": 1.429,
-          "lambda_away_before_elo": 1.475,
+          "lambda_away_before_elo": 1.474,
           "home_attack": 0.961,
           "away_attack": 1.068,
           "home_defense": 1.136,
@@ -31121,6 +31121,272 @@
         "kickoff_ct": "Wed, Dec 30, 2026, 2:15 PM CST",
         "competition": "Primeira Liga",
         "competition_id": "P1"
+      }
+    },
+    {
+      "id": "2027-01-01-leeds-everton",
+      "date": "2027-01-01",
+      "kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "kickoff_ct": "Fri, Jan 1, 2027, 2:00 PM CST",
+      "competition": "Premier League",
+      "competition_id": "E0",
+      "data_through": "2026-12-14",
+      "kind": "league",
+      "neutral": false,
+      "home_id": "leeds",
+      "away_id": "everton",
+      "home_name": "Leeds United FC",
+      "away_name": "Everton FC",
+      "prediction": {
+        "home_win_pct": 46.7,
+        "draw_pct": 29.4,
+        "away_win_pct": 23.9,
+        "xg_home": 1.43,
+        "xg_away": 0.95,
+        "xg_home_1h": 0.62,
+        "xg_away_1h": 0.41,
+        "first_half": {
+          "xg_home": 0.62,
+          "xg_away": 0.41,
+          "home_win_pct": 33.6,
+          "draw_pct": 47.1,
+          "away_win_pct": 19.4,
+          "btts_pct": 16.5,
+          "over": {
+            "0.5": 63.5,
+            "1.5": 28.6
+          },
+          "under": {
+            "0.5": 36.5,
+            "1.5": 71.4
+          },
+          "top_scorelines": [
+            {
+              "score": "0-0",
+              "pct": 36.5
+            },
+            {
+              "score": "1-0",
+              "pct": 21.3
+            },
+            {
+              "score": "0-1",
+              "pct": 13.7
+            },
+            {
+              "score": "1-1",
+              "pct": 10.0
+            },
+            {
+              "score": "2-0",
+              "pct": 6.9
+            }
+          ]
+        },
+        "second_half": {
+          "xg_home": 0.8,
+          "xg_away": 0.54,
+          "home_win_pct": 37.5,
+          "draw_pct": 41.0,
+          "away_win_pct": 21.6,
+          "btts_pct": 24.2,
+          "over": {
+            "0.5": 72.8,
+            "1.5": 40.0
+          },
+          "under": {
+            "0.5": 27.2,
+            "1.5": 60.0
+          },
+          "top_scorelines": [
+            {
+              "score": "0-0",
+              "pct": 27.2
+            },
+            {
+              "score": "1-0",
+              "pct": 19.8
+            },
+            {
+              "score": "0-1",
+              "pct": 13.0
+            },
+            {
+              "score": "1-1",
+              "pct": 12.5
+            },
+            {
+              "score": "2-0",
+              "pct": 8.4
+            }
+          ]
+        },
+        "btts_pct": 47.9,
+        "clean_sheet_home_pct": 38.6,
+        "clean_sheet_away_pct": 24.0,
+        "over": {
+          "1.5": 69.9,
+          "2.5": 42.4,
+          "3.5": 21.6,
+          "4.5": 9.2
+        },
+        "under": {
+          "1.5": 30.1,
+          "2.5": 57.6,
+          "3.5": 78.4,
+          "4.5": 90.8
+        },
+        "home_totals": {
+          "0.5": 76.0,
+          "1.5": 41.7,
+          "2.5": 17.2
+        },
+        "away_totals": {
+          "0.5": 61.4,
+          "1.5": 24.6,
+          "2.5": 7.1
+        },
+        "top_scorelines": [
+          {
+            "score": "1-1",
+            "pct": 13.9
+          },
+          {
+            "score": "1-0",
+            "pct": 12.0
+          },
+          {
+            "score": "0-0",
+            "pct": 10.6
+          },
+          {
+            "score": "2-0",
+            "pct": 9.4
+          },
+          {
+            "score": "2-1",
+            "pct": 9.0
+          }
+        ],
+        "most_likely": [
+          {
+            "key": "away_under_4.5",
+            "label": "Everton FC under 4.5",
+            "pct": 99.7
+          },
+          {
+            "key": "home_under_4.5",
+            "label": "Leeds United FC under 4.5",
+            "pct": 98.5
+          },
+          {
+            "key": "away_under_3.5",
+            "label": "Everton FC under 3.5",
+            "pct": 98.4
+          },
+          {
+            "key": "home_under_3.5",
+            "label": "Leeds United FC under 3.5",
+            "pct": 94.4
+          },
+          {
+            "key": "away_under_2.5",
+            "label": "Everton FC under 2.5",
+            "pct": 92.9
+          },
+          {
+            "key": "ah_home_+1.5",
+            "label": "Leeds United FC +1.5",
+            "pct": 91.2
+          },
+          {
+            "key": "under_4.5",
+            "label": "Under 4.5",
+            "pct": 90.8
+          },
+          {
+            "key": "over_0.5",
+            "label": "Over 0.5",
+            "pct": 89.5
+          }
+        ],
+        "elo_home": 1663.0,
+        "elo_away": 1614.8,
+        "elo_gap": 48.2,
+        "home_context": {
+          "form": "WWLWD",
+          "points": 10,
+          "games": 5,
+          "ppg": 2.0,
+          "goals_pg": 1.25,
+          "xg_pg": 1.48,
+          "xg_against_pg": 0.99,
+          "goals_minus_xg": -0.23,
+          "xg_trend": "flat",
+          "attack": 0.96,
+          "defense": 0.87,
+          "rest_days": 20,
+          "last_day": "2026-12-12",
+          "short_rest": false,
+          "europe_week": false,
+          "last_competition": "E0"
+        },
+        "away_context": {
+          "form": "LDLDL",
+          "points": 2,
+          "games": 5,
+          "ppg": 0.4,
+          "goals_pg": 1.12,
+          "xg_pg": 1.33,
+          "xg_against_pg": 1.81,
+          "goals_minus_xg": -0.2,
+          "xg_trend": "rising",
+          "attack": 0.93,
+          "defense": 1.04,
+          "rest_days": 19,
+          "last_day": "2026-12-13",
+          "short_rest": false,
+          "europe_week": false,
+          "last_competition": "E0"
+        },
+        "narrative": [
+          {
+            "title": "Form and chance trend",
+            "body": "Results on file for this competition stop on 2026-12-14, so form and the chance trend are not shown."
+          },
+          {
+            "title": "Goals minus xG",
+            "body": "Leeds United FC is close to xG (-0.23 per game). No regression flag. Everton FC is close to xG (-0.20 per game). No regression flag."
+          },
+          {
+            "title": "Attack against defense",
+            "body": "Leeds United FC attack 0.96 against Everton FC defense 1.04. Everton FC attack 0.93 against Leeds United FC defense 0.87. An attack above 1.00 creates more than a typical side at that venue. A defense above 1.00 allows more than a typical side."
+          },
+          {
+            "title": "Rest and travel",
+            "body": "Rest is not shown. The file stops on 2026-12-14, so a long gap can be missing results rather than a real break."
+          },
+          {
+            "title": "Game script",
+            "body": "Leeds United FC are the side more likely to control the game. The grid expects a normal tempo. Both teams scoring is close to a coin flip. First-half xG uses each side's scoring share of the full match (44% Leeds United FC, 43% Everton FC): 0.62 to 0.41. The second half is the rest of each side's xG, on its own grid."
+          }
+        ],
+        "model": {
+          "rho": -0.1,
+          "xg_blend": 0.65,
+          "first_half_share": 0.434,
+          "first_half_share_home": 0.437,
+          "first_half_share_away": 0.431,
+          "lambda_home_before_elo": 1.459,
+          "lambda_away_before_elo": 0.918,
+          "home_attack": 0.991,
+          "away_attack": 0.94,
+          "home_defense": 0.809,
+          "away_defense": 0.983
+        },
+        "kickoff_ct": "Fri, Jan 1, 2027, 2:00 PM CST",
+        "competition": "Premier League",
+        "competition_id": "E0"
       }
     }
   ]
