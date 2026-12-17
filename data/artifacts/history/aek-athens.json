@@ -2,7 +2,7 @@
   "id": "aek-athens",
   "name": "AEK Athen",
   "league": "Super League Greece",
-  "rating": 1540.8,
+  "rating": 1548.8,
   "points": [
     {
       "date": "2021-09-12",
@@ -1478,6 +1478,13 @@
       "date": "2026-12-13",
       "rating": 1540.75,
       "opponent": "Volos NFC",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-16",
+      "rating": 1548.83,
+      "opponent": "Atromitos",
       "competition_id": "G1",
       "event": "match"
     }

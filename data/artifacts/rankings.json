@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:12:51+00:00",
+  "generated_at": "2026-12-17T17:06:44+00:00",
   "teams": [
     {
       "id": "barcelona",
@@ -841,6 +841,20 @@
       "rank": 71
     },
     {
+      "id": "aek-athens",
+      "name": "AEK Athen",
+      "rating": 1548.8,
+      "league_id": "G1",
+      "league": "Super League Greece",
+      "country": "Greece",
+      "tournaments": [
+        "UCL",
+        "UECL"
+      ],
+      "played": 207,
+      "rank": 72
+    },
+    {
       "id": "girona",
       "name": "Girona FC",
       "rating": 1548.5,
@@ -849,7 +863,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 160,
-      "rank": 72
+      "rank": 73
     },
     {
       "id": "espanyol",
@@ -860,7 +874,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 168,
-      "rank": 73
+      "rank": 74
     },
     {
       "id": "toulouse",
@@ -871,7 +885,7 @@
       "country": "France",
       "tournaments": [],
       "played": 162,
-      "rank": 74
+      "rank": 75
     },
     {
       "id": "braga",
@@ -884,7 +898,7 @@
         "UEL"
       ],
       "played": 232,
-      "rank": 75
+      "rank": 76
     },
     {
       "id": "frankfurt",
@@ -895,7 +909,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 232,
-      "rank": 76
+      "rank": 77
     },
     {
       "id": "fiorentina",
@@ -908,7 +922,7 @@
         "UECL"
       ],
       "played": 249,
-      "rank": 77
+      "rank": 78
     },
     {
       "id": "osasuna",
@@ -919,7 +933,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 206,
-      "rank": 78
+      "rank": 79
     },
     {
       "id": "mainz",
@@ -932,7 +946,7 @@
         "UECL"
       ],
       "played": 185,
-      "rank": 79
+      "rank": 80
     },
     {
       "id": "rayo",
@@ -945,20 +959,6 @@
         "UECL"
       ],
       "played": 209,
-      "rank": 80
-    },
-    {
-      "id": "aek-athens",
-      "name": "AEK Athen",
-      "rating": 1540.8,
-      "league_id": "G1",
-      "league": "Super League Greece",
-      "country": "Greece",
-      "tournaments": [
-        "UCL",
-        "UECL"
-      ],
-      "played": 206,
       "rank": 81
     },
     {
@@ -2686,17 +2686,6 @@
       "rank": 230
     },
     {
-      "id": "atromitos",
-      "name": "Atromitos",
-      "rating": 1361.8,
-      "league_id": "G1",
-      "league": "Super League Greece",
-      "country": "Greece",
-      "tournaments": [],
-      "played": 180,
-      "rank": 231
-    },
-    {
       "id": "lech-poznan",
       "name": "Lech Pozna\u0144",
       "rating": 1359.3,
@@ -2707,7 +2696,7 @@
         "UEL"
       ],
       "played": 18,
-      "rank": 232
+      "rank": 231
     },
     {
       "id": "auda",
@@ -2720,7 +2709,7 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 233
+      "rank": 232
     },
     {
       "id": "karagumruk",
@@ -2731,7 +2720,7 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 146,
-      "rank": 234
+      "rank": 233
     },
     {
       "id": "ki-klaksvik",
@@ -2744,7 +2733,7 @@
         "UECL"
       ],
       "played": 20,
-      "rank": 235
+      "rank": 234
     },
     {
       "id": "kayserispor",
@@ -2755,7 +2744,7 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 182,
-      "rank": 236
+      "rank": 235
     },
     {
       "id": "alanyaspor",
@@ -2766,6 +2755,17 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 197,
+      "rank": 236
+    },
+    {
+      "id": "atromitos",
+      "name": "Atromitos",
+      "rating": 1353.7,
+      "league_id": "G1",
+      "league": "Super League Greece",
+      "country": "Greece",
+      "tournaments": [],
+      "played": 181,
       "rank": 237
     },
     {

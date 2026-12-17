@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T20:12:51+00:00",
+  "generated_at": "2026-12-17T17:06:44+00:00",
   "timezone": "America/Chicago",
-  "through": "2026-12-16",
+  "through": "2026-12-17",
   "season": "2026-27",
-  "matches_played": 22778,
+  "matches_played": 22779,
   "clubs": 393,
-  "upcoming": 118,
-  "xg_matches_in_strength_window": 1434,
+  "upcoming": 137,
+  "xg_matches_in_strength_window": 1435,
   "tournament_seasons": {
     "UCL": "2026-27",
     "UECL": "2025-26",
@@ -71,7 +71,7 @@
       "id": "G1",
       "name": "Super League Greece",
       "country": "Greece",
-      "data_through": "2026-12-14"
+      "data_through": "2026-12-16"
     },
     {
       "id": "SC0",
@@ -106,11 +106,11 @@
   "clubelo": {
     "available": false,
     "reason": "clubelo.com did not return a rating table on this run",
-    "url": "http://api.clubelo.com/2026-12-16"
+    "url": "http://api.clubelo.com/2026-12-17"
   },
   "calibration": {
     "settled": 546,
-    "pending": 239,
+    "pending": 258,
     "brier": 0.6014,
     "bins": [
       {
