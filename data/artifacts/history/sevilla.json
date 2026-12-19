@@ -2,7 +2,7 @@
   "id": "sevilla",
   "name": "Sevilla FC",
   "league": "La Liga",
-  "rating": 1578.9,
+  "rating": 1592.3,
   "points": [
     {
       "date": "2021-08-15",
@@ -1695,6 +1695,13 @@
       "date": "2026-12-11",
       "rating": 1578.89,
       "opponent": "Elche CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1592.26,
+      "opponent": "Real Racing Club de Santander",
       "competition_id": "SP1",
       "event": "match"
     }

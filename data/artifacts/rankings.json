@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:39:52+00:00",
+  "generated_at": "2026-12-19T15:44:21+00:00",
   "teams": [
     {
       "id": "barcelona",
@@ -543,6 +543,17 @@
       "rank": 45
     },
     {
+      "id": "sevilla",
+      "name": "Sevilla FC",
+      "rating": 1592.3,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 238,
+      "rank": 46
+    },
+    {
       "id": "bologna",
       "name": "Bologna FC 1909",
       "rating": 1588.7,
@@ -551,7 +562,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 213,
-      "rank": 46
+      "rank": 47
     },
     {
       "id": "twente",
@@ -562,7 +573,7 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 197,
-      "rank": 47
+      "rank": 48
     },
     {
       "id": "valencia",
@@ -573,7 +584,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 206,
-      "rank": 48
+      "rank": 49
     },
     {
       "id": "marseille",
@@ -584,17 +595,6 @@
       "country": "France",
       "tournaments": [],
       "played": 234,
-      "rank": 49
-    },
-    {
-      "id": "sevilla",
-      "name": "Sevilla FC",
-      "rating": 1578.9,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 237,
       "rank": 50
     },
     {
@@ -843,7 +843,7 @@
     {
       "id": "aek-athens",
       "name": "AEK Athen",
-      "rating": 1548.8,
+      "rating": 1550.7,
       "league_id": "G1",
       "league": "Super League Greece",
       "country": "Greece",
@@ -1031,17 +1031,6 @@
       "rank": 87
     },
     {
-      "id": "racing-santander",
-      "name": "Real Racing Club de Santander",
-      "rating": 1531.2,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 16,
-      "rank": 88
-    },
-    {
       "id": "elche",
       "name": "Elche CF",
       "rating": 1529.7,
@@ -1050,7 +1039,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 130,
-      "rank": 89
+      "rank": 88
     },
     {
       "id": "strasbourg",
@@ -1063,7 +1052,7 @@
         "UECL"
       ],
       "played": 194,
-      "rank": 90
+      "rank": 89
     },
     {
       "id": "heerenveen",
@@ -1074,7 +1063,7 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 186,
-      "rank": 91
+      "rank": 90
     },
     {
       "id": "az",
@@ -1087,7 +1076,7 @@
         "UECL"
       ],
       "played": 230,
-      "rank": 92
+      "rank": 91
     },
     {
       "id": "coventry",
@@ -1098,7 +1087,7 @@
       "country": "England",
       "tournaments": [],
       "played": 15,
-      "rank": 93
+      "rank": 92
     },
     {
       "id": "feyenoord",
@@ -1111,7 +1100,7 @@
         "UCL"
       ],
       "played": 237,
-      "rank": 94
+      "rank": 93
     },
     {
       "id": "torino",
@@ -1122,7 +1111,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 205,
-      "rank": 95
+      "rank": 94
     },
     {
       "id": "levante",
@@ -1133,7 +1122,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 92,
-      "rank": 96
+      "rank": 95
     },
     {
       "id": "frosinone",
@@ -1144,7 +1133,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 53,
-      "rank": 97
+      "rank": 96
     },
     {
       "id": "ipswich",
@@ -1155,6 +1144,17 @@
       "country": "England",
       "tournaments": [],
       "played": 53,
+      "rank": 97
+    },
+    {
+      "id": "racing-santander",
+      "name": "Real Racing Club de Santander",
+      "rating": 1517.9,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 17,
       "rank": 98
     },
     {
@@ -2758,17 +2758,6 @@
       "rank": 236
     },
     {
-      "id": "atromitos",
-      "name": "Atromitos",
-      "rating": 1353.7,
-      "league_id": "G1",
-      "league": "Super League Greece",
-      "country": "Greece",
-      "tournaments": [],
-      "played": 181,
-      "rank": 237
-    },
-    {
       "id": "pfc-ludogorets-razgrad",
       "name": "PFC Ludogorets Razgrad",
       "rating": 1353.0,
@@ -2779,7 +2768,7 @@
         "UEL"
       ],
       "played": 46,
-      "rank": 238
+      "rank": 237
     },
     {
       "id": "noah",
@@ -2793,7 +2782,7 @@
         "UECL"
       ],
       "played": 22,
-      "rank": 239
+      "rank": 238
     },
     {
       "id": "antalyaspor",
@@ -2804,6 +2793,17 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 182,
+      "rank": 239
+    },
+    {
+      "id": "atromitos",
+      "name": "Atromitos",
+      "rating": 1351.9,
+      "league_id": "G1",
+      "league": "Super League Greece",
+      "country": "Greece",
+      "tournaments": [],
+      "played": 181,
       "rank": 240
     },
     {
