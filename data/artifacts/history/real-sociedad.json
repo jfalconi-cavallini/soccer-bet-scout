@@ -2,7 +2,7 @@
   "id": "real-sociedad",
   "name": "Real Sociedad de F\u00fatbol",
   "league": "La Liga",
-  "rating": 1561.6,
+  "rating": 1557.5,
   "points": [
     {
       "date": "2021-08-15",
@@ -1737,6 +1737,13 @@
       "date": "2026-12-13",
       "rating": 1561.59,
       "opponent": "Getafe CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1557.52,
+      "opponent": "FC Barcelona",
       "competition_id": "SP1",
       "event": "match"
     }

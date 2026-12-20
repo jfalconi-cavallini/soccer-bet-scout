@@ -2,7 +2,7 @@
   "id": "rayo",
   "name": "Rayo Vallecano de Madrid",
   "league": "La Liga",
-  "rating": 1541.4,
+  "rating": 1547.7,
   "points": [
     {
       "date": "2021-08-15",
@@ -1499,6 +1499,13 @@
       "date": "2026-12-12",
       "rating": 1541.41,
       "opponent": "Villarreal CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1547.69,
+      "opponent": "M\u00e1laga CF",
       "competition_id": "SP1",
       "event": "match"
     }

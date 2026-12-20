@@ -2,7 +2,7 @@
   "id": "barcelona",
   "name": "FC Barcelona",
   "league": "La Liga",
-  "rating": 1852.3,
+  "rating": 1856.3,
   "points": [
     {
       "date": "2021-08-15",
@@ -1919,6 +1919,13 @@
       "date": "2026-12-12",
       "rating": 1852.27,
       "opponent": "M\u00e1laga CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1856.35,
+      "opponent": "Real Sociedad de F\u00fatbol",
       "competition_id": "SP1",
       "event": "match"
     }
