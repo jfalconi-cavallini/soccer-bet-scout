@@ -2,7 +2,7 @@
   "id": "celta",
   "name": "RC Celta de Vigo",
   "league": "La Liga",
-  "rating": 1566.7,
+  "rating": 1552.4,
   "points": [
     {
       "date": "2021-08-15",
@@ -1478,6 +1478,13 @@
       "date": "2026-12-14",
       "rating": 1566.73,
       "opponent": "RCD Espanyol de Barcelona",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1552.39,
+      "opponent": "Club Atl\u00e9tico de Madrid",
       "competition_id": "SP1",
       "event": "match"
     }

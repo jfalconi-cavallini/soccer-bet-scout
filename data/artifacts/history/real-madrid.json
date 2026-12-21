@@ -2,7 +2,7 @@
   "id": "real-madrid",
   "name": "Real Madrid CF",
   "league": "La Liga",
-  "rating": 1830.6,
+  "rating": 1839.4,
   "points": [
     {
       "date": "2021-08-14",
@@ -1989,6 +1989,13 @@
       "date": "2026-12-13",
       "rating": 1830.6,
       "opponent": "CA Osasuna",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1839.38,
+      "opponent": "RC Deportivo La Coru\u00f1a",
       "competition_id": "SP1",
       "event": "match"
     }

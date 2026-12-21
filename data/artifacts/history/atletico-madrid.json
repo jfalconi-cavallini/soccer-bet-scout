@@ -2,7 +2,7 @@
   "id": "atletico-madrid",
   "name": "Club Atl\u00e9tico de Madrid",
   "league": "La Liga",
-  "rating": 1692.5,
+  "rating": 1706.9,
   "points": [
     {
       "date": "2021-08-15",
@@ -1891,6 +1891,13 @@
       "date": "2026-12-13",
       "rating": 1692.55,
       "opponent": "Valencia CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1706.88,
+      "opponent": "RC Celta de Vigo",
       "competition_id": "SP1",
       "event": "match"
     }

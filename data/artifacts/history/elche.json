@@ -2,7 +2,7 @@
   "id": "elche",
   "name": "Elche CF",
   "league": "La Liga",
-  "rating": 1529.7,
+  "rating": 1519.0,
   "points": [
     {
       "date": "2021-08-16",
@@ -946,6 +946,13 @@
       "date": "2026-12-11",
       "rating": 1529.72,
       "opponent": "Sevilla FC",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1519.0,
+      "opponent": "Deportivo Alav\u00e9s",
       "competition_id": "SP1",
       "event": "match"
     }
