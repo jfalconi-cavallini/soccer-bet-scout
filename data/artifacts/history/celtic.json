@@ -2,7 +2,7 @@
   "id": "celtic",
   "name": "Celtic FC",
   "league": "Scottish Premiership",
-  "rating": 1574.4,
+  "rating": 1581.9,
   "points": [
     {
       "date": "2021-07-31",
@@ -1709,6 +1709,13 @@
       "date": "2026-12-05",
       "rating": 1574.36,
       "opponent": "St Johnstone",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1581.88,
+      "opponent": "Aberdeen FC",
       "competition_id": "SC0",
       "event": "match"
     }

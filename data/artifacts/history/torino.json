@@ -2,7 +2,7 @@
   "id": "torino",
   "name": "Torino FC",
   "league": "Serie A",
-  "rating": 1521.0,
+  "rating": 1524.1,
   "points": [
     {
       "date": "2021-08-21",
@@ -1471,6 +1471,13 @@
       "date": "2026-12-13",
       "rating": 1520.97,
       "opponent": "FC Internazionale Milano",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1524.07,
+      "opponent": "Cagliari Calcio",
       "competition_id": "I1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "leverkusen",
   "name": "Bayer 04 Leverkusen",
   "league": "Bundesliga",
-  "rating": 1664.0,
+  "rating": 1665.3,
   "points": [
     {
       "date": "2021-08-14",
@@ -1716,6 +1716,13 @@
       "date": "2026-12-13",
       "rating": 1664.03,
       "opponent": "SV Werder Bremen",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1665.32,
+      "opponent": "Eintracht Frankfurt",
       "competition_id": "D1",
       "event": "match"
     }

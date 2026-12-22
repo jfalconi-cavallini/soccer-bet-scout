@@ -2,7 +2,7 @@
   "id": "genoa",
   "name": "Genoa CFC",
   "league": "Serie A",
-  "rating": 1514.8,
+  "rating": 1497.0,
   "points": [
     {
       "date": "2021-08-21",
@@ -1205,6 +1205,13 @@
       "date": "2026-12-14",
       "rating": 1514.78,
       "opponent": "Atalanta BC",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1497.04,
+      "opponent": "Udinese Calcio",
       "competition_id": "I1",
       "event": "match"
     }

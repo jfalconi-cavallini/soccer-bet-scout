@@ -2,7 +2,7 @@
   "id": "tottenham",
   "name": "Tottenham Hotspur FC",
   "league": "Premier League",
-  "rating": 1636.1,
+  "rating": 1634.5,
   "points": [
     {
       "date": "2021-08-15",
@@ -1744,6 +1744,13 @@
       "date": "2026-12-14",
       "rating": 1636.08,
       "opponent": "Hull City AFC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1634.48,
+      "opponent": "Liverpool FC",
       "competition_id": "E0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "telstar",
   "name": "Telstar 1963",
   "league": "Eredivisie",
-  "rating": 1385.9,
+  "rating": 1386.3,
   "points": [
     {
       "date": "2025-07-01",
@@ -365,6 +365,13 @@
       "date": "2026-12-13",
       "rating": 1385.85,
       "opponent": "PSV Eindhoven",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-18",
+      "rating": 1386.26,
+      "opponent": "Willem II Tilburg",
       "competition_id": "N1",
       "event": "match"
     }

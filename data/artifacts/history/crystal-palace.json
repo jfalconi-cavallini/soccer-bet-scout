@@ -2,7 +2,7 @@
   "id": "crystal-palace",
   "name": "Crystal Palace FC",
   "league": "Premier League",
-  "rating": 1562.6,
+  "rating": 1565.2,
   "points": [
     {
       "date": "2021-08-14",
@@ -1485,6 +1485,13 @@
       "date": "2026-12-13",
       "rating": 1562.6,
       "opponent": "Manchester United FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1565.25,
+      "opponent": "Sunderland AFC",
       "competition_id": "E0",
       "event": "match"
     }

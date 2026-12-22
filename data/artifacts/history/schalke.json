@@ -2,7 +2,7 @@
   "id": "schalke",
   "name": "FC Schalke 04",
   "league": "Bundesliga",
-  "rating": 1457.4,
+  "rating": 1459.0,
   "points": [
     {
       "date": "2022-07-01",
@@ -365,6 +365,13 @@
       "date": "2026-12-11",
       "rating": 1457.42,
       "opponent": "Hamburger SV",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1458.97,
+      "opponent": "Borussia M\u00f6nchengladbach",
       "competition_id": "D1",
       "event": "match"
     }

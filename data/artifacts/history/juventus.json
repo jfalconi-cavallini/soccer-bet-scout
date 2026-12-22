@@ -2,7 +2,7 @@
   "id": "juventus",
   "name": "Juventus FC",
   "league": "Serie A",
-  "rating": 1626.2,
+  "rating": 1649.0,
   "points": [
     {
       "date": "2021-08-22",
@@ -1765,6 +1765,13 @@
       "date": "2026-12-14",
       "rating": 1626.25,
       "opponent": "AC Monza",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1649.01,
+      "opponent": "AS Roma",
       "competition_id": "I1",
       "event": "match"
     }

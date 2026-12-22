@@ -2,7 +2,7 @@
   "id": "freiburg",
   "name": "SC Freiburg",
   "league": "Bundesliga",
-  "rating": 1609.9,
+  "rating": 1613.7,
   "points": [
     {
       "date": "2021-08-14",
@@ -1443,6 +1443,13 @@
       "date": "2026-12-13",
       "rating": 1609.9,
       "opponent": "1. FSV Mainz 05",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1613.7,
+      "opponent": "VfB Stuttgart",
       "competition_id": "D1",
       "event": "match"
     }

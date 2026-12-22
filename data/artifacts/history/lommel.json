@@ -2,7 +2,7 @@
   "id": "lommel",
   "name": "Lommel SK",
   "league": "Belgian Pro League",
-  "rating": 1362.6,
+  "rating": 1356.7,
   "points": [
     {
       "date": "2026-07-01",
@@ -106,6 +106,13 @@
       "date": "2026-12-12",
       "rating": 1362.56,
       "opponent": "Kortrijk",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1356.69,
+      "opponent": "RAAL La Louviere",
       "competition_id": "B1",
       "event": "match"
     }

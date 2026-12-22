@@ -2,7 +2,7 @@
   "id": "hearts",
   "name": "Heart of Midlothian",
   "league": "Scottish Premiership",
-  "rating": 1534.7,
+  "rating": 1527.1,
   "points": [
     {
       "date": "2021-07-31",
@@ -1583,6 +1583,13 @@
       "date": "2026-12-13",
       "rating": 1534.7,
       "opponent": "Motherwell FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1527.13,
+      "opponent": "Rangers FC",
       "competition_id": "SC0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "oud-heverlee-leuven",
   "name": "Oud-Heverlee Leuven",
   "league": "Belgian Pro League",
-  "rating": 1397.6,
+  "rating": 1395.3,
   "points": [
     {
       "date": "2021-07-24",
@@ -1450,6 +1450,13 @@
       "date": "2026-12-11",
       "rating": 1397.56,
       "opponent": "KRC Genk",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-18",
+      "rating": 1395.28,
+      "opponent": "Royal Antwerp FC",
       "competition_id": "B1",
       "event": "match"
     }

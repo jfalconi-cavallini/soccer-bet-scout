@@ -2,7 +2,7 @@
   "id": "trabzonspor",
   "name": "Trabzonspor",
   "league": "Super Lig",
-  "rating": 1538.5,
+  "rating": 1526.9,
   "points": [
     {
       "date": "2021-08-16",
@@ -1513,6 +1513,13 @@
       "date": "2026-12-13",
       "rating": 1538.51,
       "opponent": "Fenerbah\u00e7e SK",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-21",
+      "rating": 1526.92,
+      "opponent": "Kocaelispor",
       "competition_id": "T1",
       "event": "match"
     }

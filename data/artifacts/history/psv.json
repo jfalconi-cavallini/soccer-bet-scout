@@ -2,7 +2,7 @@
   "id": "psv",
   "name": "PSV Eindhoven",
   "league": "Eredivisie",
-  "rating": 1633.7,
+  "rating": 1634.4,
   "points": [
     {
       "date": "2021-08-14",
@@ -1716,6 +1716,13 @@
       "date": "2026-12-13",
       "rating": 1633.72,
       "opponent": "Telstar 1963",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1634.44,
+      "opponent": "PEC Zwolle",
       "competition_id": "N1",
       "event": "match"
     }

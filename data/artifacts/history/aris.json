@@ -2,7 +2,7 @@
   "id": "aris",
   "name": "Aris Saloniki",
   "league": "Super League Greece",
-  "rating": 1427.6,
+  "rating": 1429.4,
   "points": [
     {
       "date": "2021-09-13",
@@ -1352,6 +1352,13 @@
       "date": "2026-12-12",
       "rating": 1427.63,
       "opponent": "Iraklis",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1429.45,
+      "opponent": "AEK Athen",
       "competition_id": "G1",
       "event": "match"
     }

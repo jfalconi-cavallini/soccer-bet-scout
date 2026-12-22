@@ -2,7 +2,7 @@
   "id": "amedspor",
   "name": "Amedspor",
   "league": "Super Lig",
-  "rating": 1435.4,
+  "rating": 1445.3,
   "points": [
     {
       "date": "2026-07-01",
@@ -113,6 +113,13 @@
       "date": "2026-12-11",
       "rating": 1435.43,
       "opponent": "Corum",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-18",
+      "rating": 1445.29,
+      "opponent": "G\u00f6ztepe",
       "competition_id": "T1",
       "event": "match"
     }

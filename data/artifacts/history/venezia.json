@@ -2,7 +2,7 @@
   "id": "venezia",
   "name": "Venezia FC",
   "league": "Serie A",
-  "rating": 1443.6,
+  "rating": 1436.4,
   "points": [
     {
       "date": "2021-08-22",
@@ -673,6 +673,13 @@
       "date": "2026-12-12",
       "rating": 1443.61,
       "opponent": "Cagliari Calcio",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1436.36,
+      "opponent": "AC Monza",
       "competition_id": "I1",
       "event": "match"
     }

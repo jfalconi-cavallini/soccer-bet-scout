@@ -2,7 +2,7 @@
   "id": "paok",
   "name": "PAOK Saloniki",
   "league": "Super League Greece",
-  "rating": 1512.3,
+  "rating": 1514.5,
   "points": [
     {
       "date": "2021-09-12",
@@ -1632,6 +1632,13 @@
       "date": "2026-12-13",
       "rating": 1512.32,
       "opponent": "Panathinaikos",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1514.53,
+      "opponent": "Asteras Tripolis",
       "competition_id": "G1",
       "event": "match"
     }

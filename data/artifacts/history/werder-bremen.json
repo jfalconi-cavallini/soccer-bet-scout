@@ -2,7 +2,7 @@
   "id": "werder-bremen",
   "name": "SV Werder Bremen",
   "league": "Bundesliga",
-  "rating": 1510.3,
+  "rating": 1509.9,
   "points": [
     {
       "date": "2022-07-01",
@@ -1079,6 +1079,13 @@
       "date": "2026-12-13",
       "rating": 1510.32,
       "opponent": "Bayer 04 Leverkusen",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-18",
+      "rating": 1509.87,
+      "opponent": "FC Bayern M\u00fcnchen",
       "competition_id": "D1",
       "event": "match"
     }

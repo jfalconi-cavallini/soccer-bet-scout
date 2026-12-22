@@ -2,7 +2,7 @@
   "id": "hoffenheim",
   "name": "TSG 1899 Hoffenheim",
   "league": "Bundesliga",
-  "rating": 1577.5,
+  "rating": 1590.9,
   "points": [
     {
       "date": "2021-08-14",
@@ -1373,6 +1373,13 @@
       "date": "2026-12-13",
       "rating": 1577.55,
       "opponent": "FC Bayern M\u00fcnchen",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1590.9,
+      "opponent": "1. FC Union Berlin",
       "competition_id": "D1",
       "event": "match"
     }

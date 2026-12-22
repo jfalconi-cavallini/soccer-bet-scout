@@ -2,7 +2,7 @@
   "id": "levadiakos",
   "name": "Levadeiakos",
   "league": "Super League Greece",
-  "rating": 1372.9,
+  "rating": 1370.9,
   "points": [
     {
       "date": "2022-07-01",
@@ -834,6 +834,13 @@
       "date": "2026-12-12",
       "rating": 1372.9,
       "opponent": "Asteras Tripolis",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1370.95,
+      "opponent": "Volos NFC",
       "competition_id": "G1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "standard-liege",
   "name": "Standard Li\u00e8ge",
   "league": "Belgian Pro League",
-  "rating": 1454.4,
+  "rating": 1446.4,
   "points": [
     {
       "date": "2021-07-23",
@@ -1443,6 +1443,13 @@
       "date": "2026-12-12",
       "rating": 1454.35,
       "opponent": "SV Zulte Waregem",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1446.35,
+      "opponent": "RSC Anderlecht",
       "competition_id": "B1",
       "event": "match"
     }

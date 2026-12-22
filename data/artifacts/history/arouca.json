@@ -2,7 +2,7 @@
   "id": "arouca",
   "name": "FC Arouca",
   "league": "Primeira Liga",
-  "rating": 1476.3,
+  "rating": 1471.2,
   "points": [
     {
       "date": "2021-08-07",
@@ -1324,6 +1324,13 @@
       "date": "2026-12-11",
       "rating": 1476.32,
       "opponent": "Acad\u00e9mico de Viseu FC",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1471.23,
+      "opponent": "Casa Pia AC",
       "competition_id": "P1",
       "event": "match"
     }

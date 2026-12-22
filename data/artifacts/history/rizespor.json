@@ -2,7 +2,7 @@
   "id": "rizespor",
   "name": "\u00c7aykur Rizespor",
   "league": "Super Lig",
-  "rating": 1456.4,
+  "rating": 1450.2,
   "points": [
     {
       "date": "2021-08-13",
@@ -1163,6 +1163,13 @@
       "date": "2026-12-13",
       "rating": 1456.42,
       "opponent": "\u0130stanbul Ba\u015fak\u015fehir",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1450.15,
+      "opponent": "Besiktas",
       "competition_id": "T1",
       "event": "match"
     }

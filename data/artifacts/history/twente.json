@@ -2,7 +2,7 @@
   "id": "twente",
   "name": "FC Twente '65",
   "league": "Eredivisie",
-  "rating": 1582.4,
+  "rating": 1598.5,
   "points": [
     {
       "date": "2021-08-14",
@@ -1415,6 +1415,13 @@
       "date": "2026-12-06",
       "rating": 1582.44,
       "opponent": "Go Ahead Eagles",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1598.51,
+      "opponent": "Feyenoord Rotterdam",
       "competition_id": "N1",
       "event": "match"
     }

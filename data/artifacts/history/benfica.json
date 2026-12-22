@@ -2,7 +2,7 @@
   "id": "benfica",
   "name": "Sport Lisboa e Benfica",
   "league": "Primeira Liga",
-  "rating": 1684.0,
+  "rating": 1691.4,
   "points": [
     {
       "date": "2021-08-07",
@@ -1730,6 +1730,13 @@
       "date": "2026-12-14",
       "rating": 1684.05,
       "opponent": "Sporting Clube de Braga",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-21",
+      "rating": 1691.37,
+      "opponent": "Rio Ave FC",
       "competition_id": "P1",
       "event": "match"
     }

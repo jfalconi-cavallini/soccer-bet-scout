@@ -2,7 +2,7 @@
   "id": "ajax",
   "name": "AFC Ajax",
   "league": "Eredivisie",
-  "rating": 1573.5,
+  "rating": 1569.7,
   "points": [
     {
       "date": "2021-08-14",
@@ -1702,6 +1702,13 @@
       "date": "2026-12-13",
       "rating": 1573.47,
       "opponent": "SC Cambuur-Leeuwarden",
+      "competition_id": "N1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1569.73,
+      "opponent": "Go Ahead Eagles",
       "competition_id": "N1",
       "event": "match"
     }

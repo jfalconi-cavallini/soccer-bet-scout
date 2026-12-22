@@ -2,7 +2,7 @@
   "id": "arsenal",
   "name": "Arsenal FC",
   "league": "Premier League",
-  "rating": 1808.9,
+  "rating": 1804.2,
   "points": [
     {
       "date": "2021-08-13",
@@ -1842,6 +1842,13 @@
       "date": "2026-12-13",
       "rating": 1808.94,
       "opponent": "AFC Bournemouth",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1804.19,
+      "opponent": "Manchester United FC",
       "competition_id": "E0",
       "event": "match"
     }

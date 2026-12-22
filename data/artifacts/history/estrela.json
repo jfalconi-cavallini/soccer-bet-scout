@@ -2,7 +2,7 @@
   "id": "estrela",
   "name": "CF Estrela da Amadora",
   "league": "Primeira Liga",
-  "rating": 1403.7,
+  "rating": 1397.7,
   "points": [
     {
       "date": "2023-07-01",
@@ -841,6 +841,13 @@
       "date": "2026-12-13",
       "rating": 1403.7,
       "opponent": "FC Porto",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1397.72,
+      "opponent": "CS Mar\u00edtimo",
       "competition_id": "P1",
       "event": "match"
     }

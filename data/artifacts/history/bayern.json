@@ -2,7 +2,7 @@
   "id": "bayern",
   "name": "FC Bayern M\u00fcnchen",
   "league": "Bundesliga",
-  "rating": 1737.6,
+  "rating": 1738.1,
   "points": [
     {
       "date": "2021-08-13",
@@ -1779,6 +1779,13 @@
       "date": "2026-12-13",
       "rating": 1737.61,
       "opponent": "TSG 1899 Hoffenheim",
+      "competition_id": "D1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-18",
+      "rating": 1738.06,
+      "opponent": "SV Werder Bremen",
       "competition_id": "D1",
       "event": "match"
     }

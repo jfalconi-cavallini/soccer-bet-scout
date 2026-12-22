@@ -2,7 +2,7 @@
   "id": "lecce",
   "name": "US Lecce",
   "league": "Serie A",
-  "rating": 1474.2,
+  "rating": 1473.3,
   "points": [
     {
       "date": "2022-07-01",
@@ -1205,6 +1205,13 @@
       "date": "2026-12-12",
       "rating": 1474.23,
       "opponent": "US Sassuolo Calcio",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-18",
+      "rating": 1473.27,
+      "opponent": "FC Internazionale Milano",
       "competition_id": "I1",
       "event": "match"
     }

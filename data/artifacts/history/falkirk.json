@@ -2,7 +2,7 @@
   "id": "falkirk",
   "name": "Falkirk FC",
   "league": "Scottish Premiership",
-  "rating": 1387.2,
+  "rating": 1387.3,
   "points": [
     {
       "date": "2025-07-01",
@@ -407,6 +407,13 @@
       "date": "2026-12-12",
       "rating": 1387.24,
       "opponent": "Aberdeen FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-19",
+      "rating": 1387.25,
+      "opponent": "St. Mirren FC",
       "competition_id": "SC0",
       "event": "match"
     }

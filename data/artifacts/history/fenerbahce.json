@@ -2,7 +2,7 @@
   "id": "fenerbahce",
   "name": "Fenerbah\u00e7e SK",
   "league": "Super Lig",
-  "rating": 1577.1,
+  "rating": 1576.8,
   "points": [
     {
       "date": "2021-08-15",
@@ -1779,6 +1779,13 @@
       "date": "2026-12-13",
       "rating": 1577.06,
       "opponent": "Trabzonspor",
+      "competition_id": "T1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-18",
+      "rating": 1576.78,
+      "opponent": "Kas\u0131mpa\u015fa SK",
       "competition_id": "T1",
       "event": "match"
     }

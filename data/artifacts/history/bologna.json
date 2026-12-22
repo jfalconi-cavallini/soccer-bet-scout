@@ -2,7 +2,7 @@
   "id": "bologna",
   "name": "Bologna FC 1909",
   "league": "Serie A",
-  "rating": 1588.7,
+  "rating": 1601.5,
   "points": [
     {
       "date": "2021-08-22",
@@ -1527,6 +1527,13 @@
       "date": "2026-12-12",
       "rating": 1588.68,
       "opponent": "Como 1907",
+      "competition_id": "I1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-20",
+      "rating": 1601.5,
+      "opponent": "ACF Fiorentina",
       "competition_id": "I1",
       "event": "match"
     }
