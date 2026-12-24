@@ -2,7 +2,7 @@
   "id": "academico-viseu",
   "name": "Acad\u00e9mico de Viseu FC",
   "league": "Primeira Liga",
-  "rating": 1413.6,
+  "rating": 1410.2,
   "points": [
     {
       "date": "2026-07-01",
@@ -106,6 +106,13 @@
       "date": "2026-12-11",
       "rating": 1413.59,
       "opponent": "FC Arouca",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-22",
+      "rating": 1410.21,
+      "opponent": "Sporting Clube de Braga",
       "competition_id": "P1",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "olympiacos",
   "name": "Olympiakos Piraeus",
   "league": "Super League Greece",
-  "rating": 1576.2,
+  "rating": 1572.6,
   "points": [
     {
       "date": "2021-09-12",
@@ -1681,6 +1681,13 @@
       "date": "2026-12-20",
       "rating": 1576.16,
       "opponent": "Panetolikos",
+      "competition_id": "G1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-23",
+      "rating": 1572.61,
+      "opponent": "AEK Athen",
       "competition_id": "G1",
       "event": "match"
     }

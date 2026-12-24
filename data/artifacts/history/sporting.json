@@ -2,7 +2,7 @@
   "id": "sporting",
   "name": "Sporting Clube de Portugal",
   "league": "Primeira Liga",
-  "rating": 1665.8,
+  "rating": 1663.8,
   "points": [
     {
       "date": "2021-08-06",
@@ -1730,6 +1730,13 @@
       "date": "2026-12-12",
       "rating": 1665.85,
       "opponent": "Gil Vicente FC",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-22",
+      "rating": 1663.85,
+      "opponent": "GD Estoril Praia",
       "competition_id": "P1",
       "event": "match"
     }

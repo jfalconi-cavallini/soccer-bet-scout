@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:47:26+00:00",
+  "generated_at": "2026-12-24T17:35:52+00:00",
   "teams": [
     {
       "id": "barcelona",
@@ -250,19 +250,6 @@
       "rank": 20
     },
     {
-      "id": "sporting",
-      "name": "Sporting Clube de Portugal",
-      "rating": 1665.8,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [
-        "UCL"
-      ],
-      "played": 242,
-      "rank": 21
-    },
-    {
       "id": "leverkusen",
       "name": "Bayer 04 Leverkusen",
       "rating": 1665.3,
@@ -271,6 +258,19 @@
       "country": "Germany",
       "tournaments": [],
       "played": 241,
+      "rank": 21
+    },
+    {
+      "id": "sporting",
+      "name": "Sporting Clube de Portugal",
+      "rating": 1663.8,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [
+        "UCL"
+      ],
+      "played": 243,
       "rank": 22
     },
     {
@@ -655,17 +655,6 @@
       "rank": 55
     },
     {
-      "id": "olympiacos",
-      "name": "Olympiakos Piraeus",
-      "rating": 1576.2,
-      "league_id": "G1",
-      "league": "Super League Greece",
-      "country": "Greece",
-      "tournaments": [],
-      "played": 235,
-      "rank": 56
-    },
-    {
       "id": "monaco",
       "name": "AS Monaco FC",
       "rating": 1574.6,
@@ -674,7 +663,7 @@
       "country": "France",
       "tournaments": [],
       "played": 228,
-      "rank": 57
+      "rank": 56
     },
     {
       "id": "rennes",
@@ -685,6 +674,17 @@
       "country": "France",
       "tournaments": [],
       "played": 216,
+      "rank": 57
+    },
+    {
+      "id": "olympiacos",
+      "name": "Olympiakos Piraeus",
+      "rating": 1572.6,
+      "league_id": "G1",
+      "league": "Super League Greece",
+      "country": "Greece",
+      "tournaments": [],
+      "played": 236,
       "rank": 58
     },
     {
@@ -841,6 +841,20 @@
       "rank": 71
     },
     {
+      "id": "aek-athens",
+      "name": "AEK Athen",
+      "rating": 1552.4,
+      "league_id": "G1",
+      "league": "Super League Greece",
+      "country": "Greece",
+      "tournaments": [
+        "UCL",
+        "UECL"
+      ],
+      "played": 209,
+      "rank": 72
+    },
+    {
       "id": "lorient",
       "name": "FC Lorient",
       "rating": 1551.1,
@@ -849,21 +863,20 @@
       "country": "France",
       "tournaments": [],
       "played": 158,
-      "rank": 72
+      "rank": 73
     },
     {
-      "id": "aek-athens",
-      "name": "AEK Athen",
-      "rating": 1548.9,
-      "league_id": "G1",
-      "league": "Super League Greece",
-      "country": "Greece",
+      "id": "braga",
+      "name": "Sporting Clube de Braga",
+      "rating": 1550.9,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
       "tournaments": [
-        "UCL",
-        "UECL"
+        "UEL"
       ],
-      "played": 208,
-      "rank": 73
+      "played": 233,
+      "rank": 74
     },
     {
       "id": "girona",
@@ -874,7 +887,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 160,
-      "rank": 74
+      "rank": 75
     },
     {
       "id": "toulouse",
@@ -885,19 +898,6 @@
       "country": "France",
       "tournaments": [],
       "played": 162,
-      "rank": 75
-    },
-    {
-      "id": "braga",
-      "name": "Sporting Clube de Braga",
-      "rating": 1547.5,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [
-        "UEL"
-      ],
-      "played": 232,
       "rank": 76
     },
     {
@@ -1927,17 +1927,6 @@
       "rank": 165
     },
     {
-      "id": "academico-viseu",
-      "name": "Acad\u00e9mico de Viseu FC",
-      "rating": 1413.6,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [],
-      "played": 14,
-      "rank": 166
-    },
-    {
       "id": "excelsior",
       "name": "SBV Excelsior",
       "rating": 1413.5,
@@ -1946,7 +1935,7 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 118,
-      "rank": 167
+      "rank": 166
     },
     {
       "id": "pisa",
@@ -1957,6 +1946,17 @@
       "country": "Italy",
       "tournaments": [],
       "played": 38,
+      "rank": 167
+    },
+    {
+      "id": "academico-viseu",
+      "name": "Acad\u00e9mico de Viseu FC",
+      "rating": 1410.2,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 15,
       "rank": 168
     },
     {
@@ -2009,6 +2009,17 @@
       "rank": 172
     },
     {
+      "id": "estoril",
+      "name": "GD Estoril Praia",
+      "rating": 1405.6,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 184,
+      "rank": 173
+    },
+    {
       "id": "copenhagen",
       "name": "FC K\u00f8benhavn",
       "rating": 1404.3,
@@ -2017,17 +2028,6 @@
       "country": null,
       "tournaments": [],
       "played": 52,
-      "rank": 173
-    },
-    {
-      "id": "estoril",
-      "name": "GD Estoril Praia",
-      "rating": 1403.6,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [],
-      "played": 183,
       "rank": 174
     },
     {
