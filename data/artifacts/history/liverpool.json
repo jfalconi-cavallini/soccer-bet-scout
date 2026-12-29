@@ -2,7 +2,7 @@
   "id": "liverpool",
   "name": "Liverpool FC",
   "league": "Premier League",
-  "rating": 1712.7,
+  "rating": 1714.4,
   "points": [
     {
       "date": "2021-08-14",
@@ -1891,6 +1891,13 @@
       "date": "2026-12-19",
       "rating": 1712.75,
       "opponent": "Tottenham Hotspur FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1714.39,
+      "opponent": "Hull City AFC",
       "competition_id": "E0",
       "event": "match"
     }

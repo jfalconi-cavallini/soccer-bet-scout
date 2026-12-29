@@ -2,7 +2,7 @@
   "id": "gent",
   "name": "KAA Gent",
   "league": "Belgian Pro League",
-  "rating": 1475.6,
+  "rating": 1480.7,
   "points": [
     {
       "date": "2021-07-25",
@@ -1758,6 +1758,13 @@
       "date": "2026-12-20",
       "rating": 1475.6,
       "opponent": "KVC Westerlo",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-27",
+      "rating": 1480.72,
+      "opponent": "Royal Antwerp FC",
       "competition_id": "B1",
       "event": "match"
     }

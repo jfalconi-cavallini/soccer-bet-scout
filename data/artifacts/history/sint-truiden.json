@@ -2,7 +2,7 @@
   "id": "sint-truiden",
   "name": "Sint-Truidense VV",
   "league": "Belgian Pro League",
-  "rating": 1480.4,
+  "rating": 1484.8,
   "points": [
     {
       "date": "2021-07-25",
@@ -1429,6 +1429,13 @@
       "date": "2026-12-20",
       "rating": 1480.4,
       "opponent": "Kortrijk",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-27",
+      "rating": 1484.79,
+      "opponent": "RSC Anderlecht",
       "competition_id": "B1",
       "event": "match"
     }

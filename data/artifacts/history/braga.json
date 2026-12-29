@@ -2,7 +2,7 @@
   "id": "braga",
   "name": "Sporting Clube de Braga",
   "league": "Primeira Liga",
-  "rating": 1550.9,
+  "rating": 1557.9,
   "points": [
     {
       "date": "2021-08-07",
@@ -1667,6 +1667,13 @@
       "date": "2026-12-22",
       "rating": 1550.86,
       "opponent": "Acad\u00e9mico de Viseu FC",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-28",
+      "rating": 1557.91,
+      "opponent": "CS Mar\u00edtimo",
       "competition_id": "P1",
       "event": "match"
     }

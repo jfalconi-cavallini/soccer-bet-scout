@@ -2,7 +2,7 @@
   "id": "manchester-city",
   "name": "Manchester City FC",
   "league": "Premier League",
-  "rating": 1753.9,
+  "rating": 1761.7,
   "points": [
     {
       "date": "2021-08-15",
@@ -1905,6 +1905,13 @@
       "date": "2026-12-19",
       "rating": 1753.89,
       "opponent": "Hull City AFC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1761.66,
+      "opponent": "Newcastle United FC",
       "competition_id": "E0",
       "event": "match"
     }

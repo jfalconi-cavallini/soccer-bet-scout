@@ -2,7 +2,7 @@
   "id": "kortrijk",
   "name": "Kortrijk",
   "league": "Belgian Pro League",
-  "rating": 1301.7,
+  "rating": 1295.8,
   "points": [
     {
       "date": "2021-07-24",
@@ -1121,6 +1121,13 @@
       "date": "2026-12-20",
       "rating": 1301.71,
       "opponent": "Sint-Truidense VV",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1295.8,
+      "opponent": "Cercle Brugge",
       "competition_id": "B1",
       "event": "match"
     }

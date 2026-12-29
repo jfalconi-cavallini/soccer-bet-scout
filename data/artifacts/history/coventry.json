@@ -2,7 +2,7 @@
   "id": "coventry",
   "name": "Coventry City FC",
   "league": "Premier League",
-  "rating": 1527.6,
+  "rating": 1518.2,
   "points": [
     {
       "date": "2026-07-01",
@@ -120,6 +120,13 @@
       "date": "2026-12-19",
       "rating": 1527.57,
       "opponent": "AFC Bournemouth",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-27",
+      "rating": 1518.24,
+      "opponent": "Chelsea FC",
       "competition_id": "E0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "fulham",
   "name": "Fulham FC",
   "league": "Premier League",
-  "rating": 1609.6,
+  "rating": 1591.5,
   "points": [
     {
       "date": "2022-07-01",
@@ -1212,6 +1212,13 @@
       "date": "2026-12-19",
       "rating": 1609.58,
       "opponent": "Leeds United FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1591.48,
+      "opponent": "Brighton & Hove Albion FC",
       "competition_id": "E0",
       "event": "match"
     }

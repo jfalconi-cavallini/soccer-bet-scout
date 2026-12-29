@@ -2,7 +2,7 @@
   "id": "dundee-united",
   "name": "Dundee United",
   "league": "Scottish Premiership",
-  "rating": 1379.4,
+  "rating": 1385.6,
   "points": [
     {
       "date": "2021-08-01",
@@ -1254,6 +1254,13 @@
       "date": "2026-12-19",
       "rating": 1379.43,
       "opponent": "Kilmarnock FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1385.62,
+      "opponent": "Falkirk FC",
       "competition_id": "SC0",
       "event": "match"
     }

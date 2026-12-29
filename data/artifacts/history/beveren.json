@@ -2,7 +2,7 @@
   "id": "beveren",
   "name": "Beveren",
   "league": "Belgian Pro League",
-  "rating": 1363.1,
+  "rating": 1370.0,
   "points": [
     {
       "date": "2026-07-01",
@@ -113,6 +113,13 @@
       "date": "2026-12-19",
       "rating": 1363.06,
       "opponent": "KV Mechelen",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1370.05,
+      "opponent": "RAAL La Louviere",
       "competition_id": "B1",
       "event": "match"
     }

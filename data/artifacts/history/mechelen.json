@@ -2,7 +2,7 @@
   "id": "mechelen",
   "name": "KV Mechelen",
   "league": "Belgian Pro League",
-  "rating": 1380.1,
+  "rating": 1387.1,
   "points": [
     {
       "date": "2021-07-25",
@@ -1457,6 +1457,13 @@
       "date": "2026-12-19",
       "rating": 1380.05,
       "opponent": "Beveren",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-27",
+      "rating": 1387.08,
+      "opponent": "SV Zulte Waregem",
       "competition_id": "B1",
       "event": "match"
     }

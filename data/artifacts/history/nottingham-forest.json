@@ -2,7 +2,7 @@
   "id": "nottingham-forest",
   "name": "Nottingham Forest FC",
   "league": "Premier League",
-  "rating": 1648.8,
+  "rating": 1645.1,
   "points": [
     {
       "date": "2022-07-01",
@@ -1212,6 +1212,13 @@
       "date": "2026-12-20",
       "rating": 1648.75,
       "opponent": "Everton FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-27",
+      "rating": 1645.08,
+      "opponent": "Manchester United FC",
       "competition_id": "E0",
       "event": "match"
     }

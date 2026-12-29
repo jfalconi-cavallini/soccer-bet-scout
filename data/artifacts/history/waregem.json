@@ -2,7 +2,7 @@
   "id": "waregem",
   "name": "SV Zulte Waregem",
   "league": "Belgian Pro League",
-  "rating": 1429.6,
+  "rating": 1422.6,
   "points": [
     {
       "date": "2021-07-24",
@@ -869,6 +869,13 @@
       "date": "2026-12-19",
       "rating": 1429.63,
       "opponent": "Cercle Brugge",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-27",
+      "rating": 1422.6,
+      "opponent": "KV Mechelen",
       "competition_id": "B1",
       "event": "match"
     }

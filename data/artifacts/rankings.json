@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:24:50+00:00",
+  "generated_at": "2026-12-29T18:34:31+00:00",
   "teams": [
     {
       "id": "barcelona",
@@ -30,14 +30,14 @@
     {
       "id": "arsenal",
       "name": "Arsenal FC",
-      "rating": 1804.2,
+      "rating": 1801.2,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
       "tournaments": [
         "UCL"
       ],
-      "played": 259,
+      "played": 260,
       "rank": 3
     },
     {
@@ -56,14 +56,14 @@
     {
       "id": "manchester-city",
       "name": "Manchester City FC",
-      "rating": 1753.9,
+      "rating": 1761.7,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
       "tournaments": [
         "UCL"
       ],
-      "played": 267,
+      "played": 268,
       "rank": 5
     },
     {
@@ -93,28 +93,41 @@
       "rank": 7
     },
     {
+      "id": "brighton",
+      "name": "Brighton & Hove Albion FC",
+      "rating": 1727.4,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 215,
+      "rank": 8
+    },
+    {
       "id": "liverpool",
       "name": "Liverpool FC",
-      "rating": 1712.7,
+      "rating": 1714.4,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
       "tournaments": [
         "UCL"
       ],
-      "played": 265,
-      "rank": 8
+      "played": 266,
+      "rank": 9
     },
     {
-      "id": "brighton",
-      "name": "Brighton & Hove Albion FC",
-      "rating": 1709.3,
+      "id": "aston-villa",
+      "name": "Aston Villa FC",
+      "rating": 1704.3,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
-      "tournaments": [],
-      "played": 214,
-      "rank": 9
+      "tournaments": [
+        "UCL"
+      ],
+      "played": 237,
+      "rank": 10
     },
     {
       "id": "atletico-madrid",
@@ -127,19 +140,6 @@
         "UCL"
       ],
       "played": 266,
-      "rank": 10
-    },
-    {
-      "id": "aston-villa",
-      "name": "Aston Villa FC",
-      "rating": 1697.9,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [
-        "UCL"
-      ],
-      "played": 236,
       "rank": 11
     },
     {
@@ -169,48 +169,26 @@
     {
       "id": "porto",
       "name": "FC Porto",
-      "rating": 1690.2,
+      "rating": 1687.1,
       "league_id": "P1",
       "league": "Primeira Liga",
       "country": "Portugal",
       "tournaments": [
         "UCL"
       ],
-      "played": 227,
+      "played": 228,
       "rank": 14
     },
     {
       "id": "bournemouth",
       "name": "AFC Bournemouth",
-      "rating": 1684.4,
+      "rating": 1679.0,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
       "tournaments": [],
-      "played": 168,
+      "played": 169,
       "rank": 15
-    },
-    {
-      "id": "leeds",
-      "name": "Leeds United FC",
-      "rating": 1674.9,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 130,
-      "rank": 16
-    },
-    {
-      "id": "brentford",
-      "name": "Brentford FC",
-      "rating": 1674.2,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 206,
-      "rank": 17
     },
     {
       "id": "dortmund",
@@ -223,6 +201,28 @@
         "UCL"
       ],
       "played": 243,
+      "rank": 16
+    },
+    {
+      "id": "brentford",
+      "name": "Brentford FC",
+      "rating": 1671.3,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 207,
+      "rank": 17
+    },
+    {
+      "id": "leeds",
+      "name": "Leeds United FC",
+      "rating": 1668.4,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 131,
       "rank": 18
     },
     {
@@ -239,17 +239,6 @@
       "rank": 19
     },
     {
-      "id": "newcastle",
-      "name": "Newcastle United FC",
-      "rating": 1666.1,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 224,
-      "rank": 20
-    },
-    {
       "id": "leverkusen",
       "name": "Bayer 04 Leverkusen",
       "rating": 1665.3,
@@ -258,7 +247,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 241,
-      "rank": 21
+      "rank": 20
     },
     {
       "id": "sporting",
@@ -271,6 +260,17 @@
         "UCL"
       ],
       "played": 243,
+      "rank": 21
+    },
+    {
+      "id": "newcastle",
+      "name": "Newcastle United FC",
+      "rating": 1658.3,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 225,
       "rank": 22
     },
     {
@@ -320,17 +320,6 @@
       "rank": 26
     },
     {
-      "id": "nottingham-forest",
-      "name": "Nottingham Forest FC",
-      "rating": 1648.8,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 168,
-      "rank": 27
-    },
-    {
       "id": "villarreal",
       "name": "Villarreal CF",
       "rating": 1645.9,
@@ -341,7 +330,29 @@
         "UCL"
       ],
       "played": 249,
+      "rank": 27
+    },
+    {
+      "id": "nottingham-forest",
+      "name": "Nottingham Forest FC",
+      "rating": 1645.1,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 169,
       "rank": 28
+    },
+    {
+      "id": "tottenham",
+      "name": "Tottenham Hotspur FC",
+      "rating": 1639.9,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 246,
+      "rank": 29
     },
     {
       "id": "athletic-bilbao",
@@ -352,18 +363,42 @@
       "country": "Spain",
       "tournaments": [],
       "played": 230,
-      "rank": 29
+      "rank": 30
     },
     {
-      "id": "tottenham",
-      "name": "Tottenham Hotspur FC",
-      "rating": 1634.5,
+      "id": "chelsea",
+      "name": "Chelsea FC",
+      "rating": 1639.4,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
       "tournaments": [],
-      "played": 245,
-      "rank": 30
+      "played": 252,
+      "rank": 31
+    },
+    {
+      "id": "union-sg",
+      "name": "Royale Union Saint-Gilloise",
+      "rating": 1638.8,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [],
+      "played": 244,
+      "rank": 32
+    },
+    {
+      "id": "manchester-united",
+      "name": "Manchester United FC",
+      "rating": 1637.4,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [
+        "UCL"
+      ],
+      "played": 254,
+      "rank": 33
     },
     {
       "id": "psv",
@@ -376,55 +411,7 @@
         "UCL"
       ],
       "played": 241,
-      "rank": 31
-    },
-    {
-      "id": "manchester-united",
-      "name": "Manchester United FC",
-      "rating": 1633.7,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [
-        "UCL"
-      ],
-      "played": 253,
-      "rank": 32
-    },
-    {
-      "id": "chelsea",
-      "name": "Chelsea FC",
-      "rating": 1630.1,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 251,
-      "rank": 33
-    },
-    {
-      "id": "brugge",
-      "name": "Club Brugge KV",
-      "rating": 1628.3,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [
-        "UCL"
-      ],
-      "played": 261,
       "rank": 34
-    },
-    {
-      "id": "union-sg",
-      "name": "Royale Union Saint-Gilloise",
-      "rating": 1627.2,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 243,
-      "rank": 35
     },
     {
       "id": "rb-leipzig",
@@ -437,6 +424,19 @@
         "UCL"
       ],
       "played": 226,
+      "rank": 35
+    },
+    {
+      "id": "brugge",
+      "name": "Club Brugge KV",
+      "rating": 1622.7,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [
+        "UCL"
+      ],
+      "played": 262,
       "rank": 36
     },
     {
@@ -477,28 +477,6 @@
       "rank": 39
     },
     {
-      "id": "fulham",
-      "name": "Fulham FC",
-      "rating": 1609.6,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 168,
-      "rank": 40
-    },
-    {
-      "id": "everton",
-      "name": "Everton FC",
-      "rating": 1609.0,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 206,
-      "rank": 41
-    },
-    {
       "id": "west-ham",
       "name": "West Ham United",
       "rating": 1603.9,
@@ -507,7 +485,18 @@
       "country": "England",
       "tournaments": [],
       "played": 225,
-      "rank": 42
+      "rank": 40
+    },
+    {
+      "id": "sunderland",
+      "name": "Sunderland AFC",
+      "rating": 1602.5,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 55,
+      "rank": 41
     },
     {
       "id": "bologna",
@@ -518,7 +507,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 214,
-      "rank": 43
+      "rank": 42
     },
     {
       "id": "twente",
@@ -529,18 +518,18 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 198,
-      "rank": 44
+      "rank": 43
     },
     {
-      "id": "hull",
-      "name": "Hull City AFC",
-      "rating": 1595.8,
+      "id": "everton",
+      "name": "Everton FC",
+      "rating": 1597.5,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
       "tournaments": [],
-      "played": 16,
-      "rank": 45
+      "played": 207,
+      "rank": 44
     },
     {
       "id": "atalanta",
@@ -551,17 +540,28 @@
       "country": "Italy",
       "tournaments": [],
       "played": 253,
-      "rank": 46
+      "rank": 45
     },
     {
-      "id": "sunderland",
-      "name": "Sunderland AFC",
-      "rating": 1591.0,
+      "id": "hull",
+      "name": "Hull City AFC",
+      "rating": 1594.1,
       "league_id": "E0",
       "league": "Premier League",
       "country": "England",
       "tournaments": [],
-      "played": 54,
+      "played": 17,
+      "rank": 46
+    },
+    {
+      "id": "fulham",
+      "name": "Fulham FC",
+      "rating": 1591.5,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 169,
       "rank": 47
     },
     {
@@ -598,14 +598,14 @@
       "rank": 50
     },
     {
-      "id": "celtic",
-      "name": "Celtic FC",
-      "rating": 1581.9,
+      "id": "rangers",
+      "name": "Rangers FC",
+      "rating": 1581.5,
       "league_id": "SC0",
       "league": "Scottish Premiership",
       "country": "Scotland",
       "tournaments": [],
-      "played": 240,
+      "played": 258,
       "rank": 51
     },
     {
@@ -620,6 +620,17 @@
       "rank": 52
     },
     {
+      "id": "celtic",
+      "name": "Celtic FC",
+      "rating": 1578.6,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [],
+      "played": 241,
+      "rank": 53
+    },
+    {
       "id": "lyon",
       "name": "Olympique Lyonnais",
       "rating": 1577.2,
@@ -628,7 +639,7 @@
       "country": "France",
       "tournaments": [],
       "played": 214,
-      "rank": 53
+      "rank": 54
     },
     {
       "id": "fenerbahce",
@@ -641,17 +652,6 @@
         "UCL"
       ],
       "played": 250,
-      "rank": 54
-    },
-    {
-      "id": "rangers",
-      "name": "Rangers FC",
-      "rating": 1576.7,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [],
-      "played": 257,
       "rank": 55
     },
     {
@@ -736,6 +736,19 @@
       "rank": 62
     },
     {
+      "id": "crystal-palace",
+      "name": "Crystal Palace FC",
+      "rating": 1568.2,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [
+        "UECL"
+      ],
+      "played": 209,
+      "rank": 63
+    },
+    {
       "id": "augsburg",
       "name": "FC Augsburg",
       "rating": 1567.8,
@@ -744,7 +757,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 184,
-      "rank": 63
+      "rank": 64
     },
     {
       "id": "paris",
@@ -755,7 +768,7 @@
       "country": "France",
       "tournaments": [],
       "played": 48,
-      "rank": 64
+      "rank": 65
     },
     {
       "id": "panathinaikos",
@@ -768,19 +781,6 @@
         "UEL"
       ],
       "played": 215,
-      "rank": 65
-    },
-    {
-      "id": "crystal-palace",
-      "name": "Crystal Palace FC",
-      "rating": 1565.2,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [
-        "UECL"
-      ],
-      "played": 208,
       "rank": 66
     },
     {
@@ -841,6 +841,19 @@
       "rank": 71
     },
     {
+      "id": "braga",
+      "name": "Sporting Clube de Braga",
+      "rating": 1557.9,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [
+        "UEL"
+      ],
+      "played": 234,
+      "rank": 72
+    },
+    {
       "id": "aek-athens",
       "name": "AEK Athen",
       "rating": 1552.4,
@@ -852,7 +865,7 @@
         "UECL"
       ],
       "played": 209,
-      "rank": 72
+      "rank": 73
     },
     {
       "id": "lorient",
@@ -863,19 +876,6 @@
       "country": "France",
       "tournaments": [],
       "played": 158,
-      "rank": 73
-    },
-    {
-      "id": "braga",
-      "name": "Sporting Clube de Braga",
-      "rating": 1550.9,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [
-        "UEL"
-      ],
-      "played": 233,
       "rank": 74
     },
     {
@@ -1022,6 +1022,17 @@
       "rank": 86
     },
     {
+      "id": "hearts",
+      "name": "Heart of Midlothian",
+      "rating": 1530.7,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [],
+      "played": 223,
+      "rank": 87
+    },
+    {
       "id": "strasbourg",
       "name": "RC Strasbourg Alsace",
       "rating": 1528.1,
@@ -1032,7 +1043,7 @@
         "UECL"
       ],
       "played": 194,
-      "rank": 87
+      "rank": 88
     },
     {
       "id": "heerenveen",
@@ -1043,29 +1054,7 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 187,
-      "rank": 88
-    },
-    {
-      "id": "coventry",
-      "name": "Coventry City FC",
-      "rating": 1527.6,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 16,
       "rank": 89
-    },
-    {
-      "id": "hearts",
-      "name": "Heart of Midlothian",
-      "rating": 1527.1,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [],
-      "played": 222,
-      "rank": 90
     },
     {
       "id": "trabzonspor",
@@ -1076,7 +1065,7 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 212,
-      "rank": 91
+      "rank": 90
     },
     {
       "id": "torino",
@@ -1087,7 +1076,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 206,
-      "rank": 92
+      "rank": 91
     },
     {
       "id": "elche",
@@ -1098,7 +1087,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 131,
-      "rank": 93
+      "rank": 92
     },
     {
       "id": "racing-santander",
@@ -1109,20 +1098,28 @@
       "country": "Spain",
       "tournaments": [],
       "played": 17,
+      "rank": 93
+    },
+    {
+      "id": "ipswich",
+      "name": "Ipswich Town FC",
+      "rating": 1518.6,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 55,
       "rank": 94
     },
     {
-      "id": "anderlecht",
-      "name": "RSC Anderlecht",
-      "rating": 1518.9,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [
-        "UEL",
-        "UECL"
-      ],
-      "played": 233,
+      "id": "coventry",
+      "name": "Coventry City FC",
+      "rating": 1518.2,
+      "league_id": "E0",
+      "league": "Premier League",
+      "country": "England",
+      "tournaments": [],
+      "played": 17,
       "rank": 95
     },
     {
@@ -1148,17 +1145,6 @@
       "rank": 97
     },
     {
-      "id": "ipswich",
-      "name": "Ipswich Town FC",
-      "rating": 1515.6,
-      "league_id": "E0",
-      "league": "Premier League",
-      "country": "England",
-      "tournaments": [],
-      "played": 54,
-      "rank": 98
-    },
-    {
       "id": "levante",
       "name": "Levante UD",
       "rating": 1515.0,
@@ -1167,7 +1153,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 93,
-      "rank": 99
+      "rank": 98
     },
     {
       "id": "paok",
@@ -1180,6 +1166,20 @@
         "UEL"
       ],
       "played": 229,
+      "rank": 99
+    },
+    {
+      "id": "anderlecht",
+      "name": "RSC Anderlecht",
+      "rating": 1514.5,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [
+        "UEL",
+        "UECL"
+      ],
+      "played": 234,
       "rank": 100
     },
     {
@@ -1383,19 +1383,6 @@
       "rank": 118
     },
     {
-      "id": "genk",
-      "name": "KRC Genk",
-      "rating": 1487.8,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [
-        "UEL"
-      ],
-      "played": 218,
-      "rank": 119
-    },
-    {
       "id": "wolfsberger",
       "name": "Wolfsberger AC",
       "rating": 1487.3,
@@ -1407,7 +1394,31 @@
         "UECL"
       ],
       "played": 145,
+      "rank": 119
+    },
+    {
+      "id": "sint-truiden",
+      "name": "Sint-Truidense VV",
+      "rating": 1484.8,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [],
+      "played": 200,
       "rank": 120
+    },
+    {
+      "id": "charleroi",
+      "name": "Sporting Charleroi",
+      "rating": 1484.8,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [
+        "UECL"
+      ],
+      "played": 202,
+      "rank": 121
     },
     {
       "id": "monchengladbach",
@@ -1418,41 +1429,30 @@
       "country": "Germany",
       "tournaments": [],
       "played": 184,
-      "rank": 121
-    },
-    {
-      "id": "sint-truiden",
-      "name": "Sint-Truidense VV",
-      "rating": 1480.4,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 199,
       "rank": 122
     },
     {
-      "id": "gil-vicente",
-      "name": "Gil Vicente FC",
-      "rating": 1479.7,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [],
-      "played": 185,
-      "rank": 123
-    },
-    {
-      "id": "charleroi",
-      "name": "Sporting Charleroi",
-      "rating": 1479.1,
+      "id": "gent",
+      "name": "KAA Gent",
+      "rating": 1480.7,
       "league_id": "B1",
       "league": "Belgian Pro League",
       "country": "Belgium",
+      "tournaments": [],
+      "played": 247,
+      "rank": 123
+    },
+    {
+      "id": "santa-clara",
+      "name": "CD Santa Clara",
+      "rating": 1479.3,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
       "tournaments": [
         "UECL"
       ],
-      "played": 201,
+      "played": 158,
       "rank": 124
     },
     {
@@ -1469,15 +1469,39 @@
       "rank": 125
     },
     {
-      "id": "gent",
-      "name": "KAA Gent",
-      "rating": 1475.6,
+      "id": "genk",
+      "name": "KRC Genk",
+      "rating": 1475.9,
       "league_id": "B1",
       "league": "Belgian Pro League",
       "country": "Belgium",
-      "tournaments": [],
-      "played": 246,
+      "tournaments": [
+        "UEL"
+      ],
+      "played": 219,
       "rank": 126
+    },
+    {
+      "id": "arouca",
+      "name": "FC Arouca",
+      "rating": 1475.6,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 186,
+      "rank": 127
+    },
+    {
+      "id": "gil-vicente",
+      "name": "Gil Vicente FC",
+      "rating": 1475.3,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 186,
+      "rank": 128
     },
     {
       "id": "cremonese",
@@ -1488,7 +1512,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 76,
-      "rank": 127
+      "rank": 129
     },
     {
       "id": "lecce",
@@ -1499,7 +1523,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 168,
-      "rank": 128
+      "rank": 130
     },
     {
       "id": "basaksehir",
@@ -1512,30 +1536,6 @@
         "UECL"
       ],
       "played": 224,
-      "rank": 129
-    },
-    {
-      "id": "santa-clara",
-      "name": "CD Santa Clara",
-      "rating": 1472.5,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [
-        "UECL"
-      ],
-      "played": 157,
-      "rank": 130
-    },
-    {
-      "id": "arouca",
-      "name": "FC Arouca",
-      "rating": 1471.2,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [],
-      "played": 185,
       "rank": 131
     },
     {
@@ -1697,17 +1697,6 @@
       "rank": 145
     },
     {
-      "id": "standard-liege",
-      "name": "Standard Li\u00e8ge",
-      "rating": 1446.4,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 202,
-      "rank": 146
-    },
-    {
       "id": "amedspor",
       "name": "Amedspor",
       "rating": 1445.3,
@@ -1716,7 +1705,7 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 16,
-      "rank": 147
+      "rank": 146
     },
     {
       "id": "alverca",
@@ -1727,7 +1716,7 @@
       "country": "Portugal",
       "tournaments": [],
       "played": 49,
-      "rank": 148
+      "rank": 147
     },
     {
       "id": "lask",
@@ -1740,7 +1729,7 @@
         "UCL"
       ],
       "played": 171,
-      "rank": 149
+      "rank": 148
     },
     {
       "id": "le-mans",
@@ -1751,7 +1740,7 @@
       "country": "France",
       "tournaments": [],
       "played": 14,
-      "rank": 150
+      "rank": 149
     },
     {
       "id": "verona",
@@ -1762,7 +1751,7 @@
       "country": "Italy",
       "tournaments": [],
       "played": 190,
-      "rank": 151
+      "rank": 150
     },
     {
       "id": "union-berlin",
@@ -1773,7 +1762,7 @@
       "country": "Germany",
       "tournaments": [],
       "played": 206,
-      "rank": 152
+      "rank": 151
     },
     {
       "id": "austria-wien",
@@ -1786,7 +1775,7 @@
         "UECL"
       ],
       "played": 157,
-      "rank": 153
+      "rank": 152
     },
     {
       "id": "venezia",
@@ -1797,6 +1786,17 @@
       "country": "Italy",
       "tournaments": [],
       "played": 92,
+      "rank": 153
+    },
+    {
+      "id": "standard-liege",
+      "name": "Standard Li\u00e8ge",
+      "rating": 1434.8,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [],
+      "played": 203,
       "rank": 154
     },
     {
@@ -1855,17 +1855,6 @@
       "rank": 159
     },
     {
-      "id": "waregem",
-      "name": "SV Zulte Waregem",
-      "rating": 1429.6,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 119,
-      "rank": 160
-    },
-    {
       "id": "aris",
       "name": "Aris Saloniki",
       "rating": 1429.4,
@@ -1876,7 +1865,7 @@
         "UECL"
       ],
       "played": 189,
-      "rank": 161
+      "rank": 160
     },
     {
       "id": "kasimpasa",
@@ -1887,7 +1876,7 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 198,
-      "rank": 162
+      "rank": 161
     },
     {
       "id": "angers",
@@ -1898,6 +1887,17 @@
       "country": "France",
       "tournaments": [],
       "played": 158,
+      "rank": 162
+    },
+    {
+      "id": "waregem",
+      "name": "SV Zulte Waregem",
+      "rating": 1422.6,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [],
+      "played": 120,
       "rank": 163
     },
     {
@@ -1960,6 +1960,17 @@
       "rank": 168
     },
     {
+      "id": "nacional",
+      "name": "CD Nacional",
+      "rating": 1409.9,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 84,
+      "rank": 169
+    },
+    {
       "id": "ofi-crete",
       "name": "OFI Heraklion",
       "rating": 1407.0,
@@ -1968,17 +1979,6 @@
       "country": "Greece",
       "tournaments": [],
       "played": 178,
-      "rank": 169
-    },
-    {
-      "id": "nacional",
-      "name": "CD Nacional",
-      "rating": 1406.9,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "tournaments": [],
-      "played": 83,
       "rank": 170
     },
     {
@@ -2009,6 +2009,17 @@
       "rank": 172
     },
     {
+      "id": "motherwell",
+      "name": "Motherwell FC",
+      "rating": 1406.0,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [],
+      "played": 210,
+      "rank": 173
+    },
+    {
       "id": "estoril",
       "name": "GD Estoril Praia",
       "rating": 1405.6,
@@ -2017,7 +2028,18 @@
       "country": "Portugal",
       "tournaments": [],
       "played": 184,
-      "rank": 173
+      "rank": 174
+    },
+    {
+      "id": "westerlo",
+      "name": "KVC Westerlo",
+      "rating": 1405.5,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [],
+      "played": 169,
+      "rank": 175
     },
     {
       "id": "copenhagen",
@@ -2028,54 +2050,7 @@
       "country": null,
       "tournaments": [],
       "played": 52,
-      "rank": 174
-    },
-    {
-      "id": "westerlo",
-      "name": "KVC Westerlo",
-      "rating": 1403.5,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 168,
-      "rank": 175
-    },
-    {
-      "id": "antwerp",
-      "name": "Royal Antwerp FC",
-      "rating": 1402.8,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 215,
       "rank": 176
-    },
-    {
-      "id": "motherwell",
-      "name": "Motherwell FC",
-      "rating": 1402.7,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [],
-      "played": 209,
-      "rank": 177
-    },
-    {
-      "id": "hibernian",
-      "name": "Hibernian FC",
-      "rating": 1400.5,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [
-        "UEL",
-        "UECL"
-      ],
-      "played": 214,
-      "rank": 178
     },
     {
       "id": "sparta",
@@ -2086,18 +2061,29 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 186,
-      "rank": 179
+      "rank": 177
     },
     {
-      "id": "estrela",
-      "name": "CF Estrela da Amadora",
-      "rating": 1397.7,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
+      "id": "cercle-brugge",
+      "name": "Cercle Brugge",
+      "rating": 1398.5,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
       "tournaments": [],
-      "played": 117,
-      "rank": 180
+      "played": 210,
+      "rank": 178
+    },
+    {
+      "id": "antwerp",
+      "name": "Royal Antwerp FC",
+      "rating": 1397.7,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [],
+      "played": 216,
+      "rank": 179
     },
     {
       "id": "fortuna-sittard",
@@ -2108,6 +2094,20 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 187,
+      "rank": 180
+    },
+    {
+      "id": "hibernian",
+      "name": "Hibernian FC",
+      "rating": 1396.9,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [
+        "UEL",
+        "UECL"
+      ],
+      "played": 215,
       "rank": 181
     },
     {
@@ -2124,24 +2124,13 @@
     {
       "id": "oud-heverlee-leuven",
       "name": "Oud-Heverlee Leuven",
-      "rating": 1395.3,
+      "rating": 1393.3,
       "league_id": "B1",
       "league": "Belgian Pro League",
       "country": "Belgium",
       "tournaments": [],
-      "played": 203,
+      "played": 204,
       "rank": 183
-    },
-    {
-      "id": "cercle-brugge",
-      "name": "Cercle Brugge",
-      "rating": 1392.6,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 209,
-      "rank": 184
     },
     {
       "id": "pafos",
@@ -2152,7 +2141,7 @@
       "country": null,
       "tournaments": [],
       "played": 32,
-      "rank": 185
+      "rank": 184
     },
     {
       "id": "plzen",
@@ -2163,7 +2152,7 @@
       "country": null,
       "tournaments": [],
       "played": 36,
-      "rank": 186
+      "rank": 185
     },
     {
       "id": "casa-pia",
@@ -2174,6 +2163,17 @@
       "country": "Portugal",
       "tournaments": [],
       "played": 151,
+      "rank": 186
+    },
+    {
+      "id": "estrela",
+      "name": "CF Estrela da Amadora",
+      "rating": 1390.8,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "tournaments": [],
+      "played": 118,
       "rank": 187
     },
     {
@@ -2225,14 +2225,14 @@
       "rank": 191
     },
     {
-      "id": "falkirk",
-      "name": "Falkirk FC",
-      "rating": 1387.3,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
+      "id": "mechelen",
+      "name": "KV Mechelen",
+      "rating": 1387.1,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
       "tournaments": [],
-      "played": 57,
+      "played": 204,
       "rank": 192
     },
     {
@@ -2258,6 +2258,19 @@
       "rank": 194
     },
     {
+      "id": "dundee-united",
+      "name": "Dundee United",
+      "rating": 1385.6,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [
+        "UECL"
+      ],
+      "played": 175,
+      "rank": 195
+    },
+    {
       "id": "jagiellonia-bialystok",
       "name": "Jagiellonia Bia\u0142ystok",
       "rating": 1385.4,
@@ -2268,7 +2281,7 @@
         "UECL"
       ],
       "played": 24,
-      "rank": 195
+      "rank": 196
     },
     {
       "id": "avs",
@@ -2279,7 +2292,7 @@
       "country": "Portugal",
       "tournaments": [],
       "played": 68,
-      "rank": 196
+      "rank": 197
     },
     {
       "id": "fcsb",
@@ -2292,7 +2305,7 @@
         "UEL"
       ],
       "played": 34,
-      "rank": 197
+      "rank": 198
     },
     {
       "id": "samsunspor",
@@ -2305,7 +2318,7 @@
         "UEL"
       ],
       "played": 126,
-      "rank": 198
+      "rank": 199
     },
     {
       "id": "ferencvaros",
@@ -2316,7 +2329,7 @@
       "country": null,
       "tournaments": [],
       "played": 44,
-      "rank": 199
+      "rank": 200
     },
     {
       "id": "volendam",
@@ -2327,7 +2340,7 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 102,
-      "rank": 200
+      "rank": 201
     },
     {
       "id": "qarabag",
@@ -2338,7 +2351,18 @@
       "country": null,
       "tournaments": [],
       "played": 56,
-      "rank": 201
+      "rank": 202
+    },
+    {
+      "id": "falkirk",
+      "name": "Falkirk FC",
+      "rating": 1381.1,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [],
+      "played": 58,
+      "rank": 203
     },
     {
       "id": "zwolle",
@@ -2349,30 +2373,6 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 153,
-      "rank": 202
-    },
-    {
-      "id": "mechelen",
-      "name": "KV Mechelen",
-      "rating": 1380.1,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 203,
-      "rank": 203
-    },
-    {
-      "id": "dundee-united",
-      "name": "Dundee United",
-      "rating": 1379.4,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [
-        "UECL"
-      ],
-      "played": 174,
       "rank": 204
     },
     {
@@ -2469,17 +2469,6 @@
       "rank": 212
     },
     {
-      "id": "raal-la-louviere",
-      "name": "RAAL La Louviere",
-      "rating": 1370.9,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 50,
-      "rank": 213
-    },
-    {
       "id": "blau-weiss-linz",
       "name": "FC Blau Wei\u00df Linz",
       "rating": 1370.5,
@@ -2488,6 +2477,17 @@
       "country": "Austria",
       "tournaments": [],
       "played": 76,
+      "rank": 213
+    },
+    {
+      "id": "beveren",
+      "name": "Beveren",
+      "rating": 1370.0,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [],
+      "played": 16,
       "rank": 214
     },
     {
@@ -2504,14 +2504,14 @@
       "rank": 215
     },
     {
-      "id": "maritimo",
-      "name": "CS Mar\u00edtimo",
-      "rating": 1368.9,
-      "league_id": "P1",
-      "league": "Primeira Liga",
-      "country": "Portugal",
+      "id": "lommel",
+      "name": "Lommel SK",
+      "rating": 1368.6,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
       "tournaments": [],
-      "played": 82,
+      "played": 16,
       "rank": 216
     },
     {
@@ -2629,14 +2629,14 @@
       "rank": 225
     },
     {
-      "id": "beveren",
-      "name": "Beveren",
-      "rating": 1363.1,
+      "id": "raal-la-louviere",
+      "name": "RAAL La Louviere",
+      "rating": 1363.9,
       "league_id": "B1",
       "league": "Belgian Pro League",
       "country": "Belgium",
       "tournaments": [],
-      "played": 15,
+      "played": 51,
       "rank": 226
     },
     {
@@ -2653,14 +2653,14 @@
       "rank": 227
     },
     {
-      "id": "kilmarnock",
-      "name": "Kilmarnock FC",
-      "rating": 1362.9,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
+      "id": "maritimo",
+      "name": "CS Mar\u00edtimo",
+      "rating": 1361.8,
+      "league_id": "P1",
+      "league": "Primeira Liga",
+      "country": "Portugal",
       "tournaments": [],
-      "played": 177,
+      "played": 83,
       "rank": 228
     },
     {
@@ -2712,14 +2712,14 @@
       "rank": 232
     },
     {
-      "id": "lommel",
-      "name": "Lommel SK",
-      "rating": 1356.7,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
+      "id": "kilmarnock",
+      "name": "Kilmarnock FC",
+      "rating": 1358.1,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
       "tournaments": [],
-      "played": 15,
+      "played": 178,
       "rank": 233
     },
     {
@@ -2893,6 +2893,19 @@
       "rank": 247
     },
     {
+      "id": "aberdeen",
+      "name": "Aberdeen FC",
+      "rating": 1345.7,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [
+        "UEL"
+      ],
+      "played": 218,
+      "rank": 248
+    },
+    {
       "id": "young-boys",
       "name": "BSC Young Boys",
       "rating": 1345.2,
@@ -2903,7 +2916,7 @@
         "UEL"
       ],
       "played": 26,
-      "rank": 248
+      "rank": 249
     },
     {
       "id": "beitar-jerusalem",
@@ -2916,7 +2929,7 @@
         "UECL"
       ],
       "played": 4,
-      "rank": 249
+      "rank": 250
     },
     {
       "id": "levski-sofia",
@@ -2930,7 +2943,7 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 250
+      "rank": 251
     },
     {
       "id": "partizan",
@@ -2944,7 +2957,7 @@
         "UECL"
       ],
       "played": 30,
-      "rank": 251
+      "rank": 252
     },
     {
       "id": "brondby",
@@ -2957,7 +2970,7 @@
         "UECL"
       ],
       "played": 16,
-      "rank": 252
+      "rank": 253
     },
     {
       "id": "valur-reykjavik",
@@ -2970,7 +2983,7 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 253
+      "rank": 254
     },
     {
       "id": "maccabi-haifa",
@@ -2983,7 +2996,7 @@
         "UECL"
       ],
       "played": 28,
-      "rank": 254
+      "rank": 255
     },
     {
       "id": "cfr-cluj",
@@ -2997,7 +3010,7 @@
         "UECL"
       ],
       "played": 28,
-      "rank": 255
+      "rank": 256
     },
     {
       "id": "kalamata",
@@ -3008,7 +3021,7 @@
       "country": "Greece",
       "tournaments": [],
       "played": 15,
-      "rank": 256
+      "rank": 257
     },
     {
       "id": "st-patricks-athletic",
@@ -3021,7 +3034,7 @@
         "UECL"
       ],
       "played": 12,
-      "rank": 257
+      "rank": 258
     },
     {
       "id": "dinamo-kiev",
@@ -3034,7 +3047,7 @@
         "UEL"
       ],
       "played": 32,
-      "rank": 258
+      "rank": 259
     },
     {
       "id": "lugano",
@@ -3048,7 +3061,7 @@
         "UECL"
       ],
       "played": 24,
-      "rank": 259
+      "rank": 260
     },
     {
       "id": "erzurumspor",
@@ -3059,7 +3072,7 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 16,
-      "rank": 260
+      "rank": 261
     },
     {
       "id": "gyori-eto",
@@ -3072,7 +3085,7 @@
         "UECL"
       ],
       "played": 6,
-      "rank": 261
+      "rank": 262
     },
     {
       "id": "dender",
@@ -3083,7 +3096,7 @@
       "country": "Belgium",
       "tournaments": [],
       "played": 75,
-      "rank": 262
+      "rank": 263
     },
     {
       "id": "borac-banja-luka",
@@ -3096,7 +3109,7 @@
         "UECL"
       ],
       "played": 20,
-      "rank": 263
+      "rank": 264
     },
     {
       "id": "riga",
@@ -3109,7 +3122,7 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 264
+      "rank": 265
     },
     {
       "id": "hajduk-split",
@@ -3122,19 +3135,6 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 265
-    },
-    {
-      "id": "aberdeen",
-      "name": "Aberdeen FC",
-      "rating": 1336.9,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [
-        "UEL"
-      ],
-      "played": 217,
       "rank": 266
     },
     {
@@ -3466,6 +3466,17 @@
       "rank": 291
     },
     {
+      "id": "dundee",
+      "name": "Dundee FC",
+      "rating": 1328.8,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [],
+      "played": 172,
+      "rank": 292
+    },
+    {
       "id": "torpedo-belaz-zhodino",
       "name": "Torpedo-BelAZ Zhodino",
       "rating": 1328.3,
@@ -3476,7 +3487,7 @@
         "UECL"
       ],
       "played": 6,
-      "rank": 292
+      "rank": 293
     },
     {
       "id": "kauno-zalgiris",
@@ -3489,17 +3500,6 @@
         "UECL"
       ],
       "played": 6,
-      "rank": 293
-    },
-    {
-      "id": "st-mirren",
-      "name": "St. Mirren FC",
-      "rating": 1327.7,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [],
-      "played": 213,
       "rank": 294
     },
     {
@@ -3554,17 +3554,6 @@
       "rank": 298
     },
     {
-      "id": "dundee",
-      "name": "Dundee FC",
-      "rating": 1327.0,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [],
-      "played": 171,
-      "rank": 299
-    },
-    {
       "id": "neman-grodno",
       "name": "Neman Grodno",
       "rating": 1326.9,
@@ -3575,7 +3564,7 @@
         "UECL"
       ],
       "played": 10,
-      "rank": 300
+      "rank": 299
     },
     {
       "id": "partizani",
@@ -3588,7 +3577,7 @@
         "UECL"
       ],
       "played": 6,
-      "rank": 301
+      "rank": 300
     },
     {
       "id": "kairat",
@@ -3599,6 +3588,17 @@
       "country": null,
       "tournaments": [],
       "played": 22,
+      "rank": 301
+    },
+    {
+      "id": "st-mirren",
+      "name": "St. Mirren FC",
+      "rating": 1325.8,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [],
+      "played": 214,
       "rank": 302
     },
     {
@@ -3669,17 +3669,6 @@
       "rank": 307
     },
     {
-      "id": "st-johnstone",
-      "name": "St Johnstone",
-      "rating": 1324.2,
-      "league_id": "SC0",
-      "league": "Scottish Premiership",
-      "country": "Scotland",
-      "tournaments": [],
-      "played": 170,
-      "rank": 308
-    },
-    {
       "id": "polissya-zhytomyr",
       "name": "Polissya Zhytomyr",
       "rating": 1322.8,
@@ -3690,7 +3679,7 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 309
+      "rank": 308
     },
     {
       "id": "radnicki-1923",
@@ -3703,7 +3692,7 @@
         "UECL"
       ],
       "played": 4,
-      "rank": 310
+      "rank": 309
     },
     {
       "id": "dinamo-brest",
@@ -3716,7 +3705,7 @@
         "UECL"
       ],
       "played": 2,
-      "rank": 311
+      "rank": 310
     },
     {
       "id": "milsami",
@@ -3729,7 +3718,7 @@
         "UECL"
       ],
       "played": 10,
-      "rank": 312
+      "rank": 311
     },
     {
       "id": "inter-descaldes",
@@ -3742,7 +3731,7 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 313
+      "rank": 312
     },
     {
       "id": "heracles",
@@ -3753,7 +3742,7 @@
       "country": "Netherlands",
       "tournaments": [],
       "played": 136,
-      "rank": 314
+      "rank": 313
     },
     {
       "id": "bfc-daugavpils",
@@ -3766,7 +3755,7 @@
         "UECL"
       ],
       "played": 2,
-      "rank": 315
+      "rank": 314
     },
     {
       "id": "sp-tre-fiori",
@@ -3779,7 +3768,7 @@
         "UECL"
       ],
       "played": 2,
-      "rank": 316
+      "rank": 315
     },
     {
       "id": "kosice",
@@ -3792,7 +3781,7 @@
         "UECL"
       ],
       "played": 2,
-      "rank": 317
+      "rank": 316
     },
     {
       "id": "astana",
@@ -3805,7 +3794,7 @@
         "UECL"
       ],
       "played": 22,
-      "rank": 318
+      "rank": 317
     },
     {
       "id": "zalgiris",
@@ -3818,7 +3807,7 @@
         "UECL"
       ],
       "played": 14,
-      "rank": 319
+      "rank": 318
     },
     {
       "id": "ilves-tampere",
@@ -3832,7 +3821,7 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 320
+      "rank": 319
     },
     {
       "id": "santa-coloma",
@@ -3845,7 +3834,7 @@
         "UECL"
       ],
       "played": 4,
-      "rank": 321
+      "rank": 320
     },
     {
       "id": "birkirkara",
@@ -3858,7 +3847,7 @@
         "UECL"
       ],
       "played": 2,
-      "rank": 322
+      "rank": 321
     },
     {
       "id": "atletic-escaldes",
@@ -3871,7 +3860,7 @@
         "UECL"
       ],
       "played": 6,
-      "rank": 323
+      "rank": 322
     },
     {
       "id": "gaziantep",
@@ -3882,7 +3871,7 @@
       "country": "Turkey",
       "tournaments": [],
       "played": 198,
-      "rank": 324
+      "rank": 323
     },
     {
       "id": "cliftonville",
@@ -3895,7 +3884,7 @@
         "UECL"
       ],
       "played": 4,
-      "rank": 325
+      "rank": 324
     },
     {
       "id": "aek-larnaca",
@@ -3908,7 +3897,7 @@
         "UEL"
       ],
       "played": 20,
-      "rank": 326
+      "rank": 325
     },
     {
       "id": "zeljeznicar-sarajevo",
@@ -3921,7 +3910,7 @@
         "UECL"
       ],
       "played": 2,
-      "rank": 327
+      "rank": 326
     },
     {
       "id": "fci-levadia",
@@ -3934,7 +3923,7 @@
         "UECL"
       ],
       "played": 10,
-      "rank": 328
+      "rank": 327
     },
     {
       "id": "kf-shkendija-79",
@@ -3947,7 +3936,7 @@
         "UEL"
       ],
       "played": 10,
-      "rank": 329
+      "rank": 328
     },
     {
       "id": "aktobe",
@@ -3961,7 +3950,7 @@
         "UECL"
       ],
       "played": 6,
-      "rank": 330
+      "rank": 329
     },
     {
       "id": "ararat-armenia",
@@ -3974,7 +3963,7 @@
         "UECL"
       ],
       "played": 8,
-      "rank": 331
+      "rank": 330
     },
     {
       "id": "penybont",
@@ -3987,7 +3976,7 @@
         "UECL"
       ],
       "played": 2,
-      "rank": 332
+      "rank": 331
     },
     {
       "id": "paide-linnameeskond",
@@ -4000,7 +3989,7 @@
         "UECL"
       ],
       "played": 10,
-      "rank": 333
+      "rank": 332
     },
     {
       "id": "araz-naxcivan-pfk",
@@ -4013,7 +4002,7 @@
         "UECL"
       ],
       "played": 4,
-      "rank": 334
+      "rank": 333
     },
     {
       "id": "hb-torshavn",
@@ -4026,7 +4015,7 @@
         "UECL"
       ],
       "played": 4,
-      "rank": 335
+      "rank": 334
     },
     {
       "id": "iraklis",
@@ -4037,6 +4026,17 @@
       "country": "Greece",
       "tournaments": [],
       "played": 15,
+      "rank": 335
+    },
+    {
+      "id": "st-johnstone",
+      "name": "St Johnstone",
+      "rating": 1315.4,
+      "league_id": "SC0",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "tournaments": [],
+      "played": 171,
       "rank": 336
     },
     {
@@ -4572,17 +4572,6 @@
       "rank": 377
     },
     {
-      "id": "kortrijk",
-      "name": "Kortrijk",
-      "rating": 1301.7,
-      "league_id": "B1",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
-      "tournaments": [],
-      "played": 155,
-      "rank": 378
-    },
-    {
       "id": "panserraikos",
       "name": "Panserraikos",
       "rating": 1300.8,
@@ -4591,7 +4580,7 @@
       "country": "Greece",
       "tournaments": [],
       "played": 104,
-      "rank": 379
+      "rank": 378
     },
     {
       "id": "new-saints",
@@ -4604,7 +4593,7 @@
         "UECL"
       ],
       "played": 18,
-      "rank": 380
+      "rank": 379
     },
     {
       "id": "lincoln-red-imps",
@@ -4617,7 +4606,7 @@
         "UEL"
       ],
       "played": 22,
-      "rank": 381
+      "rank": 380
     },
     {
       "id": "fcb-magpies",
@@ -4630,7 +4619,7 @@
         "UECL"
       ],
       "played": 6,
-      "rank": 382
+      "rank": 381
     },
     {
       "id": "flora",
@@ -4643,6 +4632,17 @@
         "UECL"
       ],
       "played": 14,
+      "rank": 382
+    },
+    {
+      "id": "kortrijk",
+      "name": "Kortrijk",
+      "rating": 1295.8,
+      "league_id": "B1",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "tournaments": [],
+      "played": 156,
       "rank": 383
     },
     {

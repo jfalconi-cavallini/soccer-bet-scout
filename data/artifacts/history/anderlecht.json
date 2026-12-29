@@ -2,7 +2,7 @@
   "id": "anderlecht",
   "name": "RSC Anderlecht",
   "league": "Belgian Pro League",
-  "rating": 1518.9,
+  "rating": 1514.5,
   "points": [
     {
       "date": "2021-07-25",
@@ -1667,6 +1667,13 @@
       "date": "2026-12-20",
       "rating": 1518.89,
       "opponent": "Standard Li\u00e8ge",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-27",
+      "rating": 1514.5,
+      "opponent": "Sint-Truidense VV",
       "competition_id": "B1",
       "event": "match"
     }

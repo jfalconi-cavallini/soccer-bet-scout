@@ -1,7 +1,7 @@
 {
-  "settled": 603,
-  "pending": 337,
-  "brier": 0.5956,
+  "settled": 617,
+  "pending": 323,
+  "brier": 0.5955,
   "bins": [
     {
       "from": 0.0,
@@ -13,23 +13,23 @@
     {
       "from": 0.2,
       "to": 0.4,
-      "count": 230,
-      "predicted": 0.334,
-      "actual": 0.287
+      "count": 238,
+      "predicted": 0.333,
+      "actual": 0.282
     },
     {
       "from": 0.4,
       "to": 0.6,
-      "count": 320,
-      "predicted": 0.472,
-      "actual": 0.528
+      "count": 325,
+      "predicted": 0.471,
+      "actual": 0.529
     },
     {
       "from": 0.6,
       "to": 0.8,
-      "count": 36,
-      "predicted": 0.654,
-      "actual": 0.778
+      "count": 37,
+      "predicted": 0.653,
+      "actual": 0.784
     },
     {
       "from": 0.8,
@@ -50,9 +50,9 @@
     {
       "from": 0.2,
       "to": 0.4,
-      "count": 580,
-      "predicted": 0.264,
-      "actual": 0.233
+      "count": 594,
+      "predicted": 0.265,
+      "actual": 0.234
     },
     {
       "from": 0.4,
@@ -80,23 +80,23 @@
     {
       "from": 0.0,
       "to": 0.2,
-      "count": 62,
+      "count": 63,
       "predicted": 0.155,
-      "actual": 0.081
+      "actual": 0.079
     },
     {
       "from": 0.2,
       "to": 0.4,
-      "count": 442,
+      "count": 449,
       "predicted": 0.3,
       "actual": 0.312
     },
     {
       "from": 0.4,
       "to": 0.6,
-      "count": 92,
-      "predicted": 0.465,
-      "actual": 0.565
+      "count": 98,
+      "predicted": 0.463,
+      "actual": 0.561
     },
     {
       "from": 0.6,
@@ -116,696 +116,696 @@
   "markets": [
     {
       "market": "1h_away",
-      "count": 468,
+      "count": 482,
       "predicted": 0.257,
-      "actual": 0.295,
-      "brier": 0.2024
+      "actual": 0.297,
+      "brier": 0.2031
     },
     {
       "market": "1h_away_over_0.5",
-      "count": 468,
+      "count": 482,
       "predicted": 0.444,
-      "actual": 0.459,
-      "brier": 0.2443
+      "actual": 0.461,
+      "brier": 0.2452
     },
     {
       "market": "1h_btts",
-      "count": 468,
+      "count": 482,
       "predicted": 0.232,
       "actual": 0.216,
-      "brier": 0.1688
+      "brier": 0.1689
     },
     {
       "market": "1h_btts_no",
-      "count": 468,
+      "count": 482,
       "predicted": 0.768,
       "actual": 0.784,
-      "brier": 0.1688
+      "brier": 0.1689
     },
     {
       "market": "1h_draw",
-      "count": 468,
+      "count": 482,
       "predicted": 0.422,
-      "actual": 0.35,
-      "brier": 0.2336
+      "actual": 0.351,
+      "brier": 0.2337
     },
     {
       "market": "1h_home",
-      "count": 468,
-      "predicted": 0.321,
-      "actual": 0.355,
-      "brier": 0.2257
+      "count": 482,
+      "predicted": 0.32,
+      "actual": 0.353,
+      "brier": 0.2241
     },
     {
       "market": "1h_home_over_0.5",
-      "count": 468,
-      "predicted": 0.499,
-      "actual": 0.521,
-      "brier": 0.2462
+      "count": 482,
+      "predicted": 0.498,
+      "actual": 0.519,
+      "brier": 0.2456
     },
     {
       "market": "1h_over_0.5",
-      "count": 468,
-      "predicted": 0.711,
-      "actual": 0.765,
-      "brier": 0.1831
+      "count": 482,
+      "predicted": 0.71,
+      "actual": 0.763,
+      "brier": 0.1841
     },
     {
       "market": "1h_over_1.5",
-      "count": 468,
+      "count": 482,
       "predicted": 0.382,
-      "actual": 0.385,
-      "brier": 0.2318
+      "actual": 0.382,
+      "brier": 0.2314
     },
     {
       "market": "1h_under_0.5",
-      "count": 468,
-      "predicted": 0.289,
-      "actual": 0.235,
-      "brier": 0.1831
+      "count": 482,
+      "predicted": 0.29,
+      "actual": 0.237,
+      "brier": 0.1841
     },
     {
       "market": "1h_under_1.5",
-      "count": 468,
+      "count": 482,
       "predicted": 0.618,
-      "actual": 0.615,
-      "brier": 0.2318
+      "actual": 0.618,
+      "brier": 0.2314
     },
     {
       "market": "2h_away",
-      "count": 468,
-      "predicted": 0.277,
+      "count": 482,
+      "predicted": 0.278,
       "actual": 0.261,
-      "brier": 0.1871
+      "brier": 0.1874
     },
     {
       "market": "2h_away_over_0.5",
-      "count": 468,
+      "count": 482,
       "predicted": 0.52,
-      "actual": 0.5,
-      "brier": 0.2464
+      "actual": 0.496,
+      "brier": 0.2463
     },
     {
       "market": "2h_btts",
-      "count": 468,
+      "count": 482,
       "predicted": 0.312,
-      "actual": 0.295,
-      "brier": 0.2062
+      "actual": 0.29,
+      "brier": 0.2044
     },
     {
       "market": "2h_btts_no",
-      "count": 468,
+      "count": 482,
       "predicted": 0.688,
-      "actual": 0.705,
-      "brier": 0.2062
+      "actual": 0.71,
+      "brier": 0.2044
     },
     {
       "market": "2h_draw",
-      "count": 468,
+      "count": 482,
       "predicted": 0.374,
-      "actual": 0.376,
-      "brier": 0.2361
+      "actual": 0.378,
+      "brier": 0.2362
     },
     {
       "market": "2h_home",
-      "count": 468,
+      "count": 482,
       "predicted": 0.349,
-      "actual": 0.363,
-      "brier": 0.2189
+      "actual": 0.361,
+      "brier": 0.2177
     },
     {
       "market": "2h_home_over_0.5",
-      "count": 468,
-      "predicted": 0.577,
-      "actual": 0.581,
-      "brier": 0.2372
+      "count": 482,
+      "predicted": 0.576,
+      "actual": 0.577,
+      "brier": 0.2371
     },
     {
       "market": "2h_over_0.5",
-      "count": 468,
+      "count": 482,
       "predicted": 0.785,
-      "actual": 0.786,
-      "brier": 0.1713
+      "actual": 0.782,
+      "brier": 0.1733
     },
     {
       "market": "2h_over_1.5",
-      "count": 468,
+      "count": 482,
       "predicted": 0.491,
-      "actual": 0.519,
-      "brier": 0.2528
+      "actual": 0.517,
+      "brier": 0.2523
     },
     {
       "market": "2h_under_0.5",
-      "count": 468,
+      "count": 482,
       "predicted": 0.215,
-      "actual": 0.214,
-      "brier": 0.1713
+      "actual": 0.218,
+      "brier": 0.1733
     },
     {
       "market": "2h_under_1.5",
-      "count": 468,
+      "count": 482,
       "predicted": 0.509,
-      "actual": 0.481,
-      "brier": 0.2528
+      "actual": 0.483,
+      "brier": 0.2523
     },
     {
       "market": "ah_away_+1",
-      "count": 483,
-      "predicted": 0.584,
+      "count": 496,
+      "predicted": 0.585,
       "actual": 0.7,
-      "brier": 0.1998
+      "brier": 0.1988
     },
     {
       "market": "ah_away_+1.5",
-      "count": 603,
-      "predicted": 0.773,
-      "actual": 0.76,
+      "count": 617,
+      "predicted": 0.774,
+      "actual": 0.759,
       "brier": 0.1707
     },
     {
       "market": "ah_away_-1",
-      "count": 502,
+      "count": 515,
       "predicted": 0.145,
-      "actual": 0.201,
-      "brier": 0.1483
+      "actual": 0.204,
+      "brier": 0.1503
     },
     {
       "market": "ah_away_-1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.149,
-      "actual": 0.167,
-      "brier": 0.1294
+      "actual": 0.17,
+      "brier": 0.1313
     },
     {
       "market": "ah_home_+1",
-      "count": 502,
-      "predicted": 0.692,
-      "actual": 0.799,
-      "brier": 0.1527
+      "count": 515,
+      "predicted": 0.691,
+      "actual": 0.796,
+      "brier": 0.154
     },
     {
       "market": "ah_home_+1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.851,
-      "actual": 0.833,
-      "brier": 0.1294
+      "actual": 0.83,
+      "brier": 0.1313
     },
     {
       "market": "ah_home_-1",
-      "count": 483,
-      "predicted": 0.221,
+      "count": 496,
+      "predicted": 0.22,
       "actual": 0.3,
-      "brier": 0.1957
+      "brier": 0.1953
     },
     {
       "market": "ah_home_-1.5",
-      "count": 603,
-      "predicted": 0.227,
-      "actual": 0.24,
+      "count": 617,
+      "predicted": 0.226,
+      "actual": 0.241,
       "brier": 0.1707
     },
     {
       "market": "away_over_0.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.726,
-      "actual": 0.721,
-      "brier": 0.1951
+      "actual": 0.72,
+      "brier": 0.1963
     },
     {
       "market": "away_over_1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.383,
-      "actual": 0.405,
-      "brier": 0.2279
+      "actual": 0.404,
+      "brier": 0.2277
     },
     {
       "market": "away_over_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.157,
-      "actual": 0.179,
-      "brier": 0.1395
+      "actual": 0.178,
+      "brier": 0.139
     },
     {
       "market": "away_over_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.053,
       "actual": 0.083,
-      "brier": 0.0732
+      "brier": 0.0731
     },
     {
       "market": "away_over_4.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.015,
-      "actual": 0.038,
-      "brier": 0.0362
+      "actual": 0.037,
+      "brier": 0.0354
     },
     {
       "market": "away_under_0.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.274,
-      "actual": 0.279,
-      "brier": 0.1951
+      "actual": 0.28,
+      "brier": 0.1963
     },
     {
       "market": "away_under_1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.617,
-      "actual": 0.595,
-      "brier": 0.2279
+      "actual": 0.596,
+      "brier": 0.2277
     },
     {
       "market": "away_under_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.843,
-      "actual": 0.821,
-      "brier": 0.1395
+      "actual": 0.822,
+      "brier": 0.139
     },
     {
       "market": "away_under_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.947,
       "actual": 0.917,
-      "brier": 0.0732
+      "brier": 0.0731
     },
     {
       "market": "away_under_4.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.985,
-      "actual": 0.962,
-      "brier": 0.0362
+      "actual": 0.963,
+      "brier": 0.0354
     },
     {
       "market": "away_win_btts",
-      "count": 603,
+      "count": 617,
       "predicted": 0.169,
       "actual": 0.177,
-      "brier": 0.1409
+      "brier": 0.1402
     },
     {
       "market": "away_win_btts_no",
-      "count": 603,
+      "count": 617,
       "predicted": 0.146,
-      "actual": 0.158,
-      "brier": 0.1261
+      "actual": 0.159,
+      "brier": 0.1269
     },
     {
       "market": "away_win_over_2.5",
-      "count": 603,
-      "predicted": 0.203,
-      "actual": 0.221,
-      "brier": 0.1598
+      "count": 617,
+      "predicted": 0.204,
+      "actual": 0.22,
+      "brier": 0.1597
     },
     {
       "market": "away_win_under_2.5",
-      "count": 603,
-      "predicted": 0.111,
-      "actual": 0.114,
-      "brier": 0.0974
+      "count": 617,
+      "predicted": 0.112,
+      "actual": 0.115,
+      "brier": 0.0978
     },
     {
       "market": "btts",
-      "count": 603,
+      "count": 617,
       "predicted": 0.58,
-      "actual": 0.564,
-      "brier": 0.2441
+      "actual": 0.561,
+      "brier": 0.2446
     },
     {
       "market": "btts_no",
-      "count": 603,
+      "count": 617,
       "predicted": 0.42,
-      "actual": 0.436,
-      "brier": 0.2441
+      "actual": 0.439,
+      "brier": 0.2446
     },
     {
       "market": "btts_no_over_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.096,
-      "actual": 0.116,
-      "brier": 0.1031
+      "actual": 0.117,
+      "brier": 0.1037
     },
     {
       "market": "btts_no_under_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.324,
-      "actual": 0.32,
-      "brier": 0.2139
+      "actual": 0.323,
+      "brier": 0.2148
     },
     {
       "market": "btts_over_2.5",
-      "count": 603,
-      "predicted": 0.46,
-      "actual": 0.464,
-      "brier": 0.2473
+      "count": 617,
+      "predicted": 0.459,
+      "actual": 0.459,
+      "brier": 0.2465
     },
     {
       "market": "btts_under_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.12,
-      "actual": 0.1,
-      "brier": 0.09
+      "actual": 0.102,
+      "brier": 0.092
     },
     {
       "market": "dc_12",
-      "count": 603,
+      "count": 617,
       "predicted": 0.739,
-      "actual": 0.774,
-      "brier": 0.1744
+      "actual": 0.773,
+      "brier": 0.1751
     },
     {
       "market": "dc_12_over_1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.601,
       "actual": 0.635,
-      "brier": 0.2317
+      "brier": 0.2316
     },
     {
       "market": "dc_12_over_2.5",
-      "count": 603,
-      "predicted": 0.484,
-      "actual": 0.507,
-      "brier": 0.2451
+      "count": 617,
+      "predicted": 0.483,
+      "actual": 0.504,
+      "brier": 0.2448
     },
     {
       "market": "dc_12_over_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.266,
-      "actual": 0.299,
-      "brier": 0.2028
+      "actual": 0.298,
+      "brier": 0.2029
     },
     {
       "market": "dc_12_under_1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.138,
-      "actual": 0.139,
-      "brier": 0.1202
+      "actual": 0.138,
+      "brier": 0.1191
     },
     {
       "market": "dc_12_under_2.5",
-      "count": 603,
-      "predicted": 0.255,
-      "actual": 0.267,
-      "brier": 0.1931
+      "count": 617,
+      "predicted": 0.256,
+      "actual": 0.269,
+      "brier": 0.1942
     },
     {
       "market": "dc_12_under_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.473,
-      "actual": 0.476,
-      "brier": 0.2454
+      "actual": 0.475,
+      "brier": 0.2457
     },
     {
       "market": "dc_1x",
-      "count": 603,
+      "count": 617,
       "predicted": 0.685,
       "actual": 0.665,
-      "brier": 0.2005
+      "brier": 0.2008
     },
     {
       "market": "dc_1x_over_1.5",
-      "count": 603,
-      "predicted": 0.541,
-      "actual": 0.536,
-      "brier": 0.229
+      "count": 617,
+      "predicted": 0.54,
+      "actual": 0.535,
+      "brier": 0.2289
     },
     {
       "market": "dc_1x_over_2.5",
-      "count": 603,
-      "predicted": 0.353,
-      "actual": 0.36,
-      "brier": 0.2166
+      "count": 617,
+      "predicted": 0.352,
+      "actual": 0.355,
+      "brier": 0.2146
     },
     {
       "market": "dc_1x_over_3.5",
-      "count": 603,
-      "predicted": 0.23,
-      "actual": 0.247,
-      "brier": 0.1784
+      "count": 617,
+      "predicted": 0.229,
+      "actual": 0.245,
+      "brier": 0.1769
     },
     {
       "market": "dc_1x_under_1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.145,
-      "actual": 0.129,
-      "brier": 0.1137
+      "actual": 0.13,
+      "brier": 0.1139
     },
     {
       "market": "dc_1x_under_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.333,
-      "actual": 0.305,
-      "brier": 0.2133
+      "actual": 0.31,
+      "brier": 0.2149
     },
     {
       "market": "dc_1x_under_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.455,
-      "actual": 0.418,
-      "brier": 0.2388
+      "actual": 0.42,
+      "brier": 0.2395
     },
     {
       "market": "dc_x2",
-      "count": 603,
-      "predicted": 0.575,
-      "actual": 0.561,
-      "brier": 0.2206
+      "count": 617,
+      "predicted": 0.576,
+      "actual": 0.562,
+      "brier": 0.2196
     },
     {
       "market": "dc_x2_over_1.5",
-      "count": 603,
-      "predicted": 0.444,
-      "actual": 0.444,
-      "brier": 0.23
+      "count": 617,
+      "predicted": 0.445,
+      "actual": 0.447,
+      "brier": 0.2298
     },
     {
       "market": "dc_x2_over_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.276,
-      "actual": 0.294,
-      "brier": 0.1959
+      "actual": 0.292,
+      "brier": 0.1951
     },
     {
       "market": "dc_x2_over_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.181,
-      "actual": 0.197,
-      "brier": 0.1534
+      "actual": 0.196,
+      "brier": 0.1527
     },
     {
       "market": "dc_x2_under_1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.131,
-      "actual": 0.116,
-      "brier": 0.1016
+      "actual": 0.115,
+      "brier": 0.1009
     },
     {
       "market": "dc_x2_under_2.5",
-      "count": 603,
-      "predicted": 0.3,
-      "actual": 0.267,
-      "brier": 0.1893
+      "count": 617,
+      "predicted": 0.301,
+      "actual": 0.271,
+      "brier": 0.1901
     },
     {
       "market": "dc_x2_under_3.5",
-      "count": 603,
-      "predicted": 0.395,
-      "actual": 0.363,
-      "brier": 0.2194
+      "count": 617,
+      "predicted": 0.396,
+      "actual": 0.366,
+      "brier": 0.2193
     },
     {
       "market": "draw_btts",
-      "count": 603,
+      "count": 617,
       "predicted": 0.192,
-      "actual": 0.172,
-      "brier": 0.1424
+      "actual": 0.173,
+      "brier": 0.143
     },
     {
       "market": "draw_btts_no",
-      "count": 603,
+      "count": 617,
       "predicted": 0.069,
       "actual": 0.053,
-      "brier": 0.0504
+      "brier": 0.0507
     },
     {
       "market": "draw_over_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.072,
-      "actual": 0.073,
-      "brier": 0.0677
+      "actual": 0.071,
+      "brier": 0.0663
     },
     {
       "market": "draw_under_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.189,
-      "actual": 0.153,
-      "brier": 0.1304
+      "actual": 0.156,
+      "brier": 0.1321
     },
     {
       "market": "home_over_0.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.785,
-      "actual": 0.789,
-      "brier": 0.1571
+      "actual": 0.788,
+      "brier": 0.1577
     },
     {
       "market": "home_over_1.5",
-      "count": 603,
-      "predicted": 0.467,
-      "actual": 0.491,
-      "brier": 0.2356
+      "count": 617,
+      "predicted": 0.466,
+      "actual": 0.486,
+      "brier": 0.2342
     },
     {
       "market": "home_over_2.5",
-      "count": 603,
-      "predicted": 0.219,
-      "actual": 0.232,
-      "brier": 0.1664
+      "count": 617,
+      "predicted": 0.218,
+      "actual": 0.23,
+      "brier": 0.165
     },
     {
       "market": "home_over_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.084,
-      "actual": 0.113,
-      "brier": 0.0963
+      "actual": 0.112,
+      "brier": 0.0956
     },
     {
       "market": "home_over_4.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.027,
-      "actual": 0.03,
-      "brier": 0.0282
+      "actual": 0.029,
+      "brier": 0.0276
     },
     {
       "market": "home_under_0.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.215,
-      "actual": 0.211,
-      "brier": 0.1571
+      "actual": 0.212,
+      "brier": 0.1577
     },
     {
       "market": "home_under_1.5",
-      "count": 603,
-      "predicted": 0.533,
-      "actual": 0.509,
-      "brier": 0.2356
+      "count": 617,
+      "predicted": 0.534,
+      "actual": 0.514,
+      "brier": 0.2342
     },
     {
       "market": "home_under_2.5",
-      "count": 603,
-      "predicted": 0.781,
-      "actual": 0.768,
-      "brier": 0.1664
+      "count": 617,
+      "predicted": 0.782,
+      "actual": 0.77,
+      "brier": 0.165
     },
     {
       "market": "home_under_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.916,
-      "actual": 0.887,
-      "brier": 0.0963
+      "actual": 0.888,
+      "brier": 0.0956
     },
     {
       "market": "home_under_4.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.973,
-      "actual": 0.97,
-      "brier": 0.0282
+      "actual": 0.971,
+      "brier": 0.0276
     },
     {
       "market": "home_win_btts",
-      "count": 603,
-      "predicted": 0.219,
-      "actual": 0.214,
-      "brier": 0.1631
+      "count": 617,
+      "predicted": 0.218,
+      "actual": 0.211,
+      "brier": 0.161
     },
     {
       "market": "home_win_btts_no",
-      "count": 603,
+      "count": 617,
       "predicted": 0.205,
-      "actual": 0.226,
-      "brier": 0.1673
+      "actual": 0.227,
+      "brier": 0.1684
     },
     {
       "market": "home_win_over_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.28,
-      "actual": 0.287,
-      "brier": 0.1903
+      "actual": 0.284,
+      "brier": 0.1885
     },
     {
       "market": "home_win_under_2.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.144,
-      "actual": 0.153,
-      "brier": 0.1281
+      "actual": 0.154,
+      "brier": 0.1292
     },
     {
       "market": "over_0.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.931,
       "actual": 0.947,
-      "brier": 0.0504
+      "brier": 0.0507
     },
     {
       "market": "over_1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.793,
-      "actual": 0.808,
-      "brier": 0.1561
+      "actual": 0.809,
+      "brier": 0.1554
     },
     {
       "market": "over_2.5",
-      "count": 603,
-      "predicted": 0.556,
-      "actual": 0.58,
-      "brier": 0.2398
+      "count": 617,
+      "predicted": 0.555,
+      "actual": 0.575,
+      "brier": 0.2401
     },
     {
       "market": "over_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.338,
-      "actual": 0.371,
-      "brier": 0.2279
+      "actual": 0.37,
+      "brier": 0.2275
     },
     {
       "market": "over_4.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.178,
-      "actual": 0.211,
-      "brier": 0.1637
+      "actual": 0.206,
+      "brier": 0.1605
     },
     {
       "market": "under_0.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.069,
       "actual": 0.053,
-      "brier": 0.0504
+      "brier": 0.0507
     },
     {
       "market": "under_1.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.207,
-      "actual": 0.192,
-      "brier": 0.1561
+      "actual": 0.191,
+      "brier": 0.1554
     },
     {
       "market": "under_2.5",
-      "count": 603,
-      "predicted": 0.444,
-      "actual": 0.42,
-      "brier": 0.2398
+      "count": 617,
+      "predicted": 0.445,
+      "actual": 0.425,
+      "brier": 0.2401
     },
     {
       "market": "under_3.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.662,
-      "actual": 0.629,
-      "brier": 0.2279
+      "actual": 0.63,
+      "brier": 0.2275
     },
     {
       "market": "under_4.5",
-      "count": 603,
+      "count": 617,
       "predicted": 0.822,
-      "actual": 0.789,
-      "brier": 0.1637
+      "actual": 0.794,
+      "brier": 0.1605
     }
   ],
   "market_bins": {
@@ -827,16 +827,16 @@
       {
         "from": 0.4,
         "to": 0.6,
-        "count": 352,
+        "count": 362,
         "predicted": 0.533,
-        "actual": 0.523
+        "actual": 0.517
       },
       {
         "from": 0.6,
         "to": 0.8,
-        "count": 245,
+        "count": 249,
         "predicted": 0.653,
-        "actual": 0.624
+        "actual": 0.627
       },
       {
         "from": 0.8,
@@ -864,16 +864,16 @@
       {
         "from": 0.4,
         "to": 0.6,
-        "count": 374,
+        "count": 386,
         "predicted": 0.51,
-        "actual": 0.527
+        "actual": 0.521
       },
       {
         "from": 0.6,
         "to": 0.8,
-        "count": 202,
+        "count": 204,
         "predicted": 0.661,
-        "actual": 0.678
+        "actual": 0.676
       },
       {
         "from": 0.8,
@@ -887,16 +887,16 @@
       {
         "from": 0.0,
         "to": 0.2,
-        "count": 149,
-        "predicted": 0.176,
-        "actual": 0.168
+        "count": 154,
+        "predicted": 0.177,
+        "actual": 0.175
       },
       {
         "from": 0.2,
         "to": 0.4,
-        "count": 318,
+        "count": 327,
         "predicted": 0.258,
-        "actual": 0.239
+        "actual": 0.235
       },
       {
         "from": 0.4,
@@ -945,9 +945,9 @@
       {
         "from": 0.6,
         "to": 0.8,
-        "count": 434,
+        "count": 448,
         "predicted": 0.707,
-        "actual": 0.767
+        "actual": 0.766
       },
       {
         "from": 0.8,

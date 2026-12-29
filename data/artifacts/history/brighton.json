@@ -2,7 +2,7 @@
   "id": "brighton",
   "name": "Brighton & Hove Albion FC",
   "league": "Premier League",
-  "rating": 1709.3,
+  "rating": 1727.4,
   "points": [
     {
       "date": "2021-08-14",
@@ -1534,6 +1534,13 @@
       "date": "2026-12-20",
       "rating": 1709.25,
       "opponent": "Ipswich Town FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1727.35,
+      "opponent": "Fulham FC",
       "competition_id": "E0",
       "event": "match"
     }

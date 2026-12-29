@@ -2,7 +2,7 @@
   "id": "kilmarnock",
   "name": "Kilmarnock FC",
   "league": "Scottish Premiership",
-  "rating": 1362.9,
+  "rating": 1358.1,
   "points": [
     {
       "date": "2022-07-01",
@@ -1275,6 +1275,13 @@
       "date": "2026-12-19",
       "rating": 1362.94,
       "opponent": "Dundee United",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1358.1,
+      "opponent": "Rangers FC",
       "competition_id": "SC0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "nacional",
   "name": "CD Nacional",
   "league": "Primeira Liga",
-  "rating": 1406.9,
+  "rating": 1409.9,
   "points": [
     {
       "date": "2024-07-01",
@@ -603,6 +603,13 @@
       "date": "2026-12-20",
       "rating": 1406.85,
       "opponent": "Moreirense FC",
+      "competition_id": "P1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-28",
+      "rating": 1409.95,
+      "opponent": "FC Porto",
       "competition_id": "P1",
       "event": "match"
     }

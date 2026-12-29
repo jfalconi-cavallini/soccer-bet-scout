@@ -2,7 +2,7 @@
   "id": "brugge",
   "name": "Club Brugge KV",
   "league": "Belgian Pro League",
-  "rating": 1628.3,
+  "rating": 1622.7,
   "points": [
     {
       "date": "2021-07-25",
@@ -1863,6 +1863,13 @@
       "date": "2026-12-20",
       "rating": 1628.28,
       "opponent": "Royale Union Saint-Gilloise",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1622.68,
+      "opponent": "Sporting Charleroi",
       "competition_id": "B1",
       "event": "match"
     }

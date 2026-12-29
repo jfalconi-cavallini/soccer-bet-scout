@@ -2,7 +2,7 @@
   "id": "raal-la-louviere",
   "name": "RAAL La Louviere",
   "league": "Belgian Pro League",
-  "rating": 1370.9,
+  "rating": 1363.9,
   "points": [
     {
       "date": "2025-07-01",
@@ -365,6 +365,13 @@
       "date": "2026-12-19",
       "rating": 1370.91,
       "opponent": "Lommel SK",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1363.92,
+      "opponent": "Beveren",
       "competition_id": "B1",
       "event": "match"
     }

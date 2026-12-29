@@ -2,7 +2,7 @@
   "id": "standard-liege",
   "name": "Standard Li\u00e8ge",
   "league": "Belgian Pro League",
-  "rating": 1446.4,
+  "rating": 1434.8,
   "points": [
     {
       "date": "2021-07-23",
@@ -1450,6 +1450,13 @@
       "date": "2026-12-20",
       "rating": 1446.35,
       "opponent": "RSC Anderlecht",
+      "competition_id": "B1",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-26",
+      "rating": 1434.77,
+      "opponent": "Royale Union Saint-Gilloise",
       "competition_id": "B1",
       "event": "match"
     }
