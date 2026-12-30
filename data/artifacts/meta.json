@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T18:34:31+00:00",
+  "generated_at": "2026-12-30T18:19:55+00:00",
   "timezone": "America/Chicago",
-  "through": "2026-12-29",
+  "through": "2026-12-30",
   "season": "2026-27",
   "matches_played": 22897,
   "clubs": 393,
-  "upcoming": 167,
+  "upcoming": 166,
   "xg_matches_in_strength_window": 1553,
   "tournament_seasons": {
     "UCL": "2026-27",
@@ -106,11 +106,11 @@
   "clubelo": {
     "available": false,
     "reason": "clubelo.com did not return a rating table on this run",
-    "url": "http://api.clubelo.com/2026-12-29"
+    "url": "http://api.clubelo.com/2026-12-30"
   },
   "calibration": {
     "settled": 617,
-    "pending": 323,
+    "pending": 326,
     "brier": 0.5955,
     "bins": [
       {
