@@ -2,7 +2,7 @@
   "id": "brentford",
   "name": "Brentford FC",
   "league": "Premier League",
-  "rating": 1671.3,
+  "rating": 1680.7,
   "points": [
     {
       "date": "2021-08-13",
@@ -1485,6 +1485,13 @@
       "date": "2026-12-26",
       "rating": 1671.32,
       "opponent": "Ipswich Town FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-30",
+      "rating": 1680.68,
+      "opponent": "Coventry City FC",
       "competition_id": "E0",
       "event": "match"
     }

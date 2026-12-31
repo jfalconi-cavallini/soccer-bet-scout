@@ -2,7 +2,7 @@
   "id": "aston-villa",
   "name": "Aston Villa FC",
   "league": "Premier League",
-  "rating": 1704.3,
+  "rating": 1686.6,
   "points": [
     {
       "date": "2021-08-14",
@@ -1695,6 +1695,13 @@
       "date": "2026-12-26",
       "rating": 1704.32,
       "opponent": "Leeds United FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-30",
+      "rating": 1686.55,
+      "opponent": "Liverpool FC",
       "competition_id": "E0",
       "event": "match"
     }

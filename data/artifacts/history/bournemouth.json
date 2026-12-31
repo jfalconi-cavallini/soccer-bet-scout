@@ -2,7 +2,7 @@
   "id": "bournemouth",
   "name": "AFC Bournemouth",
   "league": "Premier League",
-  "rating": 1679.0,
+  "rating": 1692.1,
   "points": [
     {
       "date": "2022-07-01",
@@ -1219,6 +1219,13 @@
       "date": "2026-12-26",
       "rating": 1678.96,
       "opponent": "Tottenham Hotspur FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-30",
+      "rating": 1692.13,
+      "opponent": "Crystal Palace FC",
       "competition_id": "E0",
       "event": "match"
     }

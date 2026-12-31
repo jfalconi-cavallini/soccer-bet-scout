@@ -2,7 +2,7 @@
   "id": "st-johnstone",
   "name": "St Johnstone",
   "league": "Scottish Premiership",
-  "rating": 1315.4,
+  "rating": 1319.0,
   "points": [
     {
       "date": "2021-07-31",
@@ -1233,6 +1233,13 @@
       "date": "2026-12-26",
       "rating": 1315.4,
       "opponent": "Aberdeen FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-30",
+      "rating": 1319.04,
+      "opponent": "Heart of Midlothian",
       "competition_id": "SC0",
       "event": "match"
     }

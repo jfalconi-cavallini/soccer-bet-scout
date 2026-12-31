@@ -2,7 +2,7 @@
   "id": "chelsea",
   "name": "Chelsea FC",
   "league": "Premier League",
-  "rating": 1639.4,
+  "rating": 1652.6,
   "points": [
     {
       "date": "2021-08-14",
@@ -1800,6 +1800,13 @@
       "date": "2026-12-27",
       "rating": 1639.43,
       "opponent": "Coventry City FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-30",
+      "rating": 1652.62,
+      "opponent": "Ipswich Town FC",
       "competition_id": "E0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "aberdeen",
   "name": "Aberdeen FC",
   "league": "Scottish Premiership",
-  "rating": 1345.7,
+  "rating": 1346.7,
   "points": [
     {
       "date": "2021-08-01",
@@ -1562,6 +1562,13 @@
       "date": "2026-12-26",
       "rating": 1345.72,
       "opponent": "St Johnstone",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-30",
+      "rating": 1346.74,
+      "opponent": "Motherwell FC",
       "competition_id": "SC0",
       "event": "match"
     }

@@ -2,7 +2,7 @@
   "id": "dundee",
   "name": "Dundee FC",
   "league": "Scottish Premiership",
-  "rating": 1328.8,
+  "rating": 1328.4,
   "points": [
     {
       "date": "2021-07-31",
@@ -1240,6 +1240,13 @@
       "date": "2026-12-26",
       "rating": 1328.83,
       "opponent": "St. Mirren FC",
+      "competition_id": "SC0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-30",
+      "rating": 1328.4,
+      "opponent": "Rangers FC",
       "competition_id": "SC0",
       "event": "match"
     }

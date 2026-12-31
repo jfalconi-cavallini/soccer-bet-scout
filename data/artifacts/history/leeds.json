@@ -2,7 +2,7 @@
   "id": "leeds",
   "name": "Leeds United FC",
   "league": "Premier League",
-  "rating": 1668.4,
+  "rating": 1687.7,
   "points": [
     {
       "date": "2021-08-14",
@@ -953,6 +953,13 @@
       "date": "2026-12-26",
       "rating": 1668.41,
       "opponent": "Aston Villa FC",
+      "competition_id": "E0",
+      "event": "match"
+    },
+    {
+      "date": "2026-12-29",
+      "rating": 1687.68,
+      "opponent": "Hull City AFC",
       "competition_id": "E0",
       "event": "match"
     }
