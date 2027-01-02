@@ -2,7 +2,7 @@
   "id": "levante",
   "name": "Levante UD",
   "league": "La Liga",
-  "rating": 1515.0,
+  "rating": 1514.1,
   "points": [
     {
       "date": "2021-08-14",
@@ -687,6 +687,13 @@
       "date": "2026-12-20",
       "rating": 1514.97,
       "opponent": "Getafe CF",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2027-01-02",
+      "rating": 1514.13,
+      "opponent": "Valencia CF",
       "competition_id": "SP1",
       "event": "match"
     }

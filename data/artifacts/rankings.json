@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:47:32+00:00",
+  "generated_at": "2027-01-02T17:18:27+00:00",
   "teams": [
     {
       "id": "barcelona",
@@ -119,14 +119,14 @@
     {
       "id": "atletico-madrid",
       "name": "Club Atl\u00e9tico de Madrid",
-      "rating": 1699.9,
+      "rating": 1708.5,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [
         "UCL"
       ],
-      "played": 266,
+      "played": 267,
       "rank": 10
     },
     {
@@ -727,12 +727,12 @@
     {
       "id": "valencia",
       "name": "Valencia CF",
-      "rating": 1568.5,
+      "rating": 1569.4,
       "league_id": "SP1",
       "league": "La Liga",
       "country": "Spain",
       "tournaments": [],
-      "played": 207,
+      "played": 208,
       "rank": 62
     },
     {
@@ -926,19 +926,6 @@
       "rank": 78
     },
     {
-      "id": "rayo",
-      "name": "Rayo Vallecano de Madrid",
-      "rating": 1540.8,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [
-        "UECL"
-      ],
-      "played": 210,
-      "rank": 79
-    },
-    {
       "id": "mainz",
       "name": "1. FSV Mainz 05",
       "rating": 1540.7,
@@ -949,7 +936,7 @@
         "UECL"
       ],
       "played": 186,
-      "rank": 80
+      "rank": 79
     },
     {
       "id": "az",
@@ -962,7 +949,7 @@
         "UECL"
       ],
       "played": 231,
-      "rank": 81
+      "rank": 80
     },
     {
       "id": "osasuna",
@@ -973,7 +960,7 @@
       "country": "Spain",
       "tournaments": [],
       "played": 207,
-      "rank": 82
+      "rank": 81
     },
     {
       "id": "brest",
@@ -984,7 +971,7 @@
       "country": "France",
       "tournaments": [],
       "played": 202,
-      "rank": 83
+      "rank": 82
     },
     {
       "id": "wolverhampton",
@@ -995,6 +982,19 @@
       "country": "England",
       "tournaments": [],
       "played": 190,
+      "rank": 83
+    },
+    {
+      "id": "rayo",
+      "name": "Rayo Vallecano de Madrid",
+      "rating": 1532.2,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [
+        "UECL"
+      ],
+      "played": 211,
       "rank": 84
     },
     {
@@ -1123,17 +1123,6 @@
       "rank": 95
     },
     {
-      "id": "levante",
-      "name": "Levante UD",
-      "rating": 1515.0,
-      "league_id": "SP1",
-      "league": "La Liga",
-      "country": "Spain",
-      "tournaments": [],
-      "played": 93,
-      "rank": 96
-    },
-    {
       "id": "paok",
       "name": "PAOK Saloniki",
       "rating": 1514.5,
@@ -1144,7 +1133,7 @@
         "UEL"
       ],
       "played": 229,
-      "rank": 97
+      "rank": 96
     },
     {
       "id": "anderlecht",
@@ -1158,6 +1147,17 @@
         "UECL"
       ],
       "played": 234,
+      "rank": 97
+    },
+    {
+      "id": "levante",
+      "name": "Levante UD",
+      "rating": 1514.1,
+      "league_id": "SP1",
+      "league": "La Liga",
+      "country": "Spain",
+      "tournaments": [],
+      "played": 94,
       "rank": 98
     },
     {

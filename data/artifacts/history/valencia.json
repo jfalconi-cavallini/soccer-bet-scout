@@ -2,7 +2,7 @@
   "id": "valencia",
   "name": "Valencia CF",
   "league": "La Liga",
-  "rating": 1568.5,
+  "rating": 1569.4,
   "points": [
     {
       "date": "2021-08-13",
@@ -1485,6 +1485,13 @@
       "date": "2026-12-19",
       "rating": 1568.52,
       "opponent": "RCD Espanyol de Barcelona",
+      "competition_id": "SP1",
+      "event": "match"
+    },
+    {
+      "date": "2027-01-02",
+      "rating": 1569.36,
+      "opponent": "Levante UD",
       "competition_id": "SP1",
       "event": "match"
     }
